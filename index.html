@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="トラッパーの全カードをレアリティ別に掲載した日英カード図鑑。">
+<title>トラッパー カード図鑑</title>
+<link rel="icon" href="art/drone.png">
+<link rel="stylesheet" href="style.css">
+<script defer src="cards.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header class="masthead"><div class="frame masthead-inner">
+  <a class="brand" href="#top"><img src="art/drone.png" alt="" width="34" height="34"><span>TRAPPER</span></a>
+  <div class="segmented" id="languages" aria-label="表示言語">
+    <button type="button" data-lang="ja" lang="ja" aria-pressed="true">日本語</button>
+    <button type="button" data-lang="en" lang="en" aria-pressed="false">English</button>
+  </div>
+</div></header>
+<section class="hero" id="top"><div class="frame hero-inner">
+  <p class="eyebrow">SLAY THE SPIRE 2 MOD</p>
+  <h1 id="title">カード図鑑</h1>
+  <p class="subtitle" id="subtitle">トラッパーの全カードをレアリティ別に探す。</p>
+</div></section>
+<div class="controls-shell"><div class="frame controls">
+    <nav id="categories" aria-label="レアリティ"></nav>
+    <label class="toggle"><input type="checkbox" id="upgrade"><span id="upgrade-label">強化後を表示</span></label>
+</div></div>
+<main class="frame" id="main">
+  <div id="catalog"></div>
+  <noscript>カード一覧の表示には JavaScript が必要です。 JavaScript is required to display the catalog.</noscript>
+</main>
+<footer class="frame footer"><span>TRAPPER</span><a href="#top" id="back">ページ上部へ</a></footer>
+</body>
+</html>
