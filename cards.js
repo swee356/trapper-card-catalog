@@ -16,6 +16,7 @@ globalThis.trapperCards = [
         "upgraded": "Deal [green]9[/green] damage."
       }
     },
+    "canUpgrade": true,
     "cost": 1,
     "upgradedCost": 1,
     "keywords": [],
@@ -38,6 +39,7 @@ globalThis.trapperCards = [
         "upgraded": "Gain [green]8[/green] Block."
       }
     },
+    "canUpgrade": true,
     "cost": 1,
     "upgradedCost": 1,
     "keywords": [],
@@ -60,6 +62,7 @@ globalThis.trapperCards = [
         "upgraded": "Set a [gold]trap[/gold] with [green]15[/green] HP."
       }
     },
+    "canUpgrade": true,
     "cost": 1,
     "upgradedCost": 1,
     "keywords": [],
@@ -82,6 +85,30 @@ globalThis.trapperCards = [
         "upgraded": "Deploy a [gold]Drone[/gold] with [green]23[/green] HP."
       }
     },
+    "canUpgrade": true,
+    "cost": 1,
+    "upgradedCost": 1,
+    "keywords": [],
+    "upgradedKeywords": []
+  },
+  {
+    "id": "BACK_TRAP",
+    "rarity": "Common",
+    "type": "Skill",
+    "image": "back_trap.png",
+    "strings": {
+      "ja": {
+        "title": "バックトラップ",
+        "normal": "HP8の[gold]罠[/gold]を設置する。\nカードを2枚引く。",
+        "upgraded": "HP[green]12[/green]の[gold]罠[/gold]を設置する。\nカードを2枚引く。"
+      },
+      "en": {
+        "title": "Back Trap",
+        "normal": "Set a [gold]trap[/gold] with 8 HP. Draw 2 cards.",
+        "upgraded": "Set a [gold]trap[/gold] with [green]12[/green] HP. Draw 2 cards."
+      }
+    },
+    "canUpgrade": true,
     "cost": 1,
     "upgradedCost": 1,
     "keywords": [],
@@ -104,28 +131,30 @@ globalThis.trapperCards = [
         "upgraded": "Set a [gold]Bear Trap[/gold] with [green]8[/green] HP."
       }
     },
+    "canUpgrade": true,
     "cost": 0,
     "upgradedCost": 0,
     "keywords": [],
     "upgradedKeywords": []
   },
   {
-    "id": "COORDINATED_DEFENSE",
+    "id": "COORDINATED_ATTACK",
     "rarity": "Common",
-    "type": "Skill",
-    "image": "coordinated_defense.png",
+    "type": "Attack",
+    "image": "coordinated_attack.png",
     "strings": {
       "ja": {
-        "title": "守りの連携",
-        "normal": "3ブロックを得る。\n[gold]ドローン[/gold]が存在している場合、さらに3ブロックを得る。",
-        "upgraded": "[green]5[/green]ブロックを得る。\n[gold]ドローン[/gold]が存在している場合、さらに[green]5[/green]ブロックを得る。"
+        "title": "連携攻撃",
+        "normal": "4ダメージを与える。\n[gold]ドローン[/gold]が存在している場合、さらに2ダメージを与える。",
+        "upgraded": "[green]6[/green]ダメージを与える。\n[gold]ドローン[/gold]が存在している場合、さらに[green]3[/green]ダメージを与える。"
       },
       "en": {
-        "title": "Coordinated Defense",
-        "normal": "Gain 3 Block.\nIf an allied [gold]Drone[/gold] is in play, gain another 3 Block.",
-        "upgraded": "Gain [green]5[/green] Block.\nIf an allied [gold]Drone[/gold] is in play, gain another [green]5[/green] Block."
+        "title": "Coordinated Attack",
+        "normal": "Deal 4 damage. If an allied [gold]drone[/gold] is present, deal 2 additional damage.",
+        "upgraded": "Deal [green]6[/green] damage. If an allied [gold]drone[/gold] is present, deal [green]3[/green] additional damage."
       }
     },
+    "canUpgrade": true,
     "cost": 0,
     "upgradedCost": 0,
     "keywords": [],
@@ -148,6 +177,7 @@ globalThis.trapperCards = [
         "upgraded": "Deploy a [gold]Drone[/gold] with [green]30[/green] HP."
       }
     },
+    "canUpgrade": true,
     "cost": 1,
     "upgradedCost": 1,
     "keywords": [],
@@ -170,8 +200,55 @@ globalThis.trapperCards = [
         "upgraded": "Deal [green]7[/green] damage.\nDeploy a [gold]Drone[/gold] with [green]23[/green] HP."
       }
     },
+    "canUpgrade": true,
     "cost": 1,
     "upgradedCost": 1,
+    "keywords": [],
+    "upgradedKeywords": []
+  },
+  {
+    "id": "DUCK",
+    "rarity": "Common",
+    "type": "Skill",
+    "image": "duck.png",
+    "strings": {
+      "ja": {
+        "title": "身を屈める",
+        "normal": "8ブロックを得る。",
+        "upgraded": "[green]11[/green]ブロックを得る。"
+      },
+      "en": {
+        "title": "Duck",
+        "normal": "Gain 8 Block.",
+        "upgraded": "Gain [green]11[/green] Block."
+      }
+    },
+    "canUpgrade": true,
+    "cost": 1,
+    "upgradedCost": 1,
+    "keywords": [],
+    "upgradedKeywords": []
+  },
+  {
+    "id": "EMERGENCY_COVER",
+    "rarity": "Common",
+    "type": "Skill",
+    "image": "emergency_cover.png",
+    "strings": {
+      "ja": {
+        "title": "緊急遮蔽",
+        "normal": "3ブロックを得る。\n[gold]罠[/gold]が存在している場合、さらに2ブロックを得る。",
+        "upgraded": "[green]4[/green]ブロックを得る。\n[gold]罠[/gold]が存在している場合、さらに[green]3[/green]ブロックを得る。"
+      },
+      "en": {
+        "title": "Emergency Cover",
+        "normal": "Gain 3 Block. If an allied [gold]trap[/gold] is present, gain 2 more Block.",
+        "upgraded": "Gain [green]4[/green] Block. If an allied [gold]trap[/gold] is present, gain [green]3[/green] more Block."
+      }
+    },
+    "canUpgrade": true,
+    "cost": 0,
+    "upgradedCost": 0,
     "keywords": [],
     "upgradedKeywords": []
   },
@@ -192,6 +269,7 @@ globalThis.trapperCards = [
         "upgraded": "Deploy a [gold]Drone[/gold] with [green]10[/green] HP."
       }
     },
+    "canUpgrade": true,
     "cost": 0,
     "upgradedCost": 0,
     "keywords": [],
@@ -214,28 +292,30 @@ globalThis.trapperCards = [
         "upgraded": "Set a [gold]Poison Trap[/gold] with [green]10[/green] HP."
       }
     },
+    "canUpgrade": true,
     "cost": 1,
     "upgradedCost": 1,
     "keywords": [],
     "upgradedKeywords": []
   },
   {
-    "id": "POMMEL_TRAP",
+    "id": "POMMEL_DRONE",
     "rarity": "Common",
     "type": "Skill",
-    "image": "pommel_trap.png",
+    "image": "pommel_drone.png",
     "strings": {
       "ja": {
-        "title": "ポンメルトラップ",
-        "normal": "HP8の[gold]罠[/gold]を設置する。\nカードを1枚引く。",
-        "upgraded": "HP[green]10[/green]の[gold]罠[/gold]を設置する。\nカードを[green]2[/green]枚引く。"
+        "title": "ポンメルドローン",
+        "normal": "HP13の[gold]ドローン[/gold]を設置する。\nカードを1枚引く。",
+        "upgraded": "HP[green]18[/green]の[gold]ドローン[/gold]を設置する。\nカードを[green]2[/green]枚引く。"
       },
       "en": {
-        "title": "Pommel Trap",
-        "normal": "Set a [gold]trap[/gold] with 8 HP.\nDraw 1 card(s).",
-        "upgraded": "Set a [gold]trap[/gold] with [green]10[/green] HP.\nDraw [green]2[/green] card(s)."
+        "title": "Pommel Drone",
+        "normal": "Deploy a [gold]drone[/gold] with 13 HP. Draw 1 card(s).",
+        "upgraded": "Deploy a [gold]drone[/gold] with [green]18[/green] HP. Draw [green]2[/green] card(s)."
       }
     },
+    "canUpgrade": true,
     "cost": 1,
     "upgradedCost": 1,
     "keywords": [],
@@ -258,6 +338,7 @@ globalThis.trapperCards = [
         "upgraded": "Deal [green]8[/green] damage.\nGain [green]6[/green] Block."
       }
     },
+    "canUpgrade": true,
     "cost": 1,
     "upgradedCost": 1,
     "keywords": [],
@@ -280,6 +361,7 @@ globalThis.trapperCards = [
         "upgraded": "Gain [green]9[/green] Block.\nDeploy a [gold]Drone[/gold] with [green]20[/green] HP."
       }
     },
+    "canUpgrade": true,
     "cost": 1,
     "upgradedCost": 1,
     "keywords": [],
@@ -293,15 +375,16 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "罠隠れ",
-        "normal": "6ブロックを得る。\nHP5の[gold]罠[/gold]を設置する。",
-        "upgraded": "[green]8[/green]ブロックを得る。\nHP[green]7[/green]の[gold]罠[/gold]を設置する。"
+        "normal": "7ブロックを得る。\nHP5の[gold]罠[/gold]を設置する。",
+        "upgraded": "[green]9[/green]ブロックを得る。\nHP[green]7[/green]の[gold]罠[/gold]を設置する。"
       },
       "en": {
         "title": "Trap Cover",
-        "normal": "Gain 6 Block.\nSet a [gold]trap[/gold] with 5 HP.",
-        "upgraded": "Gain [green]8[/green] Block.\nSet a [gold]trap[/gold] with [green]7[/green] HP."
+        "normal": "Gain 7 Block.\nSet a [gold]trap[/gold] with 5 HP.",
+        "upgraded": "Gain [green]9[/green] Block.\nSet a [gold]trap[/gold] with [green]7[/green] HP."
       }
     },
+    "canUpgrade": true,
     "cost": 1,
     "upgradedCost": 1,
     "keywords": [],
@@ -315,15 +398,16 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "トラップストライク",
-        "normal": "5ダメージを[b]2[/b]回与える。\nブロックされた分とオーバーキル分も含めた合計ダメージに等しい最大HPの[gold]罠[/gold]を設置する。",
-        "upgraded": "[green]7[/green]ダメージを[b]2[/b]回与える。\nブロックされた分とオーバーキル分も含めた合計ダメージに等しい最大HPの[gold]罠[/gold]を設置する。"
+        "normal": "5ダメージを2回与える。\n与えたダメージの合計に等しい最大HPの[gold]罠[/gold]を設置する。",
+        "upgraded": "[green]7[/green]ダメージを2回与える。\n与えたダメージの合計に等しい最大HPの[gold]罠[/gold]を設置する。"
       },
       "en": {
         "title": "Trap Strike",
-        "normal": "Deal 5 damage [b]twice[/b].\nSet a [gold]trap[/gold] with Max HP equal to the total damage dealt, including blocked and overkill damage.",
-        "upgraded": "Deal [green]7[/green] damage [b]twice[/b].\nSet a [gold]trap[/gold] with Max HP equal to the total damage dealt, including blocked and overkill damage."
+        "normal": "Deal 5 damage twice.\nSet a [gold]trap[/gold] with Max HP equal to the total damage dealt, including blocked and overkill damage.",
+        "upgraded": "Deal [green]7[/green] damage twice.\nSet a [gold]trap[/gold] with Max HP equal to the total damage dealt, including blocked and overkill damage."
       }
     },
+    "canUpgrade": true,
     "cost": 2,
     "upgradedCost": 2,
     "keywords": [],
@@ -337,15 +421,16 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "罠投げ",
-        "normal": "HP15の[gold]罠[/gold]を設置する。",
-        "upgraded": "HP[green]20[/green]の[gold]罠[/gold]を設置する。"
+        "normal": "HP8の[gold]罠[/gold]を2つ設置する。",
+        "upgraded": "HP[green]12[/green]の[gold]罠[/gold]を2つ設置する。"
       },
       "en": {
         "title": "Trap Toss",
-        "normal": "Set a [gold]trap[/gold] with 15 HP.",
-        "upgraded": "Set a [gold]trap[/gold] with [green]20[/green] HP."
+        "normal": "Set 2 [gold]traps[/gold] with 8 HP each.",
+        "upgraded": "Set 2 [gold]traps[/gold] with [green]12[/green] HP each."
       }
     },
+    "canUpgrade": true,
     "cost": 1,
     "upgradedCost": 1,
     "keywords": [],
@@ -368,6 +453,7 @@ globalThis.trapperCards = [
         "upgraded": "At the start of your turn, deploy a [gold]Drone[/gold] with [green]23[/green] HP."
       }
     },
+    "canUpgrade": true,
     "cost": 1,
     "upgradedCost": 1,
     "keywords": [],
@@ -390,6 +476,7 @@ globalThis.trapperCards = [
         "upgraded": "At the start of your turn, set a [gold]trap[/gold] with [green]15[/green] HP."
       }
     },
+    "canUpgrade": true,
     "cost": 1,
     "upgradedCost": 1,
     "keywords": [],
@@ -403,8 +490,8 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "自動射撃",
-        "normal": "[gold]罠[/gold]か[gold]ドローン[/gold]を設置するたび、ランダムな敵1体に3ダメージを与える。",
-        "upgraded": "[gold]罠[/gold]か[gold]ドローン[/gold]を設置するたび、ランダムな敵1体に[green]5[/green]ダメージを与える。"
+        "normal": "[gold]罠[/gold]と[gold]ドローン[/gold]の設置時、ランダムな敵に3ダメージを与える。",
+        "upgraded": "[gold]罠[/gold]と[gold]ドローン[/gold]の設置時、ランダムな敵に[green]5[/green]ダメージを与える。"
       },
       "en": {
         "title": "Automatic Fire",
@@ -412,8 +499,32 @@ globalThis.trapperCards = [
         "upgraded": "Whenever you deploy a [gold]trap[/gold] or [gold]Drone[/gold], deal [green]5[/green] damage to a random enemy."
       }
     },
+    "canUpgrade": true,
     "cost": 1,
     "upgradedCost": 1,
+    "keywords": [],
+    "upgradedKeywords": []
+  },
+  {
+    "id": "CHECK_ESCAPE_ROUTE",
+    "rarity": "Uncommon",
+    "type": "Skill",
+    "image": "check_escape_route.png",
+    "strings": {
+      "ja": {
+        "title": "退路の確認",
+        "normal": "11ブロックを得る。\n手札のカード1枚を山札の上に戻す。",
+        "upgraded": "[green]14[/green]ブロックを得る。\n手札のカード1枚を山札の上に戻す。"
+      },
+      "en": {
+        "title": "Check Escape Route",
+        "normal": "Gain 11 Block. Put a card from your hand on top of your draw pile.",
+        "upgraded": "Gain [green]14[/green] Block. Put a card from your hand on top of your draw pile."
+      }
+    },
+    "canUpgrade": true,
+    "cost": 2,
+    "upgradedCost": 2,
     "keywords": [],
     "upgradedKeywords": []
   },
@@ -425,20 +536,19 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "防衛命令",
-        "normal": "味方の[gold]罠[/gold]すべてのターン終了時のブロックを、今すぐ[b]1[/b]回発動する。",
-        "upgraded": "味方の[gold]罠[/gold]すべてのターン終了時のブロックを、今すぐ[b]1[/b]回発動する。"
+        "normal": "存在している[gold]罠[/gold]のターン終了時のブロックを今すぐ2回発動する。",
+        "upgraded": "存在している[gold]罠[/gold]のターン終了時のブロックを今すぐ[green]3[/green]回発動する。"
       },
       "en": {
         "title": "Defense Order",
-        "normal": "Immediately trigger the end-of-turn Block of all allied [gold]traps[/gold] [b]once[/b].",
-        "upgraded": "Immediately trigger the end-of-turn Block of all allied [gold]traps[/gold] [b]once[/b]."
+        "normal": "Immediately trigger the end-of-turn Block of all allied [gold]traps[/gold] 2 times.",
+        "upgraded": "Immediately trigger the end-of-turn Block of all allied [gold]traps[/gold] [green]3[/green] times."
       }
     },
+    "canUpgrade": true,
     "cost": 1,
     "upgradedCost": 1,
-    "keywords": [
-      "Exhaust"
-    ],
+    "keywords": [],
     "upgradedKeywords": []
   },
   {
@@ -449,15 +559,16 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "防衛態勢",
-        "normal": "自分の[gold]罠[/gold][b]1[/b]個あたりに得られるブロックが[b]1[/b]増加する。",
-        "upgraded": "自分の[gold]罠[/gold][b]1[/b]個あたりに得られるブロックが[b]1[/b]増加する。"
+        "normal": "存在しているすべての[gold]罠[/gold]から得られるブロックが1増加する。",
+        "upgraded": "存在しているすべての[gold]罠[/gold]から得られるブロックが1増加する。"
       },
       "en": {
         "title": "Defensive Stance",
-        "normal": "Gain [b]1[/b] additional Block from each of your [gold]traps[/gold].",
-        "upgraded": "Gain [b]1[/b] additional Block from each of your [gold]traps[/gold]."
+        "normal": "Gain 1 additional Block from each of your [gold]traps[/gold].",
+        "upgraded": "Gain 1 additional Block from each of your [gold]traps[/gold]."
       }
     },
+    "canUpgrade": true,
     "cost": 2,
     "upgradedCost": 1,
     "keywords": [],
@@ -471,16 +582,17 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "指向性爆発",
-        "normal": "敵1体に[gold]指向性爆発[/gold]を付与する。次の自分のターン開始まで、自分の[gold]罠[/gold]が破壊されると、その敵にだけ爆発ダメージを与え、そのダメージが[b]3[/b]増加する。",
-        "upgraded": "敵1体に[gold]指向性爆発[/gold]を付与する。次の自分のターン開始まで、自分の[gold]罠[/gold]が破壊されると、その敵にだけ爆発ダメージを与え、そのダメージが[b]3[/b]増加する。"
+        "normal": "敵を指定する。\n次のターン開始時まで、破壊された[gold]罠[/gold]は指定した敵のみにダメージを与え、ダメージが3増加する。",
+        "upgraded": "敵を指定する。\n次のターン開始時まで、破壊された[gold]罠[/gold]は指定した敵のみにダメージを与え、ダメージが[green]5[/green]増加する。"
       },
       "en": {
         "title": "Directional Explosion",
-        "normal": "Apply [gold]Directional Explosion[/gold] to an enemy. Until the start of your next turn, your [gold]traps[/gold] deal explosion damage only to that enemy and deal [b]3[/b] additional damage.",
-        "upgraded": "Apply [gold]Directional Explosion[/gold] to an enemy. Until the start of your next turn, your [gold]traps[/gold] deal explosion damage only to that enemy and deal [b]3[/b] additional damage."
+        "normal": "Choose an enemy.\nUntil the start of your next turn, your [gold]traps[/gold] deal explosion damage only to that enemy and deal 3 additional damage.",
+        "upgraded": "Choose an enemy.\nUntil the start of your next turn, your [gold]traps[/gold] deal explosion damage only to that enemy and deal [green]5[/green] additional damage."
       }
     },
-    "cost": 2,
+    "canUpgrade": true,
+    "cost": 1,
     "upgradedCost": 1,
     "keywords": [],
     "upgradedKeywords": []
@@ -493,15 +605,16 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "エリートドローン",
-        "normal": "HP50の[gold]エリートドローン[/gold]を設置する。",
+        "normal": "HP40の[gold]エリートドローン[/gold]を設置する。",
         "upgraded": "HP[green]60[/green]の[gold]エリートドローン[/gold]を設置する。"
       },
       "en": {
         "title": "Elite Drone",
-        "normal": "Deploy an [gold]Elite Drone[/gold] with 50 HP.",
+        "normal": "Deploy an [gold]Elite Drone[/gold] with 40 HP.",
         "upgraded": "Deploy an [gold]Elite Drone[/gold] with [green]60[/green] HP."
       }
     },
+    "canUpgrade": true,
     "cost": 2,
     "upgradedCost": 2,
     "keywords": [],
@@ -515,20 +628,44 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "射撃命令",
-        "normal": "味方の[gold]ドローン[/gold]すべてのターン終了時の攻撃を、今すぐ[b]1[/b]回発動する。",
-        "upgraded": "味方の[gold]ドローン[/gold]すべてのターン終了時の攻撃を、今すぐ[b]1[/b]回発動する。"
+        "normal": "存在している[gold]ドローン[/gold]のターン終了時の攻撃を今すぐ1回発動する。",
+        "upgraded": "存在している[gold]ドローン[/gold]のターン終了時の攻撃を今すぐ1回発動する。"
       },
       "en": {
         "title": "Fire Order",
-        "normal": "Immediately trigger the end-of-turn attack of all allied [gold]Drones[/gold] [b]once[/b].",
-        "upgraded": "Immediately trigger the end-of-turn attack of all allied [gold]Drones[/gold] [b]once[/b]."
+        "normal": "Immediately trigger the end-of-turn attack of all allied [gold]Drones[/gold] once.",
+        "upgraded": "Immediately trigger the end-of-turn attack of all allied [gold]Drones[/gold] once."
       }
     },
+    "canUpgrade": true,
     "cost": 1,
     "upgradedCost": 1,
     "keywords": [
       "Exhaust"
     ],
+    "upgradedKeywords": []
+  },
+  {
+    "id": "FOCUSED_BOMBARDMENT",
+    "rarity": "Uncommon",
+    "type": "Attack",
+    "image": "focused_bombardment.png",
+    "strings": {
+      "ja": {
+        "title": "集中砲撃",
+        "normal": "15ダメージを与える。\n[gold]マーク[/gold]が付与されている場合、このダメージが8上昇する。",
+        "upgraded": "[green]20[/green]ダメージを与える。\n[gold]マーク[/gold]が付与されている場合、このダメージが[green]10[/green]上昇する。"
+      },
+      "en": {
+        "title": "Focused Bombardment",
+        "normal": "Deal 15 damage. If the target has [gold]Mark[/gold], increase this damage by 8.",
+        "upgraded": "Deal [green]20[/green] damage. If the target has [gold]Mark[/gold], increase this damage by [green]10[/green]."
+      }
+    },
+    "canUpgrade": true,
+    "cost": 2,
+    "upgradedCost": 2,
+    "keywords": [],
     "upgradedKeywords": []
   },
   {
@@ -539,18 +676,21 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "強制爆破",
-        "normal": "味方の[gold]罠[/gold]をすべて破壊する。この効果で破壊された[gold]罠[/gold]の反動ダメージを受けない。",
-        "upgraded": "味方の[gold]罠[/gold]をすべて破壊する。この効果で破壊された[gold]罠[/gold]の反動ダメージを受けない。"
+        "normal": "存在しているすべての[gold]罠[/gold]を破壊する。",
+        "upgraded": "存在しているすべての[gold]罠[/gold]を破壊する。\nこの効果による破壊時、自身はダメージを受けない。"
       },
       "en": {
         "title": "Forced Detonation",
-        "normal": "Destroy all allied [gold]traps[/gold]. [gold]Traps[/gold] destroyed this way deal no recoil damage.",
-        "upgraded": "Destroy all allied [gold]traps[/gold]. [gold]Traps[/gold] destroyed this way deal no recoil damage."
+        "normal": "Destroy all allied [gold]traps[/gold].",
+        "upgraded": "Destroy all allied [gold]traps[/gold].\nYou take no recoil damage from this destruction."
       }
     },
-    "cost": 2,
-    "upgradedCost": 2,
-    "keywords": [],
+    "canUpgrade": true,
+    "cost": 1,
+    "upgradedCost": 1,
+    "keywords": [
+      "Retain"
+    ],
     "upgradedKeywords": [
       "Retain"
     ]
@@ -563,17 +703,18 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "フォーメーション:防衛",
-        "normal": "自分の[gold]ドローン[/gold]の攻撃ダメージが[b]1[/b]減少する。各[gold]ドローン[/gold]は初めて破壊されるダメージを受けたとき、HP[b]1[/b]で生き残る。同時に適用できる[gold]フォーメーション[/gold]は[b]1[/b]つまで。",
-        "upgraded": "自分の[gold]ドローン[/gold]の攻撃ダメージが[b]1[/b]減少する。各[gold]ドローン[/gold]は初めて破壊されるダメージを受けたとき、HP[b]1[/b]で生き残る。同時に適用できる[gold]フォーメーション[/gold]は[b]1[/b]つまで。"
+        "normal": "[gold]ドローン[/gold]の攻撃ダメージが1減少する。\nそれぞれの[gold]ドローン[/gold]が破壊されるダメージを受けた時、一度だけHP1で耐える。",
+        "upgraded": "[gold]ドローン[/gold]の攻撃ダメージが1減少する。\nそれぞれの[gold]ドローン[/gold]が破壊されるダメージを受けた時、一度だけHP1で耐える。"
       },
       "en": {
         "title": "Formation: Defense",
-        "normal": "Your [gold]Drones[/gold] deal [b]1[/b] less damage. Each [gold]Drone[/gold] survives its first lethal hit with [b]1[/b] HP. Only one [gold]Formation[/gold] can be active at a time.",
-        "upgraded": "Your [gold]Drones[/gold] deal [b]1[/b] less damage. Each [gold]Drone[/gold] survives its first lethal hit with [b]1[/b] HP. Only one [gold]Formation[/gold] can be active at a time."
+        "normal": "Your [gold]Drones[/gold] deal 1 less damage. Each [gold]Drone[/gold] survives its first lethal hit with 1 HP. Only one [gold]Formation[/gold] can be active at a time.",
+        "upgraded": "Your [gold]Drones[/gold] deal 1 less damage. Each [gold]Drone[/gold] survives its first lethal hit with 1 HP. Only one [gold]Formation[/gold] can be active at a time."
       }
     },
-    "cost": 2,
-    "upgradedCost": 1,
+    "canUpgrade": true,
+    "cost": 1,
+    "upgradedCost": 0,
     "keywords": [],
     "upgradedKeywords": []
   },
@@ -585,16 +726,40 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "フォーメーション:射撃",
-        "normal": "自分の[gold]ドローン[/gold]の攻撃ダメージが[b]2[/b]増加し、受けるダメージが[b]1[/b]増加する。同時に適用できる[gold]フォーメーション[/gold]は[b]1[/b]つまで。",
-        "upgraded": "自分の[gold]ドローン[/gold]の攻撃ダメージが[b]2[/b]増加し、受けるダメージが[b]1[/b]増加する。同時に適用できる[gold]フォーメーション[/gold]は[b]1[/b]つまで。"
+        "normal": "[gold]ドローン[/gold]の攻撃ダメージが2増加する。\n[gold]ドローン[/gold]が受けるダメージが1増加する。",
+        "upgraded": "[gold]ドローン[/gold]の攻撃ダメージが2増加する。\n[gold]ドローン[/gold]が受けるダメージが1増加する。"
       },
       "en": {
         "title": "Formation: Offense",
-        "normal": "Your [gold]Drones[/gold] deal [b]2[/b] more damage and take [b]1[/b] more damage. Only one [gold]Formation[/gold] can be active at a time.",
-        "upgraded": "Your [gold]Drones[/gold] deal [b]2[/b] more damage and take [b]1[/b] more damage. Only one [gold]Formation[/gold] can be active at a time."
+        "normal": "Your [gold]Drones[/gold] deal 2 more damage and take 1 more damage. Only one [gold]Formation[/gold] can be active at a time.",
+        "upgraded": "Your [gold]Drones[/gold] deal 2 more damage and take 1 more damage. Only one [gold]Formation[/gold] can be active at a time."
       }
     },
-    "cost": 2,
+    "canUpgrade": true,
+    "cost": 1,
+    "upgradedCost": 0,
+    "keywords": [],
+    "upgradedKeywords": []
+  },
+  {
+    "id": "GROUND_ZERO",
+    "rarity": "Uncommon",
+    "type": "Attack",
+    "image": "ground_zero.png",
+    "strings": {
+      "ja": {
+        "title": "グラウンド・ゼロ",
+        "normal": "8ダメージを与える。\n前のターンに[gold]罠[/gold]が破壊されている場合、さらに敵全体に6ダメージを与える。",
+        "upgraded": "[green]13[/green]ダメージを与える。\n前のターンに[gold]罠[/gold]が破壊されている場合、さらに敵全体に[green]9[/green]ダメージを与える。"
+      },
+      "en": {
+        "title": "Ground Zero",
+        "normal": "Deal 8 damage. If one of your [gold]traps[/gold] was destroyed last round, deal 6 damage to all enemies.",
+        "upgraded": "Deal [green]13[/green] damage. If one of your [gold]traps[/gold] was destroyed last round, deal [green]9[/green] damage to all enemies."
+      }
+    },
+    "canUpgrade": true,
+    "cost": 1,
     "upgradedCost": 1,
     "keywords": [],
     "upgradedKeywords": []
@@ -607,16 +772,17 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "マーク",
-        "normal": "5ダメージを与え、[gold]マーク[/gold][b]1[/b]を付与する。",
-        "upgraded": "[green]8[/green]ダメージを与え、[gold]マーク[/gold][b]1[/b]を付与する。"
+        "normal": "6ダメージを与え、[gold]マーク[/gold]1を付与する。",
+        "upgraded": "[green]9[/green]ダメージを与え、[gold]マーク[/gold]1を付与する。"
       },
       "en": {
         "title": "Mark",
-        "normal": "Deal 5 damage and apply [b]1[/b] [gold]Mark[/gold].",
-        "upgraded": "Deal [green]8[/green] damage and apply [b]1[/b] [gold]Mark[/gold]."
+        "normal": "Deal 6 damage and apply 1 [gold]Mark[/gold].",
+        "upgraded": "Deal [green]9[/green] damage and apply 1 [gold]Mark[/gold]."
       }
     },
-    "cost": 2,
+    "canUpgrade": true,
+    "cost": 1,
     "upgradedCost": 1,
     "keywords": [],
     "upgradedKeywords": []
@@ -629,15 +795,39 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "大量設置",
-        "normal": "HP9の[gold]罠[/gold]を[b]X[/b]個設置する。",
-        "upgraded": "HP[green]13[/green]の[gold]罠[/gold]を[b]X[/b]個設置する。"
+        "normal": "HP8の[gold]罠[/gold]をX個設置する。",
+        "upgraded": "HP8の[gold]罠[/gold]をX+1個設置する。"
       },
       "en": {
         "title": "Mass Deployment",
-        "normal": "Set [b]X[/b] [gold]traps[/gold] with 9 HP each.",
-        "upgraded": "Set [b]X[/b] [gold]traps[/gold] with [green]13[/green] HP each."
+        "normal": "Set X [gold]traps[/gold] with 8 HP each.",
+        "upgraded": "Set X+1 [gold]traps[/gold] with 8 HP each."
       }
     },
+    "canUpgrade": true,
+    "cost": "X",
+    "upgradedCost": "X",
+    "keywords": [],
+    "upgradedKeywords": []
+  },
+  {
+    "id": "MASS_DRONE_DEPLOYMENT",
+    "rarity": "Uncommon",
+    "type": "Skill",
+    "image": "mass_drone_deployment.png",
+    "strings": {
+      "ja": {
+        "title": "大量展開",
+        "normal": "HP14の[gold]ドローン[/gold]をX個設置する。",
+        "upgraded": "HP14の[gold]ドローン[/gold]をX+1個設置する。"
+      },
+      "en": {
+        "title": "Mass Drone Deployment",
+        "normal": "Deploy X [gold]drones[/gold] with 14 HP each.",
+        "upgraded": "Deploy X+1 [gold]drones[/gold] with 14 HP each."
+      }
+    },
+    "canUpgrade": true,
     "cost": "X",
     "upgradedCost": "X",
     "keywords": [],
@@ -651,15 +841,16 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "小型手榴弾",
-        "normal": "10ダメージを与える。",
-        "upgraded": "[green]15[/green]ダメージを与える。"
+        "normal": "12ダメージを与える。",
+        "upgraded": "[green]18[/green]ダメージを与える。"
       },
       "en": {
         "title": "Mini Grenade",
-        "normal": "Deal 10 damage.",
-        "upgraded": "Deal [green]15[/green] damage."
+        "normal": "Deal 12 damage.",
+        "upgraded": "Deal [green]18[/green] damage."
       }
     },
+    "canUpgrade": true,
     "cost": 1,
     "upgradedCost": 1,
     "keywords": [],
@@ -673,15 +864,16 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "迫撃砲",
-        "normal": "敵全体に14ダメージを与える。",
+        "normal": "敵全体に15ダメージを与える。",
         "upgraded": "敵全体に[green]20[/green]ダメージを与える。"
       },
       "en": {
         "title": "Mortar",
-        "normal": "Deal 14 damage to all enemies.",
+        "normal": "Deal 15 damage to all enemies.",
         "upgraded": "Deal [green]20[/green] damage to all enemies."
       }
     },
+    "canUpgrade": true,
     "cost": 2,
     "upgradedCost": 2,
     "keywords": [],
@@ -695,8 +887,8 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "C4の設置",
-        "normal": "敵1体に[gold]C4[/gold]を10付与する。この戦闘でまだ「[gold]C4の起爆[/gold]」を作成していなければ、手札に[b]1[/b]枚作成する。",
-        "upgraded": "敵1体に[gold]C4[/gold]を[green]15[/green]付与する。この戦闘でまだ「[gold]C4の起爆[/gold]」を作成していなければ、手札に[b]1[/b]枚作成する。"
+        "normal": "敵に[gold]C4[/gold] 10を付与する。\nまだ作成していない場合、手札に「[gold]C4の起爆[/gold]」を作成する。",
+        "upgraded": "敵に[gold]C4[/gold] [green]15[/green]を付与する。\nまだ作成していない場合、手札に「[gold]C4の起爆[/gold]」を作成する。"
       },
       "en": {
         "title": "Place C4",
@@ -704,6 +896,7 @@ globalThis.trapperCards = [
         "upgraded": "Apply [green]15[/green] [gold]C4[/gold] to an enemy. If you have not created a [gold]Detonate C4[/gold] this combat, add one to your hand."
       }
     },
+    "canUpgrade": true,
     "cost": 1,
     "upgradedCost": 1,
     "keywords": [],
@@ -717,15 +910,68 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "保護",
-        "normal": "味方の[gold]罠[/gold]と[gold]ドローン[/gold]すべてが12ブロックを得る。",
-        "upgraded": "味方の[gold]罠[/gold]と[gold]ドローン[/gold]すべてが[green]16[/green]ブロックを得る。"
+        "normal": "あなたの[gold]設置物[/gold]すべてが12ブロックを得る。\nこのブロックは[gold]敏捷[/gold]や[gold]脆弱[/gold]などのブロック増減効果を受けない。",
+        "upgraded": "あなたの[gold]設置物[/gold]すべてが[green]16[/green]ブロックを得る。\nこのブロックは[gold]敏捷[/gold]や[gold]脆弱[/gold]などのブロック増減効果を受けない。"
       },
       "en": {
         "title": "Protection",
-        "normal": "All allied [gold]traps[/gold] and [gold]Drones[/gold] gain 12 Block.",
-        "upgraded": "All allied [gold]traps[/gold] and [gold]Drones[/gold] gain [green]16[/green] Block."
+        "normal": "All your [gold]constructs[/gold] gain 12 Block.\nThis Block is unaffected by modifiers such as [gold]Dexterity[/gold] and [gold]Frail[/gold].",
+        "upgraded": "All your [gold]constructs[/gold] gain [green]16[/green] Block.\nThis Block is unaffected by modifiers such as [gold]Dexterity[/gold] and [gold]Frail[/gold]."
       }
     },
+    "canUpgrade": true,
+    "cost": 1,
+    "upgradedCost": 1,
+    "keywords": [],
+    "upgradedKeywords": []
+  },
+  {
+    "id": "RECON_DRONE",
+    "rarity": "Uncommon",
+    "type": "Skill",
+    "image": "recon_drone.png",
+    "strings": {
+      "ja": {
+        "title": "偵察ドローン",
+        "normal": "HP5の[gold]偵察ドローン[/gold]を設置する。",
+        "upgraded": "HP[green]8[/green]の[gold]偵察ドローン[/gold]を設置する。"
+      },
+      "en": {
+        "title": "Recon Drone",
+        "normal": "Deploy a [gold]Recon Drone[/gold] with 5 HP.",
+        "upgraded": "Deploy a [gold]Recon Drone[/gold] with [green]8[/green] HP."
+      }
+    },
+    "canUpgrade": true,
+    "cost": 0,
+    "upgradedCost": 0,
+    "keywords": [
+      "Innate",
+      "Exhaust"
+    ],
+    "upgradedKeywords": [
+      "Innate",
+      "Exhaust"
+    ]
+  },
+  {
+    "id": "SOLO_OPERATION",
+    "rarity": "Uncommon",
+    "type": "Skill",
+    "image": "solo_operation.png",
+    "strings": {
+      "ja": {
+        "title": "単独行動",
+        "normal": "4ブロックを得る。\n[gold]罠[/gold]と[gold]ドローン[/gold]が存在していない時、さらに4ブロックを得る。",
+        "upgraded": "[green]6[/green]ブロックを得る。\n[gold]罠[/gold]と[gold]ドローン[/gold]が存在していない時、さらに[green]6[/green]ブロックを得る。"
+      },
+      "en": {
+        "title": "Solo Operation",
+        "normal": "Gain 4 Block. If no allied [gold]traps[/gold] or [gold]drones[/gold] are present, gain 4 more Block.",
+        "upgraded": "Gain [green]6[/green] Block. If no allied [gold]traps[/gold] or [gold]drones[/gold] are present, gain [green]6[/green] more Block."
+      }
+    },
+    "canUpgrade": true,
     "cost": 1,
     "upgradedCost": 1,
     "keywords": [],
@@ -739,8 +985,8 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "安定した展開",
-        "normal": "[gold]罠[/gold]か[gold]ドローン[/gold]を設置するたび、2ブロックを得る。",
-        "upgraded": "[gold]罠[/gold]か[gold]ドローン[/gold]を設置するたび、[green]3[/green]ブロックを得る。"
+        "normal": "[gold]罠[/gold]と[gold]ドローン[/gold]の設置時、2ブロックを得る。",
+        "upgraded": "[gold]罠[/gold]と[gold]ドローン[/gold]の設置時、[green]3[/green]ブロックを得る。"
       },
       "en": {
         "title": "Stable Deployment",
@@ -748,6 +994,7 @@ globalThis.trapperCards = [
         "upgraded": "Whenever you deploy a [gold]trap[/gold] or [gold]Drone[/gold], gain [green]3[/green] Block."
       }
     },
+    "canUpgrade": true,
     "cost": 1,
     "upgradedCost": 1,
     "keywords": [],
@@ -761,15 +1008,16 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "作戦行動",
-        "normal": "カードを2枚引く。手札のカードを[b]1[/b]枚[gold]廃棄[/gold]する。",
-        "upgraded": "カードを[green]3[/green]枚引く。手札のカードを[b]1[/b]枚[gold]廃棄[/gold]する。"
+        "normal": "カードを1枚引く。\n手札のカードを1枚[gold]廃棄[/gold]する。",
+        "upgraded": "カードを[green]2[/green]枚引く。\n手札のカードを1枚[gold]廃棄[/gold]する。"
       },
       "en": {
         "title": "Tactical Action",
-        "normal": "Draw 2 card(s). [gold]Exhaust[/gold] [b]1[/b] card in your hand.",
-        "upgraded": "Draw [green]3[/green] card(s). [gold]Exhaust[/gold] [b]1[/b] card in your hand."
+        "normal": "Draw 1 card(s). [gold]Exhaust[/gold] 1 card in your hand.",
+        "upgraded": "Draw [green]2[/green] card(s). [gold]Exhaust[/gold] 1 card in your hand."
       }
     },
+    "canUpgrade": true,
     "cost": 1,
     "upgradedCost": 1,
     "keywords": [],
@@ -792,6 +1040,7 @@ globalThis.trapperCards = [
         "upgraded": "Deal [green]120[/green] damage to all enemies.\nDeal [green]12[/green] damage to yourself and all allies."
       }
     },
+    "canUpgrade": true,
     "cost": 4,
     "upgradedCost": 4,
     "keywords": [
@@ -809,17 +1058,18 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "耐爆スーツ",
-        "normal": "[gold]罠[/gold]の破壊と[gold]C4の起爆[/gold]で自分が受ける反動ダメージを半分にする。",
-        "upgraded": "[gold]罠[/gold]の破壊と[gold]C4の起爆[/gold]で自分が受ける反動ダメージを半分にする。"
+        "normal": "[gold]罠[/gold]の破壊時、[gold]C4[/gold]の起爆時、大きな赤いボタン!!発動時に受けるダメージを半分にする。",
+        "upgraded": "[gold]罠[/gold]の破壊時、[gold]C4[/gold]の起爆時、大きな赤いボタン!!発動時に受けるダメージを半分にする。"
       },
       "en": {
         "title": "Blast Suit",
-        "normal": "[b]Halve[/b] the recoil damage you take from [gold]trap[/gold] destruction and [gold]C4[/gold] detonation.",
-        "upgraded": "[b]Halve[/b] the recoil damage you take from [gold]trap[/gold] destruction and [gold]C4[/gold] detonation."
+        "normal": "Halve the damage you take from [gold]trap[/gold] destruction, [gold]C4[/gold] detonation, and Big Red Button!!.",
+        "upgraded": "Halve the damage you take from [gold]trap[/gold] destruction, [gold]C4[/gold] detonation, and Big Red Button!!."
       }
     },
-    "cost": 3,
-    "upgradedCost": 2,
+    "canUpgrade": true,
+    "cost": 2,
+    "upgradedCost": 1,
     "keywords": [],
     "upgradedKeywords": []
   },
@@ -831,15 +1081,16 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "反撃機構",
-        "normal": "[gold]罠[/gold]か[gold]ドローン[/gold]を設置するたび、それに[gold]トゲ[/gold][b]1[/b]を付与する。",
-        "upgraded": "[gold]罠[/gold]か[gold]ドローン[/gold]を設置するたび、それに[gold]トゲ[/gold][b]1[/b]を付与する。"
+        "normal": "[gold]罠[/gold]と[gold]ドローン[/gold]の設置時、[gold]トゲ[/gold]1を付与する。",
+        "upgraded": "[gold]罠[/gold]と[gold]ドローン[/gold]の設置時、[gold]トゲ[/gold]1を付与する。"
       },
       "en": {
         "title": "Countermeasure",
-        "normal": "Whenever you deploy a [gold]trap[/gold] or [gold]Drone[/gold], give it [b]1[/b] [gold]Thorns[/gold].",
-        "upgraded": "Whenever you deploy a [gold]trap[/gold] or [gold]Drone[/gold], give it [b]1[/b] [gold]Thorns[/gold]."
+        "normal": "Whenever you deploy a [gold]trap[/gold] or [gold]Drone[/gold], give it 1 [gold]Thorns[/gold].",
+        "upgraded": "Whenever you deploy a [gold]trap[/gold] or [gold]Drone[/gold], give it 1 [gold]Thorns[/gold]."
       }
     },
+    "canUpgrade": true,
     "cost": 3,
     "upgradedCost": 2,
     "keywords": [],
@@ -853,15 +1104,16 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "十字砲火",
-        "normal": "10ダメージを与える。\n自分の[gold]罠[/gold]と[gold]ドローン[/gold]が両方存在する場合、これをもう一度行う。",
-        "upgraded": "[green]14[/green]ダメージを与える。\n自分の[gold]罠[/gold]と[gold]ドローン[/gold]が両方存在する場合、これをもう一度行う。"
+        "normal": "12ダメージを与える。\n[gold]罠[/gold]が存在する場合、これをもう一度行う。\n[gold]ドローン[/gold]が存在する場合、これをもう一度行う。",
+        "upgraded": "[green]16[/green]ダメージを与える。\n[gold]罠[/gold]が存在する場合、これをもう一度行う。\n[gold]ドローン[/gold]が存在する場合、これをもう一度行う。"
       },
       "en": {
         "title": "Crossfire",
-        "normal": "Deal 10 damage.\nIf you have both a [gold]Trap[/gold] and a [gold]Drone[/gold] in play, deal that damage again.",
-        "upgraded": "Deal [green]14[/green] damage.\nIf you have both a [gold]Trap[/gold] and a [gold]Drone[/gold] in play, deal that damage again."
+        "normal": "Deal 12 damage. Repeat once if you have a [gold]trap[/gold], and once if you have a [gold]drone[/gold].",
+        "upgraded": "Deal [green]16[/green] damage. Repeat once if you have a [gold]trap[/gold], and once if you have a [gold]drone[/gold]."
       }
     },
+    "canUpgrade": true,
     "cost": 2,
     "upgradedCost": 2,
     "keywords": [],
@@ -875,15 +1127,16 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "緊急補修",
-        "normal": "味方の[gold]罠[/gold]と[gold]ドローン[/gold]すべてのHPを6回復する。",
-        "upgraded": "味方の[gold]罠[/gold]と[gold]ドローン[/gold]すべてのHPを[green]9[/green]回復する。"
+        "normal": "存在している[gold]罠[/gold]と[gold]ドローン[/gold]すべてのHPを12回復する。",
+        "upgraded": "存在している[gold]罠[/gold]と[gold]ドローン[/gold]すべてのHPを[green]15[/green]回復する。"
       },
       "en": {
         "title": "Emergency Repair",
-        "normal": "Heal all allied [gold]Traps[/gold] and [gold]Drones[/gold] for 6 HP.",
-        "upgraded": "Heal all allied [gold]Traps[/gold] and [gold]Drones[/gold] for [green]9[/green] HP."
+        "normal": "Heal all allied [gold]Traps[/gold] and [gold]Drones[/gold] for 12 HP.",
+        "upgraded": "Heal all allied [gold]Traps[/gold] and [gold]Drones[/gold] for [green]15[/green] HP."
       }
     },
+    "canUpgrade": true,
     "cost": 1,
     "upgradedCost": 1,
     "keywords": [
@@ -892,6 +1145,56 @@ globalThis.trapperCards = [
     "upgradedKeywords": [
       "Exhaust"
     ]
+  },
+  {
+    "id": "FINAL_DEFENSE_LINE",
+    "rarity": "Rare",
+    "type": "Skill",
+    "image": "final_defense_line.png",
+    "strings": {
+      "ja": {
+        "title": "最終防衛ライン",
+        "normal": "10ブロックを得る。\n次のターン開始時まで、[gold]罠[/gold]もしくは[gold]ドローン[/gold]が破壊されるたび、追加で3ブロックを得る。",
+        "upgraded": "[green]13[/green]ブロックを得る。\n次のターン開始時まで、[gold]罠[/gold]もしくは[gold]ドローン[/gold]が破壊されるたび、追加で3ブロックを得る。"
+      },
+      "en": {
+        "title": "Final Defense Line",
+        "normal": "Gain 10 Block. Until your next turn, gain 3 Block whenever an allied [gold]trap[/gold] or [gold]drone[/gold] is destroyed.",
+        "upgraded": "Gain [green]13[/green] Block. Until your next turn, gain 3 Block whenever an allied [gold]trap[/gold] or [gold]drone[/gold] is destroyed."
+      }
+    },
+    "canUpgrade": true,
+    "cost": 2,
+    "upgradedCost": 2,
+    "keywords": [
+      "Exhaust"
+    ],
+    "upgradedKeywords": [
+      "Exhaust"
+    ]
+  },
+  {
+    "id": "FORTIFY",
+    "rarity": "Rare",
+    "type": "Skill",
+    "image": "fortify.png",
+    "strings": {
+      "ja": {
+        "title": "要塞化",
+        "normal": "[gold]罠[/gold]と[gold]ドローン[/gold]が存在していない時のみプレイ可能。\nHP8の[gold]罠[/gold]を1個、HP15の[gold]ドローン[/gold]を1個設置する。",
+        "upgraded": "[gold]罠[/gold]と[gold]ドローン[/gold]が存在していない時のみプレイ可能。\nHP8の[gold]罠[/gold]を[green]2[/green]個、HP15の[gold]ドローン[/gold]を[green]2[/green]個設置する。"
+      },
+      "en": {
+        "title": "Fortify",
+        "normal": "Playable only if no allied [gold]traps[/gold] or [gold]drones[/gold] are present. Deploy 1 of each: a trap with 8 HP and a drone with 15 HP.",
+        "upgraded": "Playable only if no allied [gold]traps[/gold] or [gold]drones[/gold] are present. Deploy [green]2[/green] of each: a trap with 8 HP and a drone with 15 HP."
+      }
+    },
+    "canUpgrade": true,
+    "cost": 1,
+    "upgradedCost": 1,
+    "keywords": [],
+    "upgradedKeywords": []
   },
   {
     "id": "HEALING_DRONE",
@@ -910,6 +1213,7 @@ globalThis.trapperCards = [
         "upgraded": "Deploy a [gold]Healing Drone[/gold] with [green]18[/green] HP."
       }
     },
+    "canUpgrade": true,
     "cost": 2,
     "upgradedCost": 2,
     "keywords": [
@@ -927,15 +1231,16 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "オーバーヒート",
-        "normal": "自分のターン開始時、設置した[gold]罠[/gold]と[gold]ドローン[/gold]は[b]5[/b]ダメージを受ける。[gold]罠[/gold]の破壊時の効果が3増加し、[gold]ドローン[/gold]の攻撃ダメージが[b]2[/b]倍になる。",
-        "upgraded": "自分のターン開始時、設置した[gold]罠[/gold]と[gold]ドローン[/gold]は[b]5[/b]ダメージを受ける。[gold]罠[/gold]の破壊時の効果が[green]5[/green]増加し、[gold]ドローン[/gold]の攻撃ダメージが[b]2[/b]倍になる。"
+        "normal": "設置した[gold]罠[/gold]と[gold]ドローン[/gold]がターン開始時に5ダメージを受ける。\n[gold]罠[/gold]の破壊時の効果を3増加し、[gold]ドローン[/gold]の攻撃ダメージが2倍になる。",
+        "upgraded": "設置した[gold]罠[/gold]と[gold]ドローン[/gold]がターン開始時に5ダメージを受ける。\n[gold]罠[/gold]の破壊時の効果を[green]5[/green]増加し、[gold]ドローン[/gold]の攻撃ダメージが2倍になる。"
       },
       "en": {
         "title": "Overheat",
-        "normal": "At the start of your turn, your [gold]traps[/gold] and [gold]Drones[/gold] take [b]5[/b] damage. Increase your [gold]traps[/gold]' destruction effects by 3 and [b]double[/b] your [gold]Drones[/gold]' attack damage.",
-        "upgraded": "At the start of your turn, your [gold]traps[/gold] and [gold]Drones[/gold] take [b]5[/b] damage. Increase your [gold]traps[/gold]' destruction effects by [green]5[/green] and [b]double[/b] your [gold]Drones[/gold]' attack damage."
+        "normal": "At the start of your turn, your [gold]traps[/gold] and [gold]Drones[/gold] take 5 damage. Increase your [gold]traps[/gold]' destruction effects by 3 and double your [gold]Drones[/gold]' attack damage.",
+        "upgraded": "At the start of your turn, your [gold]traps[/gold] and [gold]Drones[/gold] take 5 damage. Increase your [gold]traps[/gold]' destruction effects by [green]5[/green] and double your [gold]Drones[/gold]' attack damage."
       }
     },
+    "canUpgrade": true,
     "cost": 2,
     "upgradedCost": 2,
     "keywords": [],
@@ -949,15 +1254,16 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "観察者",
-        "normal": "[gold]罠[/gold]か[gold]ドローン[/gold]を設置するたび、HPを[b]1[/b]失い、同じものをもう[b]1[/b]つ設置する。",
-        "upgraded": "[gold]罠[/gold]か[gold]ドローン[/gold]を設置するたび、HPを[b]1[/b]失い、同じものをもう[b]1[/b]つ設置する。"
+        "normal": "[gold]罠[/gold]か[gold]ドローン[/gold]を設置するたび、同じものをもう1つ設置するが、HPを1失う。",
+        "upgraded": "[gold]罠[/gold]か[gold]ドローン[/gold]を設置するたび、同じものをもう1つ設置するが、HPを1失う。"
       },
       "en": {
         "title": "Overseer",
-        "normal": "Whenever you deploy a [gold]trap[/gold] or [gold]Drone[/gold], lose [b]1[/b] HP and deploy another of the same kind.",
-        "upgraded": "Whenever you deploy a [gold]trap[/gold] or [gold]Drone[/gold], lose [b]1[/b] HP and deploy another of the same kind."
+        "normal": "Whenever you deploy a [gold]trap[/gold] or [gold]Drone[/gold], lose 1 HP and deploy another of the same kind.",
+        "upgraded": "Whenever you deploy a [gold]trap[/gold] or [gold]Drone[/gold], lose 1 HP and deploy another of the same kind."
       }
     },
+    "canUpgrade": true,
     "cost": 3,
     "upgradedCost": 2,
     "keywords": [],
@@ -971,15 +1277,16 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "素早い設置",
-        "normal": "ターン開始時に1エナジーを得る。[gold]罠[/gold]と[gold]ドローン[/gold]は3ダメージを受けた状態で設置される。",
-        "upgraded": "ターン開始時に1エナジーを得る。[gold]罠[/gold]と[gold]ドローン[/gold]は[green]2[/green]ダメージを受けた状態で設置される。"
+        "normal": "ターン開始時、1エナジーを得る。\n[gold]罠[/gold]と[gold]ドローン[/gold]の設置時、3ダメージを受けた状態になる。\nこの効果でHPが1未満になることはない。",
+        "upgraded": "ターン開始時、1エナジーを得る。\n[gold]罠[/gold]と[gold]ドローン[/gold]の設置時、[green]2[/green]ダメージを受けた状態になる。\nこの効果でHPが1未満になることはない。"
       },
       "en": {
         "title": "Quick Setup",
-        "normal": "At the start of your turn, gain 1 Energy. [gold]Traps[/gold] and [gold]Drones[/gold] you deploy start with 3 HP missing.",
-        "upgraded": "At the start of your turn, gain 1 Energy. [gold]Traps[/gold] and [gold]Drones[/gold] you deploy start with [green]2[/green] HP missing."
+        "normal": "At the start of your turn, gain 1 Energy. Your [gold]traps[/gold] and [gold]drones[/gold] deploy with 3 HP missing, to a minimum of 1 HP.",
+        "upgraded": "At the start of your turn, gain 1 Energy. Your [gold]traps[/gold] and [gold]drones[/gold] deploy with [green]2[/green] HP missing, to a minimum of 1 HP."
       }
     },
+    "canUpgrade": true,
     "cost": 1,
     "upgradedCost": 1,
     "keywords": [],
@@ -993,15 +1300,16 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "強化素材",
-        "normal": "設置する[gold]罠[/gold]と[gold]ドローン[/gold]の最大HPが[b]2[/b]倍になる。",
-        "upgraded": "設置する[gold]罠[/gold]と[gold]ドローン[/gold]の最大HPが[b]2[/b]倍になる。"
+        "normal": "[gold]罠[/gold]と[gold]ドローン[/gold]の設置時、最大HPを2倍にする。",
+        "upgraded": "[gold]罠[/gold]と[gold]ドローン[/gold]の設置時、最大HPを2倍にする。"
       },
       "en": {
         "title": "Reinforced Materials",
-        "normal": "[gold]Traps[/gold] and [gold]Drones[/gold] you deploy have [b]double[/b] Max HP.",
-        "upgraded": "[gold]Traps[/gold] and [gold]Drones[/gold] you deploy have [b]double[/b] Max HP."
+        "normal": "[gold]Traps[/gold] and [gold]Drones[/gold] you deploy have double Max HP.",
+        "upgraded": "[gold]Traps[/gold] and [gold]Drones[/gold] you deploy have double Max HP."
       }
     },
+    "canUpgrade": true,
     "cost": 3,
     "upgradedCost": 2,
     "keywords": [],
@@ -1015,15 +1323,16 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "仕込み罠",
-        "normal": "手札のカードを1枚[gold]廃棄[/gold]する。\nHP18の[gold]罠[/gold]を設置する。この[gold]罠[/gold]が爆発すると、[gold]廃棄[/gold]したカードの効果を発動する。",
-        "upgraded": "手札のカードを[green]2[/green]枚[gold]廃棄[/gold]する。\nHP[green]25[/green]の[gold]罠[/gold]を設置する。この[gold]罠[/gold]が爆発すると、[gold]廃棄[/gold]したカードの効果を発動する。"
+        "normal": "手札のカードを1枚[gold]廃棄[/gold]する。\nHP8の[gold]罠[/gold]を設置する。\nこの[gold]罠[/gold]は爆発時に[gold]廃棄[/gold]したカードの効果を発動する。",
+        "upgraded": "手札のカードを[green]2[/green]枚[gold]廃棄[/gold]する。\nHP[green]12[/green]の[gold]罠[/gold]を設置する。\nこの[gold]罠[/gold]は爆発時に[gold]廃棄[/gold]したカードの効果を発動する。"
       },
       "en": {
         "title": "Rigged Trap",
-        "normal": "[gold]Exhaust[/gold] 1 card(s) in your hand.\nSet a [gold]trap[/gold] with 18 HP. When it explodes, play copies of those cards.",
-        "upgraded": "[gold]Exhaust[/gold] [green]2[/green] card(s) in your hand.\nSet a [gold]trap[/gold] with [green]25[/green] HP. When it explodes, play copies of those cards."
+        "normal": "[gold]Exhaust[/gold] 1 card(s) in your hand.\nSet a [gold]trap[/gold] with 8 HP. When it explodes, play copies of those cards.",
+        "upgraded": "[gold]Exhaust[/gold] [green]2[/green] card(s) in your hand.\nSet a [gold]trap[/gold] with [green]12[/green] HP. When it explodes, play copies of those cards."
       }
     },
+    "canUpgrade": true,
     "cost": 2,
     "upgradedCost": 2,
     "keywords": [
@@ -1041,15 +1350,16 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "残骸の収集",
-        "normal": "自分の[gold]罠[/gold]と[gold]ドローン[/gold]が合計[b]3[/b]個破壊されるたび、次の自分のターンに1エナジーを得る。",
-        "upgraded": "自分の[gold]罠[/gold]と[gold]ドローン[/gold]が合計[b]3[/b]個破壊されるたび、次の自分のターンに1エナジーを得る。そのターンにさらにカードを1枚引く。"
+        "normal": "[gold]罠[/gold]と[gold]ドローン[/gold]が合わせて3個破壊されるたび、次のターン、1エナジーを得る。",
+        "upgraded": "[gold]罠[/gold]と[gold]ドローン[/gold]が合わせて3個破壊されるたび、次のターン、1エナジーを得る。\nさらにカードを1枚引く。"
       },
       "en": {
         "title": "Salvage",
-        "normal": "Whenever a total of [b]3[/b] of your [gold]traps[/gold] and [gold]Drones[/gold] are destroyed, gain 1 Energy next turn.",
-        "upgraded": "Whenever a total of [b]3[/b] of your [gold]traps[/gold] and [gold]Drones[/gold] are destroyed, gain 1 Energy next turn. Draw 1 additional card that turn."
+        "normal": "Whenever a total of 3 of your [gold]traps[/gold] and [gold]Drones[/gold] are destroyed, gain 1 Energy next turn.",
+        "upgraded": "Whenever a total of 3 of your [gold]traps[/gold] and [gold]Drones[/gold] are destroyed, gain 1 Energy next turn. Draw 1 additional card that turn."
       }
     },
+    "canUpgrade": true,
     "cost": 2,
     "upgradedCost": 2,
     "keywords": [],
@@ -1063,15 +1373,16 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "シールド付与",
-        "normal": "[gold]罠[/gold]か[gold]ドローン[/gold]を設置するたび、それに[gold]バッファー[/gold][b]1[/b]を付与する。",
-        "upgraded": "[gold]罠[/gold]か[gold]ドローン[/gold]を設置するたび、それに[gold]バッファー[/gold][b]1[/b]を付与する。"
+        "normal": "[gold]罠[/gold]と[gold]ドローン[/gold]の設置時、[gold]バッファー[/gold]1を付与する。",
+        "upgraded": "[gold]罠[/gold]と[gold]ドローン[/gold]の設置時、[gold]バッファー[/gold]1を付与する。"
       },
       "en": {
         "title": "Shielding",
-        "normal": "Whenever you deploy a [gold]trap[/gold] or [gold]Drone[/gold], give it [b]1[/b] [gold]Buffer[/gold].",
-        "upgraded": "Whenever you deploy a [gold]trap[/gold] or [gold]Drone[/gold], give it [b]1[/b] [gold]Buffer[/gold]."
+        "normal": "Whenever you deploy a [gold]trap[/gold] or [gold]Drone[/gold], give it 1 [gold]Buffer[/gold].",
+        "upgraded": "Whenever you deploy a [gold]trap[/gold] or [gold]Drone[/gold], give it 1 [gold]Buffer[/gold]."
       }
     },
+    "canUpgrade": true,
     "cost": 3,
     "upgradedCost": 2,
     "keywords": [],
@@ -1085,8 +1396,8 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "総放電",
-        "normal": "3ダメージを与える。存在している味方の[gold]罠[/gold]と[gold]ドローン[/gold]の数だけ、これを繰り返す。",
-        "upgraded": "[green]4[/green]ダメージを与える。存在している味方の[gold]罠[/gold]と[gold]ドローン[/gold]の数だけ、これを繰り返す。"
+        "normal": "3ダメージを与える。\n存在している[gold]罠[/gold]と[gold]ドローン[/gold]の数だけ、これを繰り返す。",
+        "upgraded": "[green]4[/green]ダメージを与える。\n存在している[gold]罠[/gold]と[gold]ドローン[/gold]の数だけ、これを繰り返す。"
       },
       "en": {
         "title": "Total Discharge",
@@ -1094,6 +1405,7 @@ globalThis.trapperCards = [
         "upgraded": "Deal [green]4[/green] damage. Repeat for each allied [gold]trap[/gold] and [gold]Drone[/gold] in play."
       }
     },
+    "canUpgrade": true,
     "cost": 2,
     "upgradedCost": 2,
     "keywords": [],
@@ -1107,43 +1419,74 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "復讐心",
-        "normal": "自分の[gold]罠[/gold]と[gold]ドローン[/gold]が合計[b]3[/b]個破壊されるたび、[gold]筋力[/gold]1を得る。",
-        "upgraded": "自分の[gold]罠[/gold]と[gold]ドローン[/gold]が合計[b]3[/b]個破壊されるたび、[gold]筋力[/gold][green]2[/green]を得る。"
+        "normal": "[gold]罠[/gold]と[gold]ドローン[/gold]が合わせて3個破壊されるたび、[gold]筋力[/gold]1を得る。",
+        "upgraded": "[gold]罠[/gold]と[gold]ドローン[/gold]が合わせて3個破壊されるたび、[gold]筋力[/gold][green]2[/green]を得る。"
       },
       "en": {
         "title": "Vengeance",
-        "normal": "Whenever a total of [b]3[/b] of your [gold]traps[/gold] and [gold]Drones[/gold] are destroyed, gain 1 [gold]Strength[/gold].",
-        "upgraded": "Whenever a total of [b]3[/b] of your [gold]traps[/gold] and [gold]Drones[/gold] are destroyed, gain [green]2[/green] [gold]Strength[/gold]."
+        "normal": "Whenever a total of 3 of your [gold]traps[/gold] and [gold]Drones[/gold] are destroyed, gain 1 [gold]Strength[/gold].",
+        "upgraded": "Whenever a total of 3 of your [gold]traps[/gold] and [gold]Drones[/gold] are destroyed, gain [green]2[/green] [gold]Strength[/gold]."
       }
     },
+    "canUpgrade": true,
     "cost": 1,
     "upgradedCost": 1,
     "keywords": [],
     "upgradedKeywords": []
   },
   {
-    "id": "ANCIENT_TRAP",
-    "rarity": "Ancient",
-    "type": "Power",
-    "image": "ancient_trap.png",
+    "id": "VERTICAL_INTEGRATION",
+    "rarity": "Rare",
+    "type": "Skill",
+    "image": "vertical_integration.png",
     "strings": {
       "ja": {
-        "title": "古代の罠",
-        "normal": "自分の[gold]罠[/gold]が破壊されたとき、爆発でHPを失った敵と設置者に、失ったHPと同じ量の[gold]破滅[/gold]を付与する。",
-        "upgraded": "自分の[gold]罠[/gold]が破壊されたとき、爆発でHPを失った敵と設置者に、失ったHPと同じ量の[gold]破滅[/gold]を付与する。"
+        "title": "垂直統合",
+        "normal": "山札・手札・捨て札にある[gold]ドローン[/gold]を設置するカードをすべて[gold]廃棄[/gold]する。\nこの効果で[gold]廃棄[/gold]したカードがある場合、ザ・ドローンを作成する。",
+        "upgraded": "山札・手札・捨て札にある[gold]ドローン[/gold]を設置するカードをすべて[gold]廃棄[/gold]する。\nこの効果で[gold]廃棄[/gold]したカードがある場合、ザ・ドローン+を作成する。"
       },
       "en": {
-        "title": "Ancient Trap",
-        "normal": "When one of your [gold]traps[/gold] is destroyed, apply [gold]Doom[/gold] to each enemy and its owner equal to the HP they lost from the explosion.",
-        "upgraded": "When one of your [gold]traps[/gold] is destroyed, apply [gold]Doom[/gold] to each enemy and its owner equal to the HP they lost from the explosion."
+        "title": "Vertical Integration",
+        "normal": "Exhaust every [gold]drone[/gold] deployment card in your hand, draw pile and discard pile. If you exhausted any, add The Drone to your hand.",
+        "upgraded": "Exhaust every [gold]drone[/gold] deployment card in your hand, draw pile and discard pile. If you exhausted any, add The Drone+ to your hand."
       }
     },
-    "cost": 3,
-    "upgradedCost": 3,
+    "canUpgrade": true,
+    "cost": 0,
+    "upgradedCost": 0,
     "keywords": [
-      "Ethereal"
+      "Exhaust"
     ],
-    "upgradedKeywords": []
+    "upgradedKeywords": [
+      "Exhaust"
+    ]
+  },
+  {
+    "id": "RESEARCH_GIANT_DEATH_ROBOT",
+    "rarity": "Ancient",
+    "type": "Skill",
+    "image": "research_giant_death_robot.png",
+    "strings": {
+      "ja": {
+        "title": "研究: 巨大戦闘ロボット",
+        "normal": "このカードのコストは[gold]罠[/gold]か[gold]ドローン[/gold]を設置するカードを発動するたび、消費したエナジー分減少する。\nこのカードを削除し、「巨大戦闘ロボット」と研究カード3枚を作成する。\nこれらの効果はすべて永続する。\nこのカードは何度でもアップグレードできる。",
+        "upgraded": "このカードのコストは[gold]罠[/gold]か[gold]ドローン[/gold]を設置するカードを発動するたび、消費したエナジー分減少する。\nこのカードを削除し、「巨大戦闘ロボット」と研究カード3枚を作成する。\nこれらの効果はすべて永続する。\nこのカードは何度でもアップグレードできる。"
+      },
+      "en": {
+        "title": "Research: Giant Death Robot",
+        "normal": "Whenever you play a [gold]trap[/gold] or [gold]drone[/gold] deployment card, permanently reduce this card's cost by the Energy spent. Remove this card and create [gold]Giant Death Robot[/gold] and three research cards. Can be upgraded repeatedly, reducing the cost by 3 each time.",
+        "upgraded": "Whenever you play a [gold]trap[/gold] or [gold]drone[/gold] deployment card, permanently reduce this card's cost by the Energy spent. Remove this card and create [gold]Giant Death Robot[/gold] and three research cards. Can be upgraded repeatedly, reducing the cost by 3 each time."
+      }
+    },
+    "canUpgrade": true,
+    "cost": 30,
+    "upgradedCost": 27,
+    "keywords": [
+      "Retain"
+    ],
+    "upgradedKeywords": [
+      "Retain"
+    ]
   },
   {
     "id": "SWARM_DRONE",
@@ -1153,15 +1496,16 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "スウォームドローン",
-        "normal": "HP[b]1[/b]の[gold]ドローン[/gold]を9個設置する。",
-        "upgraded": "HP[b]1[/b]の[gold]ドローン[/gold]を[green]14[/green]個設置する。"
+        "normal": "HP1の[gold]ドローン[/gold]を9個設置する。",
+        "upgraded": "HP1の[gold]ドローン[/gold]を[green]14[/green]個設置する。"
       },
       "en": {
         "title": "Swarm Drone",
-        "normal": "Deploy 9 [gold]Drones[/gold] with [b]1[/b] HP each.",
-        "upgraded": "Deploy [green]14[/green] [gold]Drones[/gold] with [b]1[/b] HP each."
+        "normal": "Deploy 9 [gold]Drones[/gold] with 1 HP each.",
+        "upgraded": "Deploy [green]14[/green] [gold]Drones[/gold] with 1 HP each."
       }
     },
+    "canUpgrade": true,
     "cost": 3,
     "upgradedCost": 3,
     "keywords": [],
@@ -1175,8 +1519,8 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "C4の起爆",
-        "normal": "自分が設置した[gold]C4[/gold]をすべて起爆する。",
-        "upgraded": "自分が設置した[gold]C4[/gold]をすべて起爆する。"
+        "normal": "[gold]C4[/gold]を起爆する。",
+        "upgraded": "[gold]C4[/gold]を起爆する。"
       },
       "en": {
         "title": "Detonate C4",
@@ -1184,11 +1528,141 @@ globalThis.trapperCards = [
         "upgraded": "Detonate all [gold]C4[/gold] you placed."
       }
     },
+    "canUpgrade": true,
     "cost": 1,
-    "upgradedCost": 1,
-    "keywords": [],
+    "upgradedCost": 0,
+    "keywords": [
+      "Retain"
+    ],
     "upgradedKeywords": [
       "Retain"
     ]
+  },
+  {
+    "id": "GIANT_DEATH_ROBOT",
+    "rarity": "Token",
+    "type": "Skill",
+    "image": "giant_death_robot.png",
+    "strings": {
+      "ja": {
+        "title": "巨大戦闘ロボット",
+        "normal": "HP200の[gold]巨大戦闘ロボット[/gold]を設置する。",
+        "upgraded": "HP200の[gold]巨大戦闘ロボット[/gold]を設置する。"
+      },
+      "en": {
+        "title": "Giant Death Robot",
+        "normal": "Deploy a [gold]Giant Death Robot[/gold] with 200 HP.",
+        "upgraded": "Deploy a [gold]Giant Death Robot[/gold] with 200 HP."
+      }
+    },
+    "canUpgrade": false,
+    "cost": 3,
+    "upgradedCost": 3,
+    "keywords": [],
+    "upgradedKeywords": []
+  },
+  {
+    "id": "RESEARCH_ADVANCED_POWER_CELLS",
+    "rarity": "Token",
+    "type": "Skill",
+    "image": "research_advanced_power_cells.png",
+    "strings": {
+      "ja": {
+        "title": "研究: 粒子ビーム攻囲砲",
+        "normal": "このカードのコストはアタックを発動するたび、消費したエナジー分減少する。\nこのカードを削除し、[gold]巨大戦闘ロボット[/gold]に「粒子ビーム攻囲砲」をインストールする。\nこれらの効果はすべて永続する。",
+        "upgraded": "このカードのコストはアタックを発動するたび、消費したエナジー分減少する。\nこのカードを削除し、[gold]巨大戦闘ロボット[/gold]に「粒子ビーム攻囲砲」をインストールする。\nこれらの効果はすべて永続する。"
+      },
+      "en": {
+        "title": "Research: Advanced Power Cells",
+        "normal": "Whenever you play an Attack, permanently reduce this card's cost by the Energy spent. Remove this card and permanently install Particle Beam Siege Cannon on your [gold]Giant Death Robot[/gold].",
+        "upgraded": "Whenever you play an Attack, permanently reduce this card's cost by the Energy spent. Remove this card and permanently install Particle Beam Siege Cannon on your [gold]Giant Death Robot[/gold]."
+      }
+    },
+    "canUpgrade": false,
+    "cost": 10,
+    "upgradedCost": 10,
+    "keywords": [
+      "Retain"
+    ],
+    "upgradedKeywords": [
+      "Retain"
+    ]
+  },
+  {
+    "id": "RESEARCH_CYBERNETICS",
+    "rarity": "Token",
+    "type": "Skill",
+    "image": "research_cybernetics.png",
+    "strings": {
+      "ja": {
+        "title": "研究: サイバネティックス",
+        "normal": "このカードのコストは[gold]ドローン[/gold]を設置するカードを発動するたび、消費したエナジー分減少する。\nこのカードを削除し、[gold]巨大戦闘ロボット[/gold]に「機動力強化」をインストールする。\nこれらの効果はすべて永続する。",
+        "upgraded": "このカードのコストは[gold]ドローン[/gold]を設置するカードを発動するたび、消費したエナジー分減少する。\nこのカードを削除し、[gold]巨大戦闘ロボット[/gold]に「機動力強化」をインストールする。\nこれらの効果はすべて永続する。"
+      },
+      "en": {
+        "title": "Research: Cybernetics",
+        "normal": "Whenever you play a [gold]drone[/gold] deployment card, permanently reduce this card's cost by the Energy spent. Remove this card and permanently install Enhanced Mobility on your [gold]Giant Death Robot[/gold].",
+        "upgraded": "Whenever you play a [gold]drone[/gold] deployment card, permanently reduce this card's cost by the Energy spent. Remove this card and permanently install Enhanced Mobility on your [gold]Giant Death Robot[/gold]."
+      }
+    },
+    "canUpgrade": false,
+    "cost": 10,
+    "upgradedCost": 10,
+    "keywords": [
+      "Retain"
+    ],
+    "upgradedKeywords": [
+      "Retain"
+    ]
+  },
+  {
+    "id": "RESEARCH_SMART_MATERIALS",
+    "rarity": "Token",
+    "type": "Skill",
+    "image": "research_smart_materials.png",
+    "strings": {
+      "ja": {
+        "title": "研究: スマート素材",
+        "normal": "このカードのコストは[gold]罠[/gold]を設置するカードを発動するたび、消費したエナジー分減少する。\nこのカードを削除し、[gold]巨大戦闘ロボット[/gold]に「強化アーマープレート」をインストールする。\nこれらの効果はすべて永続する。",
+        "upgraded": "このカードのコストは[gold]罠[/gold]を設置するカードを発動するたび、消費したエナジー分減少する。\nこのカードを削除し、[gold]巨大戦闘ロボット[/gold]に「強化アーマープレート」をインストールする。\nこれらの効果はすべて永続する。"
+      },
+      "en": {
+        "title": "Research: Smart Materials",
+        "normal": "Whenever you play a [gold]trap[/gold] deployment card, permanently reduce this card's cost by the Energy spent. Remove this card and permanently install Reinforced Armor Plating on your [gold]Giant Death Robot[/gold].",
+        "upgraded": "Whenever you play a [gold]trap[/gold] deployment card, permanently reduce this card's cost by the Energy spent. Remove this card and permanently install Reinforced Armor Plating on your [gold]Giant Death Robot[/gold]."
+      }
+    },
+    "canUpgrade": false,
+    "cost": 10,
+    "upgradedCost": 10,
+    "keywords": [
+      "Retain"
+    ],
+    "upgradedKeywords": [
+      "Retain"
+    ]
+  },
+  {
+    "id": "THE_DRONE",
+    "rarity": "Token",
+    "type": "Skill",
+    "image": "the_drone.png",
+    "strings": {
+      "ja": {
+        "title": "ザ・ドローン",
+        "normal": "[gold]ザ・ドローン[/gold]を設置する。\nHPは垂直統合によって廃棄した[gold]ドローン[/gold]のHPの合計、ダメージは垂直統合によって廃棄した[gold]ドローン[/gold]を設置するカードの枚数x4となり、敵全体に攻撃を行う。",
+        "upgraded": "[gold]ザ・ドローン[/gold]を設置する。\nHPは垂直統合によって廃棄した[gold]ドローン[/gold]のHPの合計、ダメージは垂直統合によって廃棄した[gold]ドローン[/gold]を設置するカードの枚数x5となり、敵全体に攻撃を行う。"
+      },
+      "en": {
+        "title": "The Drone",
+        "normal": "Deploy [gold]The Drone[/gold]. Its Max HP is the combined drone HP from Vertical Integration. At end of turn, it deals 4 damage to ALL enemies per card Exhausted by Vertical Integration.",
+        "upgraded": "Deploy [gold]The Drone[/gold]. Its Max HP is the combined drone HP from Vertical Integration. At end of turn, it deals 5 damage to ALL enemies per card Exhausted by Vertical Integration."
+      }
+    },
+    "canUpgrade": true,
+    "cost": 1,
+    "upgradedCost": 1,
+    "keywords": [],
+    "upgradedKeywords": []
   }
 ];
