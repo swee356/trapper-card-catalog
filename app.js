@@ -1,4 +1,10 @@
 const cards = globalThis.trapperCards;
+const cardsById = new Map(cards.map(card=>[card.id, card]));
+const tooltips = globalThis.trapperTooltips;
+const keywordDescriptions = {
+  ja:{Exhaust:'使用すると、その戦闘中はデッキから取り除かれる。', Retain:'ターン終了時に手札から捨てられない。', Innate:'戦闘開始時の手札に入る。', Ethereal:'ターン終了時に手札にあると廃棄される。'},
+  en:{Exhaust:'When played, remove this card for the rest of combat.', Retain:'This card stays in your hand at the end of your turn.', Innate:'This card starts combat in your opening hand.', Ethereal:'If this card is in your hand at the end of your turn, Exhaust it.'}
+};
 const order = ['Basic','Common','Uncommon','Rare','Ancient','Token'];
 const locales = {
   ja:{title:'カード図鑑', page:'トラッパー カード図鑑', subtitle:'トラッパーの全カードをレアリティ別に探す。', upgrade:'強化後を表示', back:'ページ上部へ', lang:'表示言語', nav:'レアリティ', energy:'コスト', count:n=>n+'枚',
@@ -13,7 +19,108 @@ let language = 'ja';
 try { if (localStorage.getItem('trapper-language') === 'en') language = 'en'; } catch {}
 const escape = text=>text.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
 const format = text=>escape(text).replace(/\[(gold|green|b)\]([\s\S]*?)\[\/\1\]/g,(_,tag,content)=>tag==='b' ? '<strong>'+content+'</strong>' : '<span class="'+tag+'">'+content+'</span>');
+const catalog = byId('catalog');
+let activeCard, pinned, closeTimer;
+
+function renderTips(card, showUpgrade, keywords, ui) {
+  const entries=(tooltips.related[card.id] ?? []).map(tip=>{
+    if (typeof tip==='string') return tooltips.details[language][tip];
+    const related=cardsById.get(tip.card);
+    const copy=related.strings[language];
+    const upgraded=tip.followUpgrade && showUpgrade && related.canUpgrade;
+    return {
+      title:copy.title+(upgraded?'+':''),
+      description:upgraded?copy.upgraded:copy.normal,
+      image:related.image
+    };
+  });
+  for (const keyword of keywords) {
+    const description=keywordDescriptions[language][keyword];
+    if (description) entries.push({title:ui[keyword], description});
+  }
+  if (!entries.length) return '';
+  const label=language==='ja'?'効果の詳細':'Effect details';
+  return `<button type="button" class="tip-toggle" aria-controls="tips-${card.id}" aria-expanded="false">${label}</button>
+    <aside class="card-tips" id="tips-${card.id}" aria-label="${label}" tabindex="0" hidden>
+    ${entries.map(({title,description,image})=>`<div class="tip-entry">
+      ${image?`<img loading="lazy" alt="" src="art/${image}">`:''}
+      <div><h4>${escape(title)}</h4><p>${format(description)}</p></div>
+    </div>`).join('')}</aside>`;
+}
+
+function closeTips() {
+  clearTimeout(closeTimer);
+  if (!activeCard) return;
+  activeCard.querySelector('.card-tips').hidden=true;
+  activeCard.querySelector('.tip-toggle').setAttribute('aria-expanded','false');
+  activeCard=null;
+  pinned=false;
+}
+
+function positionTips() {
+  if (!activeCard) return;
+  const tip=activeCard.querySelector('.card-tips');
+  const card=activeCard.getBoundingClientRect();
+  const margin=8;
+  const width=document.documentElement.clientWidth;
+  const height=window.innerHeight;
+  if (card.bottom<0 || card.top>height) {
+    closeTips();
+    return;
+  }
+  const fitsRight=card.right+tip.offsetWidth+margin<=width;
+  const fitsLeft=card.left-tip.offsetWidth>=margin;
+  tip.style.left=(fitsRight?card.right:fitsLeft?card.left-tip.offsetWidth:(width-tip.offsetWidth)/2)+'px';
+  const top=fitsRight||fitsLeft?card.top:card.bottom;
+  tip.style.top=Math.max(margin,Math.min(top,height-tip.offsetHeight-margin))+'px';
+}
+
+function openTips(card, pin=false) {
+  clearTimeout(closeTimer);
+  if (activeCard===card) {
+    pinned ||= pin;
+    return;
+  }
+  closeTips();
+  activeCard=card;
+  pinned=pin;
+  card.querySelector('.card-tips').hidden=false;
+  card.querySelector('.tip-toggle').setAttribute('aria-expanded','true');
+  positionTips();
+}
+
+catalog.addEventListener('pointerover',event=>{
+  if (event.pointerType==='touch' || pinned) return;
+  const card=event.target.closest('.card');
+  if (card?.querySelector('.card-tips')) openTips(card);
+});
+catalog.addEventListener('pointerout',event=>{
+  if (!pinned && activeCard?.contains(event.target) && !activeCard.contains(event.relatedTarget)) {
+    closeTimer=setTimeout(closeTips, 160);
+  }
+});
+document.addEventListener('click',event=>{
+  const button=event.target.closest('.tip-toggle');
+  if (button) {
+    const card=button.closest('.card');
+    if (pinned && activeCard===card) closeTips();
+    else openTips(card,true);
+  } else if (!activeCard?.contains(event.target)) {
+    closeTips();
+  }
+});
+document.addEventListener('keydown',event=>{
+  if (event.key!=='Escape' || !activeCard) return;
+  const trigger=activeCard.querySelector('.tip-toggle');
+  const returnFocus=activeCard.querySelector('.card-tips').contains(document.activeElement);
+  closeTips();
+  if (returnFocus) trigger.focus();
+});
+window.addEventListener('scroll',positionTips,{passive:true});
+window.addEventListener('resize',positionTips);
+
 function render() {
+  closeTips();
   const ui=locales[language], upgraded=byId('upgrade').checked;
   const label=(id,value)=>byId(id).textContent=value;
   document.documentElement.lang=language;
@@ -23,7 +130,7 @@ function render() {
   byId('languages').setAttribute('aria-label',ui.lang);
   document.querySelectorAll('[data-lang]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.lang===language)));
   byId('categories').innerHTML=order.map(rarity=>'<a href="#'+rarity.toLowerCase()+'">'+ui[rarity]+'</a>').join('');
-  byId('catalog').innerHTML=order.map(rarity=>{
+  catalog.innerHTML=order.map(rarity=>{
     const entries=cards.filter(card=>card.rarity===rarity);
     return `<section id="${rarity.toLowerCase()}" data-rarity="${rarity}" class="category" aria-labelledby="heading-${rarity}">
       <h2 id="heading-${rarity}">${ui[rarity]} <span>${ui.count(entries.length)}</span></h2>
@@ -41,6 +148,7 @@ function render() {
             <p class="card-type">${ui[card.type]}</p><h3>${escape(copy.title)}${showUpgrade?'+':''}</h3>
             <p class="effect">${format(showUpgrade?copy.upgraded:copy.normal)}</p>
             ${keywords.length?`<p class="keywords">${keywords.map(key=>'<span class="keyword">'+(ui[key]??key)+'</span>').join('')}</p>`:''}
+            ${renderTips(card, showUpgrade, keywords, ui)}
           </div></article>`;
       }).join('')}</div></section>`;
   }).join('');

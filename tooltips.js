@@ -1,0 +1,308 @@
+globalThis.trapperTooltips = {
+  "related": {
+    "SET_TRAP": [
+      "TRAP"
+    ],
+    "SET_DRONE": [
+      "DRONE"
+    ],
+    "BACK_TRAP": [
+      "TRAP"
+    ],
+    "BEAR_TRAP": [
+      "BEAR_TRAP"
+    ],
+    "COORDINATED_ATTACK": [
+      "DRONE"
+    ],
+    "DEPLOY_DRONE": [
+      "DRONE"
+    ],
+    "DRONE_STRIKE": [
+      "DRONE"
+    ],
+    "EMERGENCY_COVER": [
+      "TRAP"
+    ],
+    "MINI_DRONE": [
+      "DRONE"
+    ],
+    "POISON_TRAP": [
+      "POISON_TRAP",
+      "TRAP"
+    ],
+    "POMMEL_DRONE": [
+      "DRONE"
+    ],
+    "SUPPRESSION": [
+      "DRONE"
+    ],
+    "TRAP_COVER": [
+      "TRAP"
+    ],
+    "TRAP_STRIKE": [
+      "TRAP"
+    ],
+    "TRAP_TOSS": [
+      "TRAP"
+    ],
+    "AUTO_DEPLOYMENT": [
+      "DRONE"
+    ],
+    "AUTO_PRODUCTION": [
+      "TRAP"
+    ],
+    "AUTOMATIC_FIRE": [
+      "TRAP",
+      "DRONE"
+    ],
+    "DEFENSE_ORDER": [
+      "TRAP"
+    ],
+    "DEFENSIVE_STANCE": [
+      "TRAP"
+    ],
+    "DIRECTIONAL_EXPLOSION": [
+      "TRAP"
+    ],
+    "ELITE_DRONE": [
+      "ELITE_DRONE"
+    ],
+    "FIRE_ORDER": [
+      "DRONE"
+    ],
+    "FORCED_DETONATION": [
+      "TRAP"
+    ],
+    "FORMATION_DEFENSE": [
+      "DRONE"
+    ],
+    "FORMATION_OFFENSE": [
+      "DRONE"
+    ],
+    "GROUND_ZERO": [
+      "TRAP"
+    ],
+    "DRONE_MARK": [
+      "DRONE_MARK"
+    ],
+    "MASS_DEPLOYMENT": [
+      "TRAP"
+    ],
+    "MASS_DRONE_DEPLOYMENT": [
+      "DRONE"
+    ],
+    "PLACE_C4": [
+      "C4",
+      {
+        "card": "DETONATE_C4"
+      }
+    ],
+    "PROTECTION": [
+      "TRAP",
+      "DRONE",
+      "GIANT_DEATH_ROBOT"
+    ],
+    "RECON_DRONE": [
+      "RECON_DRONE"
+    ],
+    "SOLO_OPERATION": [
+      "TRAP",
+      "DRONE"
+    ],
+    "STABLE_DEPLOYMENT": [
+      "TRAP",
+      "DRONE"
+    ],
+    "BLAST_SUIT": [
+      "TRAP"
+    ],
+    "COUNTERMEASURE": [
+      "TRAP",
+      "DRONE"
+    ],
+    "CROSSFIRE": [
+      "TRAP",
+      "DRONE"
+    ],
+    "EMERGENCY_REPAIR": [
+      "TRAP",
+      "DRONE"
+    ],
+    "FINAL_DEFENSE_LINE": [
+      "TRAP",
+      "DRONE"
+    ],
+    "FORTIFY": [
+      "TRAP",
+      "DRONE"
+    ],
+    "HEALING_DRONE": [
+      "HEALING_DRONE"
+    ],
+    "OVERHEAT": [
+      "TRAP",
+      "DRONE"
+    ],
+    "OVERSEER": [
+      "TRAP",
+      "DRONE"
+    ],
+    "QUICK_SETUP": [
+      "TRAP",
+      "DRONE"
+    ],
+    "REINFORCED_MATERIALS": [
+      "TRAP",
+      "DRONE"
+    ],
+    "RIGGED_TRAP": [
+      "TRAP"
+    ],
+    "SALVAGE": [
+      "TRAP",
+      "DRONE"
+    ],
+    "SHIELDING": [
+      "TRAP",
+      "DRONE"
+    ],
+    "TOTAL_DISCHARGE": [
+      "TRAP",
+      "DRONE"
+    ],
+    "VENGEANCE": [
+      "TRAP",
+      "DRONE"
+    ],
+    "VERTICAL_INTEGRATION": [
+      "DRONE",
+      {
+        "card": "THE_DRONE",
+        "followUpgrade": true
+      }
+    ],
+    "RESEARCH_GIANT_DEATH_ROBOT": [
+      {
+        "card": "GIANT_DEATH_ROBOT"
+      },
+      {
+        "card": "RESEARCH_ADVANCED_POWER_CELLS"
+      },
+      {
+        "card": "RESEARCH_CYBERNETICS"
+      },
+      {
+        "card": "RESEARCH_SMART_MATERIALS"
+      },
+      "GIANT_DEATH_ROBOT"
+    ],
+    "SWARM_DRONE": [
+      "DRONE"
+    ],
+    "DETONATE_C4": [
+      "C4"
+    ],
+    "GIANT_DEATH_ROBOT": [
+      "GIANT_DEATH_ROBOT"
+    ],
+    "RESEARCH_ADVANCED_POWER_CELLS": [
+      "GIANT_DEATH_ROBOT"
+    ],
+    "RESEARCH_CYBERNETICS": [
+      "GIANT_DEATH_ROBOT"
+    ],
+    "RESEARCH_SMART_MATERIALS": [
+      "GIANT_DEATH_ROBOT"
+    ],
+    "THE_DRONE": [
+      "DRONE"
+    ]
+  },
+  "details": {
+    "ja": {
+      "BEAR_TRAP": {
+        "title": "トラバサミ",
+        "description": "攻撃してきた敵に、次の自身のターン開始時に[gold]脱力[/gold][gold]1[/gold]（強化後[gold]2[/gold]）を与える。破壊時には何も起こらない。通常の[gold]罠[/gold]と同様に、味方ターン終了時は設置者に[gold]2[/gold]ブロックを与える。"
+      },
+      "C4": {
+        "title": "C4",
+        "description": "起爆すると、[gold]C4[/gold]を付与された敵にその数値と同じダメージ、他の敵にその半分、設置者にその[gold]4分の1[/gold]のダメージを与える。端数は切り捨てる。"
+      },
+      "DRONE": {
+        "title": "ドローン",
+        "description": "[gold]ドローン[/gold]は設置者と一緒に敵の攻撃を受ける。味方ターン終了時、生存している[gold]ドローン[/gold]はそれぞれランダムな敵[gold]1[/gold]体に[gold]5[/gold]ダメージを与える。破壊時には何も起こらない。"
+      },
+      "DRONE_MARK": {
+        "title": "マーク",
+        "description": "[gold]マーク[/gold]された敵がいる場合、[gold]ドローン[/gold]はその敵だけを攻撃し、ダメージが[gold]2[/gold]倍になる。敵ターン終了時に[gold]マーク[/gold]が[gold]1[/gold]減少する。"
+      },
+      "ELITE_DRONE": {
+        "title": "エリートドローン",
+        "description": "ターン終了時にランダムな敵[gold]1[/gold]体に[gold]10[/gold]ダメージを与える。それ以外は通常の[gold]ドローン[/gold]。"
+      },
+      "GIANT_DEATH_ROBOT": {
+        "title": "巨大戦闘ロボット",
+        "description": "毎ターン終了時、ランダムな敵に[gold]30[/gold]ダメージを与える。破壊されると爆発し、設置者のHPを[gold]1[/gold]にする。"
+      },
+      "HEALING_DRONE": {
+        "title": "回復ドローン",
+        "description": "味方ターン終了時に設置者のHPを[gold]3[/gold]回復する。攻撃は行わない。"
+      },
+      "POISON_TRAP": {
+        "title": "毒の罠",
+        "description": "[gold]毒の罠[/gold]は破壊時にダメージの代わりに同じ量の[gold]毒[/gold]を与える。それ以外は通常の[gold]罠[/gold]。"
+      },
+      "RECON_DRONE": {
+        "title": "偵察ドローン",
+        "description": "攻撃しない。生存中、自分のターン開始時にカードを追加で[gold]2[/gold]枚引き、手札から[gold]1[/gold]枚を山札の一番上に戻す。初回の発動前に破壊されても、次の自分のターン開始時に1回発動する。"
+      },
+      "TRAP": {
+        "title": "罠",
+        "description": "[gold]罠[/gold]は設置者と一緒に敵の攻撃を受ける。味方ターン終了時、生存している[gold]罠[/gold][gold]1[/gold]個につき設置者は[gold]2[/gold]ブロックを得る。[gold]罠[/gold]が壊れると、敵全体に[gold]罠[/gold]の最大HPと同じダメージを与え、設置者にもその[gold]4分の1[/gold]のダメージ（端数切り捨て）を与える。"
+      }
+    },
+    "en": {
+      "BEAR_TRAP": {
+        "title": "Bear Trap",
+        "description": "At the start of your next turn, apply [gold]1[/gold] [gold]Weak[/gold] ([gold]2[/gold] if upgraded) to enemies that attack this [gold]trap[/gold]. Nothing happens when it is destroyed. Like a normal [gold]trap[/gold], it grants its owner [gold]2[/gold] Block at the end of the allied turn."
+      },
+      "C4": {
+        "title": "C4",
+        "description": "On detonation, the charged enemy takes damage equal to the [gold]C4[/gold] amount, other enemies take [gold]half[/gold], and the player who applied it takes [gold]one quarter[/gold]. Round down."
+      },
+      "DRONE": {
+        "title": "Drone",
+        "description": "A [gold]Drone[/gold] is hit alongside its owner by enemy attacks. At the end of the allied turn, each living [gold]Drone[/gold] deals [gold]5[/gold] damage to a random enemy. Nothing happens when a [gold]Drone[/gold] is destroyed."
+      },
+      "DRONE_MARK": {
+        "title": "Mark",
+        "description": "If any enemies are [gold]Marked[/gold], [gold]Drones[/gold] attack only [gold]Marked[/gold] enemies and deal [gold]double[/gold] damage. At the end of the enemy turn, [gold]Mark[/gold] decreases by [gold]1[/gold]."
+      },
+      "ELITE_DRONE": {
+        "title": "Elite Drone",
+        "description": "At the end of the allied turn, deal [gold]10[/gold] damage to a random enemy. Otherwise behaves like a normal [gold]Drone[/gold]."
+      },
+      "GIANT_DEATH_ROBOT": {
+        "title": "Giant Death Robot",
+        "description": "At end of turn, deal [gold]30[/gold] damage to a random enemy. When destroyed, it explodes and sets its owner's HP to [gold]1[/gold]."
+      },
+      "HEALING_DRONE": {
+        "title": "Healing Drone",
+        "description": "At the end of the allied turn, restore [gold]3[/gold] HP to its owner. It does not attack."
+      },
+      "POISON_TRAP": {
+        "title": "Poison Trap",
+        "description": "When destroyed, a [gold]Poison Trap[/gold] applies the same amount of [gold]Poison[/gold] instead of dealing damage. Otherwise, it behaves like a normal [gold]trap[/gold]."
+      },
+      "RECON_DRONE": {
+        "title": "Recon Drone",
+        "description": "Does not attack. While alive, draw [gold]2[/gold] additional cards at the start of your turn, then put a card from your hand on top of your draw pile. If destroyed before its first activation, this effect still triggers once at the start of your next turn."
+      },
+      "TRAP": {
+        "title": "Trap",
+        "description": "A [gold]trap[/gold] is hit alongside its owner by enemy attacks. At the end of the allied turn, each living [gold]trap[/gold] grants its owner [gold]2[/gold] Block. When destroyed, it deals damage equal to its Max HP to all enemies and [gold]one quarter[/gold] of that damage (rounded down) to its owner."
+      }
+    }
+  }
+};

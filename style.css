@@ -11,6 +11,36 @@
 .controls-shell .controls { margin: 0 auto; }
 #main { padding-top: 1.55rem; }
 html { scroll-padding-top: calc(var(--catalog-controls-height, 6rem) + .75rem); }
+.tip-toggle {
+  margin-top: .75rem;
+  border: 1px solid #51604b;
+  border-radius: .3rem;
+  background: transparent;
+  color: var(--gold);
+  font: inherit;
+  font-size: .85rem;
+  padding: .28rem .6rem;
+  cursor: pointer;
+}
+.tip-toggle:hover, .tip-toggle[aria-expanded=true] { background: #2c3a2c; }
+.card-tips {
+  position: fixed;
+  z-index: 8;
+  width: min(20rem, calc(100% - 16px));
+  max-height: min(28rem, calc(100dvh - 16px));
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 1px solid #7b875f;
+  border-radius: .45rem;
+  background: #182119;
+  box-shadow: 0 5px 22px #0009;
+  font-size: .9rem;
+}
+.tip-entry { display: flex; gap: .65rem; padding: .65rem .8rem; }
+.tip-entry + .tip-entry { border-top: 1px solid var(--line); }
+.tip-entry img { width: 3.8rem; aspect-ratio: 1; object-fit: cover; align-self: start; border-radius: .25rem; }
+.tip-entry h4 { color: var(--gold); margin: 0 0 .18rem; }
+.tip-entry p { margin: 0; white-space: pre-line; overflow-wrap: anywhere; }
 @media (max-width: 700px) {
   .controls-shell { padding-block: .4rem; }
   .controls-shell .controls { gap: .25rem; padding: .35rem; }
