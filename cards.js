@@ -933,13 +933,13 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "偵察ドローン",
-        "normal": "HP5の[gold]偵察ドローン[/gold]を設置する。",
-        "upgraded": "HP[green]8[/green]の[gold]偵察ドローン[/gold]を設置する。"
+        "normal": "HP5の[gold]偵察ドローン[/gold]を設置する。\n初回の発動前に破壊されても、次の自分のターン開始時に効果が1回発動する。",
+        "upgraded": "HP[green]8[/green]の[gold]偵察ドローン[/gold]を設置する。\n初回の発動前に破壊されても、次の自分のターン開始時に効果が1回発動する。"
       },
       "en": {
         "title": "Recon Drone",
-        "normal": "Deploy a [gold]Recon Drone[/gold] with 5 HP.",
-        "upgraded": "Deploy a [gold]Recon Drone[/gold] with [green]8[/green] HP."
+        "normal": "Deploy a [gold]Recon Drone[/gold] with 5 HP.\nIf destroyed before its first activation, its effect still triggers once at the start of your next turn.",
+        "upgraded": "Deploy a [gold]Recon Drone[/gold] with [green]8[/green] HP.\nIf destroyed before its first activation, its effect still triggers once at the start of your next turn."
       }
     },
     "canUpgrade": true,
@@ -962,13 +962,13 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "単独行動",
-        "normal": "4ブロックを得る。\n[gold]罠[/gold]と[gold]ドローン[/gold]が存在していない時、さらに4ブロックを得る。",
-        "upgraded": "[green]6[/green]ブロックを得る。\n[gold]罠[/gold]と[gold]ドローン[/gold]が存在していない時、さらに[green]6[/green]ブロックを得る。"
+        "normal": "6ブロックを得る。\n[gold]罠[/gold]と[gold]ドローン[/gold]が存在していない時、さらに3ブロックを得る。",
+        "upgraded": "[green]9[/green]ブロックを得る。\n[gold]罠[/gold]と[gold]ドローン[/gold]が存在していない時、さらに[green]4[/green]ブロックを得る。"
       },
       "en": {
         "title": "Solo Operation",
-        "normal": "Gain 4 Block. If no allied [gold]traps[/gold] or [gold]drones[/gold] are present, gain 4 more Block.",
-        "upgraded": "Gain [green]6[/green] Block. If no allied [gold]traps[/gold] or [gold]drones[/gold] are present, gain [green]6[/green] more Block."
+        "normal": "Gain 6 Block. If no allied [gold]traps[/gold] or [gold]drones[/gold] are present, gain 3 more Block.",
+        "upgraded": "Gain [green]9[/green] Block. If no allied [gold]traps[/gold] or [gold]drones[/gold] are present, gain [green]4[/green] more Block."
       }
     },
     "canUpgrade": true,
