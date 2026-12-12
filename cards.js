@@ -749,13 +749,13 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "グラウンド・ゼロ",
-        "normal": "8ダメージを与える。\n前のターンに[gold]罠[/gold]が破壊されている場合、さらに敵全体に6ダメージを与える。",
-        "upgraded": "[green]13[/green]ダメージを与える。\n前のターンに[gold]罠[/gold]が破壊されている場合、さらに敵全体に[green]9[/green]ダメージを与える。"
+        "normal": "8ダメージを与える。\n前のターンに[gold]罠[/gold]が破壊されている場合、さらに敵全体に6ダメージを与える。\n[gold]活力[/gold]は全体攻撃にも適用される。",
+        "upgraded": "[green]13[/green]ダメージを与える。\n前のターンに[gold]罠[/gold]が破壊されている場合、さらに敵全体に[green]9[/green]ダメージを与える。\n[gold]活力[/gold]は全体攻撃にも適用される。"
       },
       "en": {
         "title": "Ground Zero",
-        "normal": "Deal 8 damage. If one of your [gold]traps[/gold] was destroyed last round, deal 6 damage to all enemies.",
-        "upgraded": "Deal [green]13[/green] damage. If one of your [gold]traps[/gold] was destroyed last round, deal [green]9[/green] damage to all enemies."
+        "normal": "Deal 8 damage. If one of your [gold]traps[/gold] was destroyed last round, deal 6 damage to all enemies.\n[gold]Vigor[/gold] also applies to the damage dealt to all enemies.",
+        "upgraded": "Deal [green]13[/green] damage. If one of your [gold]traps[/gold] was destroyed last round, deal [green]9[/green] damage to all enemies.\n[gold]Vigor[/gold] also applies to the damage dealt to all enemies."
       }
     },
     "canUpgrade": true,
