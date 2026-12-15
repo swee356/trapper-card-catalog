@@ -863,14 +863,14 @@ globalThis.trapperCards = [
     "image": "mortar.png",
     "strings": {
       "ja": {
-        "title": "迫撃砲",
-        "normal": "敵全体に15ダメージを与える。",
-        "upgraded": "敵全体に[green]20[/green]ダメージを与える。"
+        "normal": "射撃を行い、敵全体に15ダメージを与える。",
+        "upgraded": "射撃を行い、敵全体に[green]20[/green]ダメージを与える。",
+        "title": "迫撃砲"
       },
       "en": {
-        "title": "Mortar",
-        "normal": "Deal 15 damage to all enemies.",
-        "upgraded": "Deal [green]20[/green] damage to all enemies."
+        "normal": "Fire for 15 damage to ALL enemies.",
+        "upgraded": "Fire for [green]20[/green] damage to ALL enemies.",
+        "title": "Mortar"
       }
     },
     "canUpgrade": true,
@@ -1057,14 +1057,14 @@ globalThis.trapperCards = [
     "image": "blast_suit.png",
     "strings": {
       "ja": {
-        "title": "耐爆スーツ",
-        "normal": "[gold]罠[/gold]の破壊時、[gold]C4[/gold]の起爆時、大きな赤いボタン!!発動時に受けるダメージを半分にする。",
-        "upgraded": "[gold]罠[/gold]の破壊時、[gold]C4[/gold]の起爆時、大きな赤いボタン!!発動時に受けるダメージを半分にする。"
+        "normal": "[gold]罠[/gold]の破壊時、[gold]C4[/gold]の起爆時、大きな赤いボタン!!発動時に受けるダメージを受けない。",
+        "upgraded": "[gold]罠[/gold]の破壊時、[gold]C4[/gold]の起爆時、大きな赤いボタン!!発動時に受けるダメージを受けない。",
+        "title": "耐爆スーツ"
       },
       "en": {
-        "title": "Blast Suit",
-        "normal": "Halve the damage you take from [gold]trap[/gold] destruction, [gold]C4[/gold] detonation, and Big Red Button!!.",
-        "upgraded": "Halve the damage you take from [gold]trap[/gold] destruction, [gold]C4[/gold] detonation, and Big Red Button!!."
+        "normal": "Prevent damage you would take from [gold]trap[/gold] destruction, [gold]C4[/gold] detonation, and Big Red Button!!.",
+        "upgraded": "Prevent damage you would take from [gold]trap[/gold] destruction, [gold]C4[/gold] detonation, and Big Red Button!!.",
+        "title": "Blast Suit"
       }
     },
     "canUpgrade": true,
@@ -1479,8 +1479,8 @@ globalThis.trapperCards = [
       }
     },
     "canUpgrade": true,
-    "cost": 30,
-    "upgradedCost": 27,
+    "cost": 15,
+    "upgradedCost": 12,
     "keywords": [
       "Retain"
     ],
@@ -1663,6 +1663,373 @@ globalThis.trapperCards = [
     "cost": 1,
     "upgradedCost": 1,
     "keywords": [],
+    "upgradedKeywords": []
+  },
+  {
+    "id": "DUAL_PISTOLS",
+    "rarity": "Common",
+    "type": "Attack",
+    "image": "dual_pistols.png",
+    "strings": {
+      "ja": {
+        "normal": "射撃を行い、5ダメージを2回与える。",
+        "upgraded": "射撃を行い、[green]7[/green]ダメージを2回与える。",
+        "title": "二丁拳銃"
+      },
+      "en": {
+        "normal": "Fire for 5 damage twice.",
+        "upgraded": "Fire for [green]7[/green] damage twice.",
+        "title": "Dual Pistols"
+      }
+    },
+    "canUpgrade": true,
+    "cost": 1,
+    "upgradedCost": 1,
+    "keywords": [],
+    "upgradedKeywords": []
+  },
+  {
+    "id": "SHOTGUN",
+    "rarity": "Common",
+    "type": "Attack",
+    "image": "shotgun.png",
+    "strings": {
+      "ja": {
+        "normal": "射撃を行い、敵全体に4ダメージを与え、弱体1を付与する。",
+        "upgraded": "射撃を行い、敵全体に[green]6[/green]ダメージを与え、弱体1を付与する。",
+        "title": "ショットガン"
+      },
+      "en": {
+        "normal": "Fire for 4 damage to ALL enemies and apply 1 Vulnerable.",
+        "upgraded": "Fire for [green]6[/green] damage to ALL enemies and apply 1 Vulnerable.",
+        "title": "Shotgun"
+      }
+    },
+    "canUpgrade": true,
+    "cost": 1,
+    "upgradedCost": 1,
+    "keywords": [],
+    "upgradedKeywords": []
+  },
+  {
+    "id": "SPARE_ROUND",
+    "rarity": "Common",
+    "type": "Attack",
+    "image": "spare_round.png",
+    "strings": {
+      "ja": {
+        "normal": "5ダメージを与える。",
+        "upgraded": "[green]8[/green]ダメージを与える。",
+        "title": "予備弾"
+      },
+      "en": {
+        "normal": "Deal 5 damage.",
+        "upgraded": "Deal [green]8[/green] damage.",
+        "title": "Spare Round"
+      }
+    },
+    "canUpgrade": true,
+    "cost": 1,
+    "upgradedCost": 1,
+    "keywords": [
+      "Sly"
+    ],
+    "upgradedKeywords": [
+      "Sly"
+    ]
+  },
+  {
+    "id": "WARNING_SHOT",
+    "rarity": "Common",
+    "type": "Skill",
+    "image": "warning_shot.png",
+    "strings": {
+      "ja": {
+        "normal": "射撃を行い、敵全体に[gold]脱力[/gold]1を付与する。",
+        "upgraded": "射撃を行い、敵全体に[gold]脱力[/gold][green]2[/green]を付与する。",
+        "title": "威嚇射撃"
+      },
+      "en": {
+        "normal": "Fire to apply 1 [gold]Weak[/gold] to ALL enemies.",
+        "upgraded": "Fire to apply [green]2[/green] [gold]Weak[/gold] to ALL enemies.",
+        "title": "Warning Shot"
+      }
+    },
+    "canUpgrade": true,
+    "cost": 0,
+    "upgradedCost": 0,
+    "keywords": [],
+    "upgradedKeywords": []
+  },
+  {
+    "id": "RELOAD",
+    "rarity": "Common",
+    "type": "Skill",
+    "image": "reload.png",
+    "strings": {
+      "ja": {
+        "normal": "手札を1枚捨てる。\nこの戦闘中、次に成立したダメージ付き射撃の各ヒットのダメージが3増加する。",
+        "upgraded": "手札を1枚捨てる。\nこの戦闘中、次に成立したダメージ付き射撃の各ヒットのダメージが[green]4[/green]増加する。",
+        "title": "装填"
+      },
+      "en": {
+        "normal": "Discard 1 card.\nEach hit of your next successful damaging shot this combat deals 3 additional damage.",
+        "upgraded": "Discard 1 card.\nEach hit of your next successful damaging shot this combat deals [green]4[/green] additional damage.",
+        "title": "Reload"
+      }
+    },
+    "canUpgrade": true,
+    "cost": 0,
+    "upgradedCost": 0,
+    "keywords": [],
+    "upgradedKeywords": []
+  },
+  {
+    "id": "PREPARE_TO_WITHDRAW",
+    "rarity": "Common",
+    "type": "Skill",
+    "image": "prepare_to_withdraw.png",
+    "strings": {
+      "ja": {
+        "normal": "7ブロックを得る。\n自分の設置物を1つ、破壊せず回収してもよい。",
+        "upgraded": "[green]10[/green]ブロックを得る。\n自分の設置物を1つ、破壊せず回収してもよい。",
+        "title": "撤収準備"
+      },
+      "en": {
+        "normal": "Gain 7 Block.\nYou may recover one of your constructs without destroying it.",
+        "upgraded": "Gain [green]10[/green] Block.\nYou may recover one of your constructs without destroying it.",
+        "title": "Prepare to Withdraw"
+      }
+    },
+    "canUpgrade": true,
+    "cost": 1,
+    "upgradedCost": 1,
+    "keywords": [],
+    "upgradedKeywords": []
+  },
+  {
+    "id": "LIGHT_GEAR",
+    "rarity": "Common",
+    "type": "Skill",
+    "image": "light_gear.png",
+    "strings": {
+      "ja": {
+        "normal": "5ブロックを得る。\n自分の設置物が存在しない場合、さらにカードを1枚引く。",
+        "upgraded": "[green]8[/green]ブロックを得る。\n自分の設置物が存在しない場合、さらにカードを[green]2[/green]枚引く。",
+        "title": "軽装"
+      },
+      "en": {
+        "normal": "Gain 5 Block.\nIf you have no constructs, draw 1 card(s).",
+        "upgraded": "Gain [green]8[/green] Block.\nIf you have no constructs, draw [green]2[/green] card(s).",
+        "title": "Light Gear"
+      }
+    },
+    "canUpgrade": true,
+    "cost": 1,
+    "upgradedCost": 1,
+    "keywords": [],
+    "upgradedKeywords": []
+  },
+  {
+    "id": "SPARE_PARTS",
+    "rarity": "Common",
+    "type": "Skill",
+    "image": "spare_parts.png",
+    "strings": {
+      "ja": {
+        "normal": "4ブロックを得る。",
+        "upgraded": "[green]6[/green]ブロックを得る。",
+        "title": "予備パーツ"
+      },
+      "en": {
+        "normal": "Gain 4 Block.",
+        "upgraded": "Gain [green]6[/green] Block.",
+        "title": "Spare Parts"
+      }
+    },
+    "canUpgrade": true,
+    "cost": 1,
+    "upgradedCost": 1,
+    "keywords": [
+      "Sly"
+    ],
+    "upgradedKeywords": [
+      "Sly"
+    ]
+  },
+  {
+    "id": "MOURYOU",
+    "rarity": "Uncommon",
+    "type": "Attack",
+    "image": "mouryou.png",
+    "strings": {
+      "ja": {
+        "normal": "射撃を行い、3ダメージを1回与える。\nこの戦闘中、このカードの攻撃回数が3増加する。",
+        "upgraded": "射撃を行い、[green]4[/green]ダメージを1回与える。\nこの戦闘中、このカードの攻撃回数が3増加する。",
+        "title": "継型機関連銃モウリョウ"
+      },
+      "en": {
+        "normal": "Fire for 3 damage 1 time(s).\nThis card hits 3 additional times for the rest of this combat.",
+        "upgraded": "Fire for [green]4[/green] damage 1 time(s).\nThis card hits 3 additional times for the rest of this combat.",
+        "title": "Mouryou"
+      }
+    },
+    "canUpgrade": true,
+    "cost": 1,
+    "upgradedCost": 1,
+    "keywords": [],
+    "upgradedKeywords": []
+  },
+  {
+    "id": "CLEAR_LINE_OF_FIRE",
+    "rarity": "Uncommon",
+    "type": "Skill",
+    "image": "clear_line_of_fire.png",
+    "strings": {
+      "ja": {
+        "normal": "あなたの設置物1つを破壊せずに回収する。\nカードを1枚引く。",
+        "upgraded": "あなたの設置物1つを破壊せずに回収する。\n回収した場合、筋力1を得る。\nカードを1枚引く。",
+        "title": "射線確保"
+      },
+      "en": {
+        "normal": "Recover one of your constructs without destroying it.\nDraw 1 card.",
+        "upgraded": "Recover one of your constructs without destroying it.\nIf you do, gain 1 Strength.\nDraw 1 card.",
+        "title": "Clear Line of Fire"
+      }
+    },
+    "canUpgrade": true,
+    "cost": 0,
+    "upgradedCost": 0,
+    "keywords": [
+      "Innate"
+    ],
+    "upgradedKeywords": [
+      "Innate"
+    ]
+  },
+  {
+    "id": "RESUPPLY",
+    "rarity": "Uncommon",
+    "type": "Skill",
+    "image": "resupply.png",
+    "strings": {
+      "ja": {
+        "normal": "4ブロックを得る。\n捨て札の射撃を行うカードを1枚、山札の上に戻す。",
+        "upgraded": "[green]7[/green]ブロックを得る。\n捨て札の射撃を行うカードを1枚、山札の上に戻す。",
+        "title": "給弾"
+      },
+      "en": {
+        "normal": "Gain 4 Block.\nPut a card that fires from your discard pile on top of your draw pile.",
+        "upgraded": "Gain [green]7[/green] Block.\nPut a card that fires from your discard pile on top of your draw pile.",
+        "title": "Resupply"
+      }
+    },
+    "canUpgrade": true,
+    "cost": 1,
+    "upgradedCost": 1,
+    "keywords": [],
+    "upgradedKeywords": []
+  },
+  {
+    "id": "GUN_KATA",
+    "rarity": "Uncommon",
+    "type": "Power",
+    "image": "gun_kata.png",
+    "strings": {
+      "ja": {
+        "normal": "各ターン、最初に射撃で1回以上攻撃したとき、5ブロックを得る。",
+        "upgraded": "各ターン、最初に射撃で1回以上攻撃したとき、[green]7[/green]ブロックを得る。",
+        "title": "ガン=カタ"
+      },
+      "en": {
+        "normal": "The first time you fire a damaging shot each turn, gain 5 Block.",
+        "upgraded": "The first time you fire a damaging shot each turn, gain [green]7[/green] Block.",
+        "title": "Gun Kata"
+      }
+    },
+    "canUpgrade": true,
+    "cost": 1,
+    "upgradedCost": 1,
+    "keywords": [],
+    "upgradedKeywords": []
+  },
+  {
+    "id": "TIRO_FINALE",
+    "rarity": "Rare",
+    "type": "Attack",
+    "image": "tiro_finale.png",
+    "strings": {
+      "ja": {
+        "normal": "ターンを終了する。\n射撃を行い、33ダメージを与える。",
+        "upgraded": "ターンを終了する。\n射撃を行い、[green]45[/green]ダメージを与える。",
+        "title": "ティロ・フィナーレ"
+      },
+      "en": {
+        "normal": "End your turn.\nFire for 33 damage.",
+        "upgraded": "End your turn.\nFire for [green]45[/green] damage.",
+        "title": "Tiro Finale"
+      }
+    },
+    "canUpgrade": true,
+    "cost": 3,
+    "upgradedCost": 3,
+    "keywords": [
+      "Exhaust"
+    ],
+    "upgradedKeywords": [
+      "Exhaust"
+    ]
+  },
+  {
+    "id": "ENTEN_KOHI_AYAKA",
+    "rarity": "Rare",
+    "type": "Attack",
+    "image": "enten_kohi_ayaka.png",
+    "strings": {
+      "ja": {
+        "normal": "射撃を行い、Xの2倍ダメージを現在のターン数と同じ回数与える。\nこのターンの終了時、あなたは死亡する。\n消費エナジーが0なら、射撃も死亡効果も発動しない。",
+        "upgraded": "射撃を行い、Xの[green]3[/green]倍ダメージを現在のターン数と同じ回数与える。\nこのターンの終了時、あなたは死亡する。\n消費エナジーが0なら、射撃も死亡効果も発動しない。",
+        "title": "炎天・紅緋弥香"
+      },
+      "en": {
+        "normal": "Fire for 2 times X damage a number of times equal to the current turn number.\nDie at the end of this turn.\nIf no Energy is spent, neither the shot nor the death effect triggers.",
+        "upgraded": "Fire for [green]3[/green] times X damage a number of times equal to the current turn number.\nDie at the end of this turn.\nIf no Energy is spent, neither the shot nor the death effect triggers.",
+        "title": "Enten: Kohi Ayaka"
+      }
+    },
+    "canUpgrade": true,
+    "cost": "X",
+    "upgradedCost": "X",
+    "keywords": [
+      "Exhaust"
+    ],
+    "upgradedKeywords": [
+      "Exhaust"
+    ]
+  },
+  {
+    "id": "GATE_OF_BABYLON",
+    "rarity": "Rare",
+    "type": "Skill",
+    "image": "gate_of_babylon.png",
+    "strings": {
+      "ja": {
+        "normal": "山札・手札・捨て札・廃棄札にあるすべての射撃を行うカードを発動する。",
+        "upgraded": "山札・手札・捨て札・廃棄札にあるすべての射撃を行うカードを発動する。",
+        "title": "ゲート・オブ・バビロン"
+      },
+      "en": {
+        "normal": "Play all cards that fire from your draw pile, hand, discard pile, and exhaust pile.",
+        "upgraded": "Play all cards that fire from your draw pile, hand, discard pile, and exhaust pile.",
+        "title": "Gate of Babylon"
+      }
+    },
+    "canUpgrade": true,
+    "cost": 3,
+    "upgradedCost": 3,
+    "keywords": [
+      "Exhaust"
+    ],
     "upgradedKeywords": []
   }
 ];

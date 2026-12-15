@@ -2,17 +2,17 @@ const cards = globalThis.trapperCards;
 const cardsById = new Map(cards.map(card=>[card.id, card]));
 const tooltips = globalThis.trapperTooltips;
 const keywordDescriptions = {
-  ja:{Exhaust:'使用すると、その戦闘中はデッキから取り除かれる。', Retain:'ターン終了時に手札から捨てられない。', Innate:'戦闘開始時の手札に入る。', Ethereal:'ターン終了時に手札にあると廃棄される。'},
-  en:{Exhaust:'When played, remove this card for the rest of combat.', Retain:'This card stays in your hand at the end of your turn.', Innate:'This card starts combat in your opening hand.', Ethereal:'If this card is in your hand at the end of your turn, Exhaust it.'}
+  ja:{Sly:'手札から捨てられたとき、自動的に使用される。', Exhaust:'使用すると、その戦闘中はデッキから取り除かれる。', Retain:'ターン終了時に手札から捨てられない。', Innate:'戦闘開始時の手札に入る。', Ethereal:'ターン終了時に手札にあると廃棄される。'},
+  en:{Sly:'When discarded from your hand, play this card automatically.', Exhaust:'When played, remove this card for the rest of combat.', Retain:'This card stays in your hand at the end of your turn.', Innate:'This card starts combat in your opening hand.', Ethereal:'If this card is in your hand at the end of your turn, Exhaust it.'}
 };
 const order = ['Basic','Common','Uncommon','Rare','Ancient','Token'];
 const locales = {
   ja:{title:'カード図鑑', page:'トラッパー カード図鑑', subtitle:'トラッパーの全カードをレアリティ別に探す。', upgrade:'強化後を表示', back:'ページ上部へ', lang:'表示言語', nav:'レアリティ', energy:'コスト', count:n=>n+'枚',
     Basic:'スターター', Common:'コモン', Uncommon:'アンコモン', Rare:'レア', Ancient:'エンシェント', Token:'生成カード',
-    Attack:'アタック', Skill:'スキル', Power:'パワー', Exhaust:'廃棄', Retain:'保留', Innate:'天賦', Ethereal:'エセリアル'},
+    Sly:'スライ', Attack:'アタック', Skill:'スキル', Power:'パワー', Exhaust:'廃棄', Retain:'保留', Innate:'天賦', Ethereal:'エセリアル'},
   en:{title:'Card Catalog', page:'Trapper Card Catalog', subtitle:'Browse every Trapper card by rarity.', upgrade:'Show upgraded cards', back:'Back to top', lang:'Language', nav:'Rarity', energy:'Cost', count:n=>n+(n===1?' card':' cards'),
     Basic:'Starter', Common:'Common', Uncommon:'Uncommon', Rare:'Rare', Ancient:'Ancient', Token:'Generated cards',
-    Attack:'Attack', Skill:'Skill', Power:'Power', Exhaust:'Exhaust', Retain:'Retain', Innate:'Innate', Ethereal:'Ethereal'}
+    Sly:'Sly', Attack:'Attack', Skill:'Skill', Power:'Power', Exhaust:'Exhaust', Retain:'Retain', Innate:'Innate', Ethereal:'Ethereal'}
 };
 const byId = id=>document.getElementById(id);
 let language = 'ja';
@@ -141,7 +141,7 @@ function render() {
         const keywords=showUpgrade?card.upgradedKeywords:card.keywords;
         return `<article class="card">
           <div class="portrait ${rarity==='Ancient'?'ancient':''} ${card.id==='BIG_RED_BUTTON'?'zoom':''}">
-            <img loading="lazy" decoding="async" alt="" src="art/${card.image}?v=0.2.0">
+            <img loading="lazy" decoding="async" alt="" src="art/${card.image}?v=0.3.0">
             <span class="cost" aria-label="${ui.energy} ${cost}">${cost}</span>
           </div>
           <div class="card-body">
