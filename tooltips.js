@@ -81,7 +81,8 @@ globalThis.trapperTooltips = {
       "DRONE"
     ],
     "GROUND_ZERO": [
-      "TRAP"
+      "TRAP",
+      "DRONE"
     ],
     "DRONE_MARK": [
       "DRONE_MARK"
@@ -217,6 +218,43 @@ globalThis.trapperTooltips = {
     ],
     "THE_DRONE": [
       "DRONE"
+    ],
+    "DUAL_PISTOLS": [
+      "SHOOTING"
+    ],
+    "SHOTGUN": [
+      "SHOOTING"
+    ],
+    "WARNING_SHOT": [
+      "SHOOTING"
+    ],
+    "MORTAR": [
+      "SHOOTING"
+    ],
+    "MOURYOU": [
+      "SHOOTING"
+    ],
+    "TIRO_FINALE": [
+      "SHOOTING"
+    ],
+    "RELOAD": [
+      "SHOOTING"
+    ],
+    "RESUPPLY": [
+      "SHOOTING"
+    ],
+    "GUN_KATA": [
+      "SHOOTING"
+    ],
+    "GATE_OF_BABYLON": [
+      "SHOOTING"
+    ],
+    "ENTEN_KOHI_AYAKA": [
+      "SHOOTING"
+    ],
+    "MINI_GRENADE": [
+      "TRAP",
+      "DRONE"
     ]
   },
   "details": {
@@ -260,6 +298,10 @@ globalThis.trapperTooltips = {
       "TRAP": {
         "title": "罠",
         "description": "[gold]罠[/gold]は設置者と一緒に敵の攻撃を受ける。味方ターン終了時、生存している[gold]罠[/gold][gold]1[/gold]個につき設置者は[gold]2[/gold]ブロックを得る。[gold]罠[/gold]が壊れると、敵全体に[gold]罠[/gold]の最大HPと同じダメージを与え、設置者にもその[gold]4分の1[/gold]のダメージ（端数切り捨て）を与える。"
+      },
+      "SHOOTING": {
+        "title": "射撃",
+        "description": "自分の生存中の罠とドローン1つにつき、射撃のダメージが1ヒットあたり1減少する。"
       }
     },
     "en": {
@@ -302,6 +344,10 @@ globalThis.trapperTooltips = {
       "TRAP": {
         "title": "Trap",
         "description": "A [gold]trap[/gold] is hit alongside its owner by enemy attacks. At the end of the allied turn, each living [gold]trap[/gold] grants its owner [gold]2[/gold] Block. When destroyed, it deals damage equal to its Max HP to all enemies and [gold]one quarter[/gold] of that damage (rounded down) to its owner."
+      },
+      "SHOOTING": {
+        "title": "Fire",
+        "description": "Each of your living traps and Drones reduces firing damage by 1 per hit."
       }
     }
   }

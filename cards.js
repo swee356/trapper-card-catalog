@@ -191,18 +191,18 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "ドローンストライク",
-        "normal": "5ダメージを与える。\nHP18の[gold]ドローン[/gold]を設置する。",
-        "upgraded": "[green]7[/green]ダメージを与える。\nHP[green]23[/green]の[gold]ドローン[/gold]を設置する。"
+        "normal": "6ダメージを2回与える。\n与えたダメージの合計に等しい最大HPの[gold]ドローン[/gold]を設置する。",
+        "upgraded": "[green]8[/green]ダメージを2回与える。\n与えたダメージの合計に等しい最大HPの[gold]ドローン[/gold]を設置する。"
       },
       "en": {
         "title": "Drone Strike",
-        "normal": "Deal 5 damage.\nDeploy a [gold]Drone[/gold] with 18 HP.",
-        "upgraded": "Deal [green]7[/green] damage.\nDeploy a [gold]Drone[/gold] with [green]23[/green] HP."
+        "normal": "Deal 6 damage twice.\nDeploy a [gold]Drone[/gold] with Max HP equal to the total damage dealt.",
+        "upgraded": "Deal [green]8[/green] damage twice.\nDeploy a [gold]Drone[/gold] with Max HP equal to the total damage dealt."
       }
     },
     "canUpgrade": true,
-    "cost": 1,
-    "upgradedCost": 1,
+    "cost": 2,
+    "upgradedCost": 2,
     "keywords": [],
     "upgradedKeywords": []
   },
@@ -398,18 +398,18 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "トラップストライク",
-        "normal": "5ダメージを2回与える。\n与えたダメージの合計に等しい最大HPの[gold]罠[/gold]を設置する。",
-        "upgraded": "[green]7[/green]ダメージを2回与える。\n与えたダメージの合計に等しい最大HPの[gold]罠[/gold]を設置する。"
+        "normal": "5ダメージを与える。\nHP9の[gold]罠[/gold]を設置する。",
+        "upgraded": "[green]7[/green]ダメージを与える。\nHP[green]14[/green]の[gold]罠[/gold]を設置する。"
       },
       "en": {
         "title": "Trap Strike",
-        "normal": "Deal 5 damage twice.\nSet a [gold]trap[/gold] with Max HP equal to the total damage dealt, including blocked and overkill damage.",
-        "upgraded": "Deal [green]7[/green] damage twice.\nSet a [gold]trap[/gold] with Max HP equal to the total damage dealt, including blocked and overkill damage."
+        "normal": "Deal 5 damage.\nSet a [gold]trap[/gold] with 9 HP.",
+        "upgraded": "Deal [green]7[/green] damage.\nSet a [gold]trap[/gold] with [green]14[/green] HP."
       }
     },
     "canUpgrade": true,
-    "cost": 2,
-    "upgradedCost": 2,
+    "cost": 1,
+    "upgradedCost": 1,
     "keywords": [],
     "upgradedKeywords": []
   },
@@ -749,13 +749,13 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "グラウンド・ゼロ",
-        "normal": "8ダメージを与える。\n前のターンに[gold]罠[/gold]が破壊されている場合、さらに敵全体に6ダメージを与える。\n[gold]活力[/gold]は全体攻撃にも適用される。",
-        "upgraded": "[green]13[/green]ダメージを与える。\n前のターンに[gold]罠[/gold]が破壊されている場合、さらに敵全体に[green]9[/green]ダメージを与える。\n[gold]活力[/gold]は全体攻撃にも適用される。"
+        "normal": "8ダメージを与える。\n前のターンに自分の[gold]罠[/gold]か[gold]ドローン[/gold]が破壊されている場合、さらに敵全体に6ダメージを与える。",
+        "upgraded": "[green]13[/green]ダメージを与える。\n前のターンに自分の[gold]罠[/gold]か[gold]ドローン[/gold]が破壊されている場合、さらに敵全体に[green]9[/green]ダメージを与える。"
       },
       "en": {
         "title": "Ground Zero",
-        "normal": "Deal 8 damage. If one of your [gold]traps[/gold] was destroyed last round, deal 6 damage to all enemies.\n[gold]Vigor[/gold] also applies to the damage dealt to all enemies.",
-        "upgraded": "Deal [green]13[/green] damage. If one of your [gold]traps[/gold] was destroyed last round, deal [green]9[/green] damage to all enemies.\n[gold]Vigor[/gold] also applies to the damage dealt to all enemies."
+        "normal": "Deal 8 damage.\nIf one of your [gold]traps[/gold] or [gold]Drones[/gold] was destroyed last round, deal 6 damage to ALL enemies.",
+        "upgraded": "Deal [green]13[/green] damage.\nIf one of your [gold]traps[/gold] or [gold]Drones[/gold] was destroyed last round, deal [green]9[/green] damage to ALL enemies."
       }
     },
     "canUpgrade": true,
@@ -841,13 +841,13 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "小型手榴弾",
-        "normal": "12ダメージを与える。",
-        "upgraded": "[green]18[/green]ダメージを与える。"
+        "normal": "10ダメージを与える。\n自分の[gold]罠[/gold]か[gold]ドローン[/gold]が存在している場合、カードを1枚引く。",
+        "upgraded": "[green]14[/green]ダメージを与える。\n自分の[gold]罠[/gold]か[gold]ドローン[/gold]が存在している場合、カードを1枚引く。"
       },
       "en": {
         "title": "Mini Grenade",
-        "normal": "Deal 12 damage.",
-        "upgraded": "Deal [green]18[/green] damage."
+        "normal": "Deal 10 damage.\nIf you have a [gold]trap[/gold] or [gold]Drone[/gold] in play, draw 1 card.",
+        "upgraded": "Deal [green]14[/green] damage.\nIf you have a [gold]trap[/gold] or [gold]Drone[/gold] in play, draw 1 card."
       }
     },
     "canUpgrade": true,
@@ -863,13 +863,13 @@ globalThis.trapperCards = [
     "image": "mortar.png",
     "strings": {
       "ja": {
-        "normal": "射撃を行い、敵全体に15ダメージを与える。",
-        "upgraded": "射撃を行い、敵全体に[green]20[/green]ダメージを与える。",
+        "normal": "[gold]射撃[/gold]を行い、敵全体に17ダメージを与える。",
+        "upgraded": "[gold]射撃[/gold]を行い、敵全体に[green]23[/green]ダメージを与える。",
         "title": "迫撃砲"
       },
       "en": {
-        "normal": "Fire for 15 damage to ALL enemies.",
-        "upgraded": "Fire for [green]20[/green] damage to ALL enemies.",
+        "normal": "[gold]Fire[/gold] for 17 damage to ALL enemies.",
+        "upgraded": "[gold]Fire[/gold] for [green]23[/green] damage to ALL enemies.",
         "title": "Mortar"
       }
     },
@@ -956,7 +956,7 @@ globalThis.trapperCards = [
   },
   {
     "id": "SOLO_OPERATION",
-    "rarity": "Uncommon",
+    "rarity": "Common",
     "type": "Skill",
     "image": "solo_operation.png",
     "strings": {
@@ -1396,13 +1396,13 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "総放電",
-        "normal": "3ダメージを与える。\n存在している[gold]罠[/gold]と[gold]ドローン[/gold]の数だけ、これを繰り返す。",
-        "upgraded": "[green]4[/green]ダメージを与える。\n存在している[gold]罠[/gold]と[gold]ドローン[/gold]の数だけ、これを繰り返す。"
+        "normal": "4ダメージを3回与える。\nこの戦闘中に破壊された自分の[gold]罠[/gold]か[gold]ドローン[/gold]1つにつき、攻撃回数が1増加する。\n(4ダメージを3回与える。)",
+        "upgraded": "[green]5[/green]ダメージを3回与える。\nこの戦闘中に破壊された自分の[gold]罠[/gold]か[gold]ドローン[/gold]1つにつき、攻撃回数が1増加する。\n([green]5[/green]ダメージを3回与える。)"
       },
       "en": {
         "title": "Total Discharge",
-        "normal": "Deal 3 damage. Repeat for each allied [gold]trap[/gold] and [gold]Drone[/gold] in play.",
-        "upgraded": "Deal [green]4[/green] damage. Repeat for each allied [gold]trap[/gold] and [gold]Drone[/gold] in play."
+        "normal": "Deal 4 damage 3 times.\nHit 1 additional time for each of your [gold]traps[/gold] or [gold]Drones[/gold] destroyed this combat.\n(Deal 4 damage 3 times.)",
+        "upgraded": "Deal [green]5[/green] damage 3 times.\nHit 1 additional time for each of your [gold]traps[/gold] or [gold]Drones[/gold] destroyed this combat.\n(Deal [green]5[/green] damage 3 times.)"
       }
     },
     "canUpgrade": true,
@@ -1672,13 +1672,13 @@ globalThis.trapperCards = [
     "image": "dual_pistols.png",
     "strings": {
       "ja": {
-        "normal": "射撃を行い、5ダメージを2回与える。",
-        "upgraded": "射撃を行い、[green]7[/green]ダメージを2回与える。",
+        "normal": "[gold]射撃[/gold]を行い、7ダメージを2回与える。",
+        "upgraded": "[gold]射撃[/gold]を行い、[green]9[/green]ダメージを2回与える。",
         "title": "二丁拳銃"
       },
       "en": {
-        "normal": "Fire for 5 damage twice.",
-        "upgraded": "Fire for [green]7[/green] damage twice.",
+        "normal": "[gold]Fire[/gold] for 7 damage twice.",
+        "upgraded": "[gold]Fire[/gold] for [green]9[/green] damage twice.",
         "title": "Dual Pistols"
       }
     },
@@ -1695,13 +1695,13 @@ globalThis.trapperCards = [
     "image": "shotgun.png",
     "strings": {
       "ja": {
-        "normal": "射撃を行い、敵全体に4ダメージを与え、弱体1を付与する。",
-        "upgraded": "射撃を行い、敵全体に[green]6[/green]ダメージを与え、弱体1を付与する。",
+        "normal": "[gold]射撃[/gold]を行い、敵全体に6ダメージを与え、弱体1を付与する。",
+        "upgraded": "[gold]射撃[/gold]を行い、敵全体に[green]8[/green]ダメージを与え、弱体1を付与する。",
         "title": "ショットガン"
       },
       "en": {
-        "normal": "Fire for 4 damage to ALL enemies and apply 1 Vulnerable.",
-        "upgraded": "Fire for [green]6[/green] damage to ALL enemies and apply 1 Vulnerable.",
+        "normal": "[gold]Fire[/gold] for 6 damage to ALL enemies and apply 1 Vulnerable.",
+        "upgraded": "[gold]Fire[/gold] for [green]8[/green] damage to ALL enemies and apply 1 Vulnerable.",
         "title": "Shotgun"
       }
     },
@@ -1745,13 +1745,13 @@ globalThis.trapperCards = [
     "image": "warning_shot.png",
     "strings": {
       "ja": {
-        "normal": "射撃を行い、敵全体に[gold]脱力[/gold]1を付与する。",
-        "upgraded": "射撃を行い、敵全体に[gold]脱力[/gold][green]2[/green]を付与する。",
+        "normal": "[gold]射撃[/gold]を行い、[gold]脱力[/gold]1を付与する。",
+        "upgraded": "[gold]射撃[/gold]を行い、[gold]脱力[/gold][green]2[/green]を付与する。",
         "title": "威嚇射撃"
       },
       "en": {
-        "normal": "Fire to apply 1 [gold]Weak[/gold] to ALL enemies.",
-        "upgraded": "Fire to apply [green]2[/green] [gold]Weak[/gold] to ALL enemies.",
+        "normal": "[gold]Fire[/gold] to apply 1 [gold]Weak[/gold] to an enemy.",
+        "upgraded": "[gold]Fire[/gold] to apply [green]2[/green] [gold]Weak[/gold] to an enemy.",
         "title": "Warning Shot"
       }
     },
@@ -1768,13 +1768,13 @@ globalThis.trapperCards = [
     "image": "reload.png",
     "strings": {
       "ja": {
-        "normal": "手札を1枚捨てる。\nこの戦闘中、次に成立したダメージ付き射撃の各ヒットのダメージが3増加する。",
-        "upgraded": "手札を1枚捨てる。\nこの戦闘中、次に成立したダメージ付き射撃の各ヒットのダメージが[green]4[/green]増加する。",
+        "normal": "手札を1枚捨てる。\nこの戦闘中、次に成立したダメージ付き[gold]射撃[/gold]の各ヒットのダメージが3増加する。",
+        "upgraded": "手札を1枚捨てる。\nこの戦闘中、次に成立したダメージ付き[gold]射撃[/gold]の各ヒットのダメージが[green]4[/green]増加する。",
         "title": "装填"
       },
       "en": {
-        "normal": "Discard 1 card.\nEach hit of your next successful damaging shot this combat deals 3 additional damage.",
-        "upgraded": "Discard 1 card.\nEach hit of your next successful damaging shot this combat deals [green]4[/green] additional damage.",
+        "normal": "Discard 1 card.\nEach hit of your next successful damaging [gold]shot[/gold] this combat deals 3 additional damage.",
+        "upgraded": "Discard 1 card.\nEach hit of your next successful damaging [gold]shot[/gold] this combat deals [green]4[/green] additional damage.",
         "title": "Reload"
       }
     },
@@ -1791,13 +1791,13 @@ globalThis.trapperCards = [
     "image": "prepare_to_withdraw.png",
     "strings": {
       "ja": {
-        "normal": "7ブロックを得る。\n自分の設置物を1つ、破壊せず回収してもよい。",
-        "upgraded": "[green]10[/green]ブロックを得る。\n自分の設置物を1つ、破壊せず回収してもよい。",
+        "normal": "7ブロックを得る。\n自分の設置物を1つ、破壊せず回収してもよい。\n自分を選択することで回収しないことを選択できる。",
+        "upgraded": "[green]10[/green]ブロックを得る。\n自分の設置物を1つ、破壊せず回収してもよい。\n自分を選択することで回収しないことを選択できる。",
         "title": "撤収準備"
       },
       "en": {
-        "normal": "Gain 7 Block.\nYou may recover one of your constructs without destroying it.",
-        "upgraded": "Gain [green]10[/green] Block.\nYou may recover one of your constructs without destroying it.",
+        "normal": "Gain 7 Block.\nYou may recover one of your constructs without destroying it. Target yourself to skip recovery.",
+        "upgraded": "Gain [green]10[/green] Block.\nYou may recover one of your constructs without destroying it. Target yourself to skip recovery.",
         "title": "Prepare to Withdraw"
       }
     },
@@ -1864,13 +1864,13 @@ globalThis.trapperCards = [
     "image": "mouryou.png",
     "strings": {
       "ja": {
-        "normal": "射撃を行い、3ダメージを1回与える。\nこの戦闘中、このカードの攻撃回数が3増加する。",
-        "upgraded": "射撃を行い、[green]4[/green]ダメージを1回与える。\nこの戦闘中、このカードの攻撃回数が3増加する。",
+        "normal": "[gold]射撃[/gold]を行い、4ダメージを1回与える。\nこの戦闘中、このカードの攻撃回数が3増加する。",
+        "upgraded": "[gold]射撃[/gold]を行い、[green]5[/green]ダメージを1回与える。\nこの戦闘中、このカードの攻撃回数が3増加する。",
         "title": "継型機関連銃モウリョウ"
       },
       "en": {
-        "normal": "Fire for 3 damage 1 time(s).\nThis card hits 3 additional times for the rest of this combat.",
-        "upgraded": "Fire for [green]4[/green] damage 1 time(s).\nThis card hits 3 additional times for the rest of this combat.",
+        "normal": "[gold]Fire[/gold] for 4 damage 1 time(s).\nThis card hits 3 additional times for the rest of this combat.",
+        "upgraded": "[gold]Fire[/gold] for [green]5[/green] damage 1 time(s).\nThis card hits 3 additional times for the rest of this combat.",
         "title": "Mouryou"
       }
     },
@@ -1914,13 +1914,13 @@ globalThis.trapperCards = [
     "image": "resupply.png",
     "strings": {
       "ja": {
-        "normal": "4ブロックを得る。\n捨て札の射撃を行うカードを1枚、山札の上に戻す。",
-        "upgraded": "[green]7[/green]ブロックを得る。\n捨て札の射撃を行うカードを1枚、山札の上に戻す。",
+        "normal": "4ブロックを得る。\n捨て札の[gold]射撃[/gold]を行うカードを1枚、山札の上に戻す。",
+        "upgraded": "[green]7[/green]ブロックを得る。\n捨て札の[gold]射撃[/gold]を行うカードを1枚、山札の上に戻す。",
         "title": "給弾"
       },
       "en": {
-        "normal": "Gain 4 Block.\nPut a card that fires from your discard pile on top of your draw pile.",
-        "upgraded": "Gain [green]7[/green] Block.\nPut a card that fires from your discard pile on top of your draw pile.",
+        "normal": "Gain 4 Block.\nPut a card that [gold]fires[/gold] from your discard pile on top of your draw pile.",
+        "upgraded": "Gain [green]7[/green] Block.\nPut a card that [gold]fires[/gold] from your discard pile on top of your draw pile.",
         "title": "Resupply"
       }
     },
@@ -1937,13 +1937,13 @@ globalThis.trapperCards = [
     "image": "gun_kata.png",
     "strings": {
       "ja": {
-        "normal": "各ターン、最初に射撃で1回以上攻撃したとき、5ブロックを得る。",
-        "upgraded": "各ターン、最初に射撃で1回以上攻撃したとき、[green]7[/green]ブロックを得る。",
+        "normal": "各ターン、最初に[gold]射撃[/gold]で1回以上攻撃したとき、5ブロックを得る。",
+        "upgraded": "各ターン、最初に[gold]射撃[/gold]で1回以上攻撃したとき、[green]7[/green]ブロックを得る。",
         "title": "ガン=カタ"
       },
       "en": {
-        "normal": "The first time you fire a damaging shot each turn, gain 5 Block.",
-        "upgraded": "The first time you fire a damaging shot each turn, gain [green]7[/green] Block.",
+        "normal": "The first time you [gold]fire[/gold] a damaging [gold]shot[/gold] each turn, gain 5 Block.",
+        "upgraded": "The first time you [gold]fire[/gold] a damaging [gold]shot[/gold] each turn, gain [green]7[/green] Block.",
         "title": "Gun Kata"
       }
     },
@@ -1960,13 +1960,13 @@ globalThis.trapperCards = [
     "image": "tiro_finale.png",
     "strings": {
       "ja": {
-        "normal": "ターンを終了する。\n射撃を行い、33ダメージを与える。",
-        "upgraded": "ターンを終了する。\n射撃を行い、[green]45[/green]ダメージを与える。",
+        "normal": "ターンを終了する。\n[gold]射撃[/gold]を行い、33ダメージを与える。",
+        "upgraded": "ターンを終了する。\n[gold]射撃[/gold]を行い、[green]45[/green]ダメージを与える。",
         "title": "ティロ・フィナーレ"
       },
       "en": {
-        "normal": "End your turn.\nFire for 33 damage.",
-        "upgraded": "End your turn.\nFire for [green]45[/green] damage.",
+        "normal": "End your turn.\n[gold]Fire[/gold] for 33 damage.",
+        "upgraded": "End your turn.\n[gold]Fire[/gold] for [green]45[/green] damage.",
         "title": "Tiro Finale"
       }
     },
@@ -1987,13 +1987,13 @@ globalThis.trapperCards = [
     "image": "enten_kohi_ayaka.png",
     "strings": {
       "ja": {
-        "normal": "射撃を行い、Xの2倍ダメージを現在のターン数と同じ回数与える。\nこのターンの終了時、あなたは死亡する。\n消費エナジーが0なら、射撃も死亡効果も発動しない。",
-        "upgraded": "射撃を行い、Xの[green]3[/green]倍ダメージを現在のターン数と同じ回数与える。\nこのターンの終了時、あなたは死亡する。\n消費エナジーが0なら、射撃も死亡効果も発動しない。",
+        "normal": "[gold]射撃[/gold]を行い、Xの2倍ダメージを現在のターン数と同じ回数与える。\nこのターンの終了時、あなたは死亡する。\n消費エナジーが0なら、[gold]射撃[/gold]も死亡効果も発動しない。",
+        "upgraded": "[gold]射撃[/gold]を行い、Xの[green]3[/green]倍ダメージを現在のターン数と同じ回数与える。\nこのターンの終了時、あなたは死亡する。\n消費エナジーが0なら、[gold]射撃[/gold]も死亡効果も発動しない。",
         "title": "炎天・紅緋弥香"
       },
       "en": {
-        "normal": "Fire for 2 times X damage a number of times equal to the current turn number.\nDie at the end of this turn.\nIf no Energy is spent, neither the shot nor the death effect triggers.",
-        "upgraded": "Fire for [green]3[/green] times X damage a number of times equal to the current turn number.\nDie at the end of this turn.\nIf no Energy is spent, neither the shot nor the death effect triggers.",
+        "normal": "[gold]Fire[/gold] for 2 times X damage a number of times equal to the current turn number.\nDie at the end of this turn.\nIf no Energy is spent, neither the [gold]shot[/gold] nor the death effect triggers.",
+        "upgraded": "[gold]Fire[/gold] for [green]3[/green] times X damage a number of times equal to the current turn number.\nDie at the end of this turn.\nIf no Energy is spent, neither the [gold]shot[/gold] nor the death effect triggers.",
         "title": "Enten: Kohi Ayaka"
       }
     },
@@ -2014,13 +2014,13 @@ globalThis.trapperCards = [
     "image": "gate_of_babylon.png",
     "strings": {
       "ja": {
-        "normal": "山札・手札・捨て札・廃棄札にあるすべての射撃を行うカードを発動する。",
-        "upgraded": "山札・手札・捨て札・廃棄札にあるすべての射撃を行うカードを発動する。",
+        "normal": "山札・手札・捨て札・廃棄札にあるすべての[gold]射撃[/gold]を行うカードを発動する。",
+        "upgraded": "山札・手札・捨て札・廃棄札にあるすべての[gold]射撃[/gold]を行うカードを発動する。",
         "title": "ゲート・オブ・バビロン"
       },
       "en": {
-        "normal": "Play all cards that fire from your draw pile, hand, discard pile, and exhaust pile.",
-        "upgraded": "Play all cards that fire from your draw pile, hand, discard pile, and exhaust pile.",
+        "normal": "Play all cards that [gold]fire[/gold] from your draw pile, hand, discard pile, and exhaust pile.",
+        "upgraded": "Play all cards that [gold]fire[/gold] from your draw pile, hand, discard pile, and exhaust pile.",
         "title": "Gate of Babylon"
       }
     },
