@@ -1814,13 +1814,13 @@ globalThis.trapperCards = [
     "image": "light_gear.png",
     "strings": {
       "ja": {
-        "normal": "5ブロックを得る。\n自分の設置物が存在しない場合、さらにカードを1枚引く。",
-        "upgraded": "[green]8[/green]ブロックを得る。\n自分の設置物が存在しない場合、さらにカードを[green]2[/green]枚引く。",
+        "normal": "5ブロックを得る。\n存在している自分の罠とドローンが1つ以下の場合、さらにカードを1枚引く。",
+        "upgraded": "[green]8[/green]ブロックを得る。\n存在している自分の罠とドローンが1つ以下の場合、さらにカードを[green]2[/green]枚引く。",
         "title": "軽装"
       },
       "en": {
-        "normal": "Gain 5 Block.\nIf you have no constructs, draw 1 card(s).",
-        "upgraded": "Gain [green]8[/green] Block.\nIf you have no constructs, draw [green]2[/green] card(s).",
+        "normal": "Gain 5 Block.\nIf you have at most 1 trap or Drone in play, draw 1 card(s).",
+        "upgraded": "Gain [green]8[/green] Block.\nIf you have at most 1 trap or Drone in play, draw [green]2[/green] card(s).",
         "title": "Light Gear"
       }
     },
@@ -1960,25 +1960,21 @@ globalThis.trapperCards = [
     "image": "tiro_finale.png",
     "strings": {
       "ja": {
-        "normal": "ターンを終了する。\n[gold]射撃[/gold]を行い、33ダメージを与える。",
-        "upgraded": "ターンを終了する。\n[gold]射撃[/gold]を行い、[green]45[/green]ダメージを与える。",
+        "normal": "ターンを終了する。\n[gold]射撃[/gold]を行い、3ダメージを4回与え、さらに20ダメージを与える。",
+        "upgraded": "ターンを終了する。\n[gold]射撃[/gold]を行い、[green]4[/green]ダメージを4回与え、さらに[green]25[/green]ダメージを与える。",
         "title": "ティロ・フィナーレ"
       },
       "en": {
-        "normal": "End your turn.\n[gold]Fire[/gold] for 33 damage.",
-        "upgraded": "End your turn.\n[gold]Fire[/gold] for [green]45[/green] damage.",
+        "normal": "End your turn.\n[gold]Fire[/gold] for 3 damage 4 times, then deal 20 damage.",
+        "upgraded": "End your turn.\n[gold]Fire[/gold] for [green]4[/green] damage 4 times, then deal [green]25[/green] damage.",
         "title": "Tiro Finale"
       }
     },
     "canUpgrade": true,
     "cost": 3,
     "upgradedCost": 3,
-    "keywords": [
-      "Exhaust"
-    ],
-    "upgradedKeywords": [
-      "Exhaust"
-    ]
+    "keywords": [],
+    "upgradedKeywords": []
   },
   {
     "id": "ENTEN_KOHI_AYAKA",
