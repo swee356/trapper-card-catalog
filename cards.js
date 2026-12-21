@@ -513,13 +513,13 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "退路の確認",
-        "normal": "11ブロックを得る。\n手札のカード1枚を山札の上に戻す。",
-        "upgraded": "[green]14[/green]ブロックを得る。\n手札のカード1枚を山札の上に戻す。"
+        "normal": "13ブロックを得る。\n手札のカード1枚を山札の上に戻す。",
+        "upgraded": "[green]16[/green]ブロックを得る。\n手札のカード1枚を山札の上に戻す。"
       },
       "en": {
         "title": "Check Escape Route",
-        "normal": "Gain 11 Block. Put a card from your hand on top of your draw pile.",
-        "upgraded": "Gain [green]14[/green] Block. Put a card from your hand on top of your draw pile."
+        "normal": "Gain 13 Block. Put a card from your hand on top of your draw pile.",
+        "upgraded": "Gain [green]16[/green] Block. Put a card from your hand on top of your draw pile."
       }
     },
     "canUpgrade": true,
@@ -1181,18 +1181,18 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "要塞化",
-        "normal": "[gold]罠[/gold]と[gold]ドローン[/gold]が存在していない時のみプレイ可能。\nHP8の[gold]罠[/gold]を1個、HP15の[gold]ドローン[/gold]を1個設置する。",
-        "upgraded": "[gold]罠[/gold]と[gold]ドローン[/gold]が存在していない時のみプレイ可能。\nHP8の[gold]罠[/gold]を[green]2[/green]個、HP15の[gold]ドローン[/gold]を[green]2[/green]個設置する。"
+        "normal": "HP8の[gold]罠[/gold]を1個、HP15の[gold]ドローン[/gold]を1個設置する。",
+        "upgraded": "HP8の[gold]罠[/gold]を[green]2[/green]個、HP15の[gold]ドローン[/gold]を[green]2[/green]個設置する。"
       },
       "en": {
         "title": "Fortify",
-        "normal": "Playable only if no allied [gold]traps[/gold] or [gold]drones[/gold] are present. Deploy 1 of each: a trap with 8 HP and a drone with 15 HP.",
-        "upgraded": "Playable only if no allied [gold]traps[/gold] or [gold]drones[/gold] are present. Deploy [green]2[/green] of each: a trap with 8 HP and a drone with 15 HP."
+        "normal": "Deploy 1 [gold]traps[/gold] with 8 HP and 1 [gold]Drones[/gold] with 15 HP.",
+        "upgraded": "Deploy [green]2[/green] [gold]traps[/gold] with 8 HP and [green]2[/green] [gold]Drones[/gold] with 15 HP."
       }
     },
     "canUpgrade": true,
-    "cost": 1,
-    "upgradedCost": 1,
+    "cost": 2,
+    "upgradedCost": 2,
     "keywords": [],
     "upgradedKeywords": []
   },
@@ -1310,8 +1310,8 @@ globalThis.trapperCards = [
       }
     },
     "canUpgrade": true,
-    "cost": 3,
-    "upgradedCost": 2,
+    "cost": 2,
+    "upgradedCost": 1,
     "keywords": [],
     "upgradedKeywords": []
   },
@@ -1396,13 +1396,13 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "総放電",
-        "normal": "4ダメージを3回与える。\nこの戦闘中に破壊された自分の[gold]罠[/gold]か[gold]ドローン[/gold]1つにつき、攻撃回数が1増加する。\n(4ダメージを3回与える。)",
-        "upgraded": "[green]5[/green]ダメージを3回与える。\nこの戦闘中に破壊された自分の[gold]罠[/gold]か[gold]ドローン[/gold]1つにつき、攻撃回数が1増加する。\n([green]5[/green]ダメージを3回与える。)"
+        "normal": "4ダメージを0回与える。\nこの戦闘中に破壊された自分の[gold]罠[/gold]か[gold]ドローン[/gold]1つにつき、攻撃回数が1増加する。\n(4ダメージを0回与える。)",
+        "upgraded": "[green]5[/green]ダメージを0回与える。\nこの戦闘中に破壊された自分の[gold]罠[/gold]か[gold]ドローン[/gold]1つにつき、攻撃回数が1増加する。\n([green]5[/green]ダメージを0回与える。)"
       },
       "en": {
         "title": "Total Discharge",
-        "normal": "Deal 4 damage 3 times.\nHit 1 additional time for each of your [gold]traps[/gold] or [gold]Drones[/gold] destroyed this combat.\n(Deal 4 damage 3 times.)",
-        "upgraded": "Deal [green]5[/green] damage 3 times.\nHit 1 additional time for each of your [gold]traps[/gold] or [gold]Drones[/gold] destroyed this combat.\n(Deal [green]5[/green] damage 3 times.)"
+        "normal": "Deal 4 damage 0 times.\nHit 1 additional time for each of your [gold]traps[/gold] or [gold]Drones[/gold] destroyed this combat.\n(Deal 4 damage 0 times.)",
+        "upgraded": "Deal [green]5[/green] damage 0 times.\nHit 1 additional time for each of your [gold]traps[/gold] or [gold]Drones[/gold] destroyed this combat.\n(Deal [green]5[/green] damage 0 times.)"
       }
     },
     "canUpgrade": true,
@@ -1768,13 +1768,13 @@ globalThis.trapperCards = [
     "image": "reload.png",
     "strings": {
       "ja": {
-        "normal": "手札を1枚捨てる。\nこの戦闘中、次に成立したダメージ付き[gold]射撃[/gold]の各ヒットのダメージが3増加する。",
-        "upgraded": "手札を1枚捨てる。\nこの戦闘中、次に成立したダメージ付き[gold]射撃[/gold]の各ヒットのダメージが[green]4[/green]増加する。",
+        "normal": "手札を1枚捨てる。\nこの戦闘中、次の[gold]射撃[/gold]を行うカードの攻撃ダメージが3増加する。",
+        "upgraded": "手札を1枚捨てる。\nこの戦闘中、次の[gold]射撃[/gold]を行うカードの攻撃ダメージが[green]4[/green]増加する。",
         "title": "装填"
       },
       "en": {
-        "normal": "Discard 1 card.\nEach hit of your next successful damaging [gold]shot[/gold] this combat deals 3 additional damage.",
-        "upgraded": "Discard 1 card.\nEach hit of your next successful damaging [gold]shot[/gold] this combat deals [green]4[/green] additional damage.",
+        "normal": "Discard 1 card.\nThis combat, your next card that deals damage by [gold]firing[/gold] gains 3 damage per hit.",
+        "upgraded": "Discard 1 card.\nThis combat, your next card that deals damage by [gold]firing[/gold] gains [green]4[/green] damage per hit.",
         "title": "Reload"
       }
     },
@@ -1887,13 +1887,13 @@ globalThis.trapperCards = [
     "image": "clear_line_of_fire.png",
     "strings": {
       "ja": {
-        "normal": "あなたの設置物1つを破壊せずに回収する。\nカードを1枚引く。",
-        "upgraded": "あなたの設置物1つを破壊せずに回収する。\n回収した場合、筋力1を得る。\nカードを1枚引く。",
+        "normal": "自分の設置物を1つ選択し、破壊せずに回収する。\nさらにカードを1枚引く。",
+        "upgraded": "自分の設置物を1つ選択し、破壊せずに回収する。\n(この効果で回収を行った際、筋力1を得る。)\nさらにカードを1枚引く。",
         "title": "射線確保"
       },
       "en": {
-        "normal": "Recover one of your constructs without destroying it.\nDraw 1 card.",
-        "upgraded": "Recover one of your constructs without destroying it.\nIf you do, gain 1 Strength.\nDraw 1 card.",
+        "normal": "Choose one of your constructs and recover it without destroying it.\nThen draw 1 card.",
+        "upgraded": "Choose one of your constructs and recover it without destroying it.\n(If you recover a construct this way, gain 1 Strength.)\nThen draw 1 card.",
         "title": "Clear Line of Fire"
       }
     },
@@ -1983,13 +1983,13 @@ globalThis.trapperCards = [
     "image": "enten_kohi_ayaka.png",
     "strings": {
       "ja": {
-        "normal": "[gold]射撃[/gold]を行い、Xの2倍ダメージを現在のターン数と同じ回数与える。\nこのターンの終了時、あなたは死亡する。\n消費エナジーが0なら、[gold]射撃[/gold]も死亡効果も発動しない。",
-        "upgraded": "[gold]射撃[/gold]を行い、Xの[green]3[/green]倍ダメージを現在のターン数と同じ回数与える。\nこのターンの終了時、あなたは死亡する。\n消費エナジーが0なら、[gold]射撃[/gold]も死亡効果も発動しない。",
+        "normal": "[gold]射撃[/gold]を行い、Xの2倍ダメージをこのターン数と同じ回数与える。\nこのターンの終了時、あなたは死亡する。\nただし、0エナジーで発動した場合はダメージも死亡効果も発動しない。",
+        "upgraded": "[gold]射撃[/gold]を行い、Xの[green]3[/green]倍ダメージをこのターン数と同じ回数与える。\nこのターンの終了時、あなたは死亡する。\nただし、0エナジーで発動した場合はダメージも死亡効果も発動しない。",
         "title": "炎天・紅緋弥香"
       },
       "en": {
-        "normal": "[gold]Fire[/gold] for 2 times X damage a number of times equal to the current turn number.\nDie at the end of this turn.\nIf no Energy is spent, neither the [gold]shot[/gold] nor the death effect triggers.",
-        "upgraded": "[gold]Fire[/gold] for [green]3[/green] times X damage a number of times equal to the current turn number.\nDie at the end of this turn.\nIf no Energy is spent, neither the [gold]shot[/gold] nor the death effect triggers.",
+        "normal": "[gold]Fire[/gold] for 2 times X damage a number of times equal to the current turn number.\nDie at the end of this turn.\nIf you spend 0 Energy, neither the damage nor the death effect triggers.",
+        "upgraded": "[gold]Fire[/gold] for [green]3[/green] times X damage a number of times equal to the current turn number.\nDie at the end of this turn.\nIf you spend 0 Energy, neither the damage nor the death effect triggers.",
         "title": "Enten: Kohi Ayaka"
       }
     },

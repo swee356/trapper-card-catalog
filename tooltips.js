@@ -293,7 +293,7 @@ globalThis.trapperTooltips = {
       },
       "RECON_DRONE": {
         "title": "偵察ドローン",
-        "description": "攻撃しない。生存中、自分のターン開始時にカードを追加で[gold]2[/gold]枚引き、手札から[gold]1[/gold]枚を山札の一番上に戻す。初回の発動前に破壊されても、次の自分のターン開始時に1回発動する。"
+        "description": "偵察ドローンは攻撃はしない。\n偵察ドローンが生存している間、次のターン開始時にカードを追加で[gold]2[/gold]枚引き、手札のカードを[gold]1[/gold]枚山札の上に置く。\n初回の発動前に破壊されても、次の自分のターン開始時に1回発動する。"
       },
       "TRAP": {
         "title": "罠",
@@ -301,7 +301,7 @@ globalThis.trapperTooltips = {
       },
       "SHOOTING": {
         "title": "射撃",
-        "description": "自分の生存中の罠とドローン1つにつき、射撃のダメージが1ヒットあたり1減少する。"
+        "description": "射撃は存在している自分の罠・ドローン1つにつき、射撃の1ヒットあたりのダメージが1減る。"
       }
     },
     "en": {
@@ -339,7 +339,7 @@ globalThis.trapperTooltips = {
       },
       "RECON_DRONE": {
         "title": "Recon Drone",
-        "description": "Does not attack. While alive, draw [gold]2[/gold] additional cards at the start of your turn, then put a card from your hand on top of your draw pile. If destroyed before its first activation, this effect still triggers once at the start of your next turn."
+        "description": "Recon Drones do not attack.\nWhile your Recon Drone is alive, draw [gold]2[/gold] additional cards at the start of your turn, then put [gold]1[/gold] card from your hand on top of your draw pile.\nIf it is destroyed before its first activation, the effect still triggers once at the start of your next turn."
       },
       "TRAP": {
         "title": "Trap",
@@ -347,7 +347,7 @@ globalThis.trapperTooltips = {
       },
       "SHOOTING": {
         "title": "Fire",
-        "description": "Each of your living traps and Drones reduces firing damage by 1 per hit."
+        "description": "Each of your traps and Drones in play reduces firing damage by 1 per hit."
       }
     }
   }
