@@ -2027,5 +2027,127 @@ globalThis.trapperCards = [
       "Exhaust"
     ],
     "upgradedKeywords": []
+  },
+  {
+    "id": "DEFENSE_SUPPORT",
+    "rarity": "Uncommon",
+    "type": "Skill",
+    "image": "defense_support.png",
+    "strings": {
+      "ja": {
+        "title": "防衛支援",
+        "normal": "このターン、自分の設置した[gold]罠[/gold]は指定した味方プレイヤーにもブロックを与える。",
+        "upgraded": "このターン、自分の設置した[gold]罠[/gold]は指定した味方プレイヤーにもブロックを与える。"
+      },
+      "en": {
+        "title": "Defense Support",
+        "normal": "This turn, your [gold]Traps[/gold] also grant Block to the chosen ally.",
+        "upgraded": "This turn, your [gold]Traps[/gold] also grant Block to the chosen ally."
+      }
+    },
+    "canUpgrade": true,
+    "cost": 1,
+    "upgradedCost": 1,
+    "keywords": [],
+    "upgradedKeywords": [
+      "Retain"
+    ],
+    "multiplayerOnly": true
+  },
+  {
+    "id": "ARMOR_SUPPORT",
+    "rarity": "Uncommon",
+    "type": "Skill",
+    "image": "armor_support.png",
+    "strings": {
+      "ja": {
+        "title": "装甲支援",
+        "normal": "他のプレイヤー1人と、そのプレイヤーの設置物すべてに7ブロックを与える。\n設置物がなくても使える。",
+        "upgraded": "他のプレイヤー1人と、そのプレイヤーの設置物すべてに[green]10[/green]ブロックを与える。\n設置物がなくても使える。"
+      },
+      "en": {
+        "title": "Armor Support",
+        "normal": "Grant 7 Block to another player and all of their constructs.\nCan be played even if they have no constructs.",
+        "upgraded": "Grant [green]10[/green] Block to another player and all of their constructs.\nCan be played even if they have no constructs."
+      }
+    },
+    "canUpgrade": true,
+    "cost": 1,
+    "upgradedCost": 1,
+    "keywords": [],
+    "upgradedKeywords": [],
+    "multiplayerOnly": true
+  },
+  {
+    "id": "SHARED_TARGETING",
+    "rarity": "Uncommon",
+    "type": "Skill",
+    "image": "shared_targeting.png",
+    "strings": {
+      "ja": {
+        "title": "照準共有",
+        "normal": "[gold]マーク[/gold]1を付与する。\nこのターン、他のプレイヤーがその敵へ与えるアタックダメージが1ヒットにつき3増える。",
+        "upgraded": "[gold]マーク[/gold]1を付与する。\nこのターン、他のプレイヤーがその敵へ与えるアタックダメージが1ヒットにつき[green]4[/green]増える。"
+      },
+      "en": {
+        "title": "Shared Targeting",
+        "normal": "Apply 1 [gold]Mark[/gold].\nThis turn, other players' Attacks deal 3 additional damage per hit to that enemy.",
+        "upgraded": "Apply 1 [gold]Mark[/gold].\nThis turn, other players' Attacks deal [green]4[/green] additional damage per hit to that enemy."
+      }
+    },
+    "canUpgrade": true,
+    "cost": 1,
+    "upgradedCost": 1,
+    "keywords": [],
+    "upgradedKeywords": [],
+    "multiplayerOnly": true
+  },
+  {
+    "id": "SUPPORT_DEPLOYMENT",
+    "rarity": "Rare",
+    "type": "Skill",
+    "image": "support_deployment.png",
+    "strings": {
+      "ja": {
+        "title": "支援展開",
+        "normal": "すべてのプレイヤーがHP[gold]8[/gold]の[gold]罠[/gold]を1個、HP[gold]15[/gold]の[gold]ドローン[/gold]を1個設置する。",
+        "upgraded": "すべてのプレイヤーがHP[gold]8[/gold]の[gold]罠[/gold]を1個、HP[gold]15[/gold]の[gold]ドローン[/gold]を1個設置する。"
+      },
+      "en": {
+        "title": "Support Deployment",
+        "normal": "All players deploy a [gold]Trap[/gold] with [gold]8[/gold] HP and a [gold]Drone[/gold] with [gold]15[/gold] HP.",
+        "upgraded": "All players deploy a [gold]Trap[/gold] with [gold]8[/gold] HP and a [gold]Drone[/gold] with [gold]15[/gold] HP."
+      }
+    },
+    "canUpgrade": true,
+    "cost": 3,
+    "upgradedCost": 2,
+    "keywords": [],
+    "upgradedKeywords": [],
+    "multiplayerOnly": true
+  },
+  {
+    "id": "INTEGRATED_FIRE_CONTROL",
+    "rarity": "Rare",
+    "type": "Skill",
+    "image": "integrated_fire_control.png",
+    "strings": {
+      "ja": {
+        "title": "統合火器管制",
+        "normal": "このターン、他のプレイヤーがアタックを発動するたび、自分の[gold]ドローン[/gold]の攻撃ダメージが1増加する。",
+        "upgraded": "このターン、他のプレイヤーがアタックを発動するたび、自分の[gold]ドローン[/gold]の攻撃ダメージが[green]2[/green]増加する。"
+      },
+      "en": {
+        "title": "Integrated Fire Control",
+        "normal": "This turn, whenever another player plays an Attack, increase your [gold]Drones[/gold]' attack damage by 1.",
+        "upgraded": "This turn, whenever another player plays an Attack, increase your [gold]Drones[/gold]' attack damage by [green]2[/green]."
+      }
+    },
+    "canUpgrade": true,
+    "cost": 2,
+    "upgradedCost": 2,
+    "keywords": [],
+    "upgradedKeywords": [],
+    "multiplayerOnly": true
   }
 ];

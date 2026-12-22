@@ -255,6 +255,24 @@ globalThis.trapperTooltips = {
     "MINI_GRENADE": [
       "TRAP",
       "DRONE"
+    ],
+    "DEFENSE_SUPPORT": [
+      "TRAP"
+    ],
+    "ARMOR_SUPPORT": [
+      "TRAP",
+      "DRONE",
+      "GIANT_DEATH_ROBOT"
+    ],
+    "SHARED_TARGETING": [
+      "DRONE_MARK"
+    ],
+    "SUPPORT_DEPLOYMENT": [
+      "TRAP",
+      "DRONE"
+    ],
+    "INTEGRATED_FIRE_CONTROL": [
+      "DRONE"
     ]
   },
   "details": {

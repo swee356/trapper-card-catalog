@@ -141,11 +141,11 @@ function render() {
         const keywords=showUpgrade?card.upgradedKeywords:card.keywords;
         return `<article class="card">
           <div class="portrait ${rarity==='Ancient'?'ancient':''} ${card.id==='BIG_RED_BUTTON'?'zoom':''}">
-            <img loading="lazy" decoding="async" alt="" src="art/${card.image}?v=0.3.0">
+            <img loading="lazy" decoding="async" alt="" src="art/${card.image}?v=0.5.0">
             <span class="cost" aria-label="${ui.energy} ${cost}">${cost}</span>
           </div>
           <div class="card-body">
-            <p class="card-type">${ui[card.type]}</p><h3>${escape(copy.title)}${showUpgrade?'+':''}</h3>
+            <p class="card-type">${ui[card.type]}${card.multiplayerOnly ? (language==='ja'?' · マルチ専用':' · Multiplayer only') : ''}</p><h3>${escape(copy.title)}${showUpgrade?'+':''}</h3>
             <p class="effect">${format(showUpgrade?copy.upgraded:copy.normal)}</p>
             ${keywords.length?`<p class="keywords">${keywords.map(key=>'<span class="keyword">'+(ui[key]??key)+'</span>').join('')}</p>`:''}
             ${renderTips(card, showUpgrade, keywords, ui)}
