@@ -5,13 +5,13 @@ const keywordDescriptions = {
   ja:{Sly:'手札から捨てられたとき、自動的に使用される。', Exhaust:'使用すると、その戦闘中はデッキから取り除かれる。', Retain:'ターン終了時に手札から捨てられない。', Innate:'戦闘開始時の手札に入る。', Ethereal:'ターン終了時に手札にあると廃棄される。'},
   en:{Sly:'When discarded from your hand, play this card automatically.', Exhaust:'When played, remove this card for the rest of combat.', Retain:'This card stays in your hand at the end of your turn.', Innate:'This card starts combat in your opening hand.', Ethereal:'If this card is in your hand at the end of your turn, Exhaust it.'}
 };
-const order = ['Basic','Common','Uncommon','Rare','Ancient','Token'];
+const order = ['Basic','Common','Uncommon','Rare','Multiplayer','Ancient','Token'];
 const locales = {
   ja:{title:'カード図鑑', page:'トラッパー カード図鑑', subtitle:'トラッパーの全カードをレアリティ別に探す。', upgrade:'強化後を表示', back:'ページ上部へ', lang:'表示言語', nav:'レアリティ', energy:'コスト', count:n=>n+'枚',
-    Basic:'スターター', Common:'コモン', Uncommon:'アンコモン', Rare:'レア', Ancient:'エンシェント', Token:'生成カード',
+    Basic:'スターター', Common:'コモン', Uncommon:'アンコモン', Rare:'レア', Multiplayer:'マルチ専用', Ancient:'エンシェント', Token:'生成カード',
     Sly:'スライ', Attack:'アタック', Skill:'スキル', Power:'パワー', Exhaust:'廃棄', Retain:'保留', Innate:'天賦', Ethereal:'エセリアル'},
   en:{title:'Card Catalog', page:'Trapper Card Catalog', subtitle:'Browse every Trapper card by rarity.', upgrade:'Show upgraded cards', back:'Back to top', lang:'Language', nav:'Rarity', energy:'Cost', count:n=>n+(n===1?' card':' cards'),
-    Basic:'Starter', Common:'Common', Uncommon:'Uncommon', Rare:'Rare', Ancient:'Ancient', Token:'Generated cards',
+    Basic:'Starter', Common:'Common', Uncommon:'Uncommon', Rare:'Rare', Multiplayer:'Multiplayer only', Ancient:'Ancient', Token:'Generated cards',
     Sly:'Sly', Attack:'Attack', Skill:'Skill', Power:'Power', Exhaust:'Exhaust', Retain:'Retain', Innate:'Innate', Ethereal:'Ethereal'}
 };
 const byId = id=>document.getElementById(id);
@@ -131,7 +131,7 @@ function render() {
   document.querySelectorAll('[data-lang]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.lang===language)));
   byId('categories').innerHTML=order.map(rarity=>'<a href="#'+rarity.toLowerCase()+'">'+ui[rarity]+'</a>').join('');
   catalog.innerHTML=order.map(rarity=>{
-    const entries=cards.filter(card=>card.rarity===rarity);
+    const entries=cards.filter(card=>rarity==='Multiplayer' ? card.multiplayerOnly : !card.multiplayerOnly && card.rarity===rarity);
     return `<section id="${rarity.toLowerCase()}" data-rarity="${rarity}" class="category" aria-labelledby="heading-${rarity}">
       <h2 id="heading-${rarity}">${ui[rarity]} <span>${ui.count(entries.length)}</span></h2>
       <div class="grid">${entries.map(card=>{
@@ -145,7 +145,7 @@ function render() {
             <span class="cost" aria-label="${ui.energy} ${cost}">${cost}</span>
           </div>
           <div class="card-body">
-            <p class="card-type">${ui[card.type]}${card.multiplayerOnly ? (language==='ja'?' · マルチ専用':' · Multiplayer only') : ''}</p><h3>${escape(copy.title)}${showUpgrade?'+':''}</h3>
+            <p class="card-type">${ui[card.type]}${card.multiplayerOnly ? ' · '+ui[card.rarity] : ''}</p><h3>${escape(copy.title)}${showUpgrade?'+':''}</h3>
             <p class="effect">${format(showUpgrade?copy.upgraded:copy.normal)}</p>
             ${keywords.length?`<p class="keywords">${keywords.map(key=>'<span class="keyword">'+(ui[key]??key)+'</span>').join('')}</p>`:''}
             ${renderTips(card, showUpgrade, keywords, ui)}

@@ -46,3 +46,5 @@ html { scroll-padding-top: calc(var(--catalog-controls-height, 6rem) + .75rem); 
   .controls-shell .controls { gap: .25rem; padding: .35rem; }
   .controls a { padding: .22rem .48rem; }
 }
+
+.category[data-rarity=Multiplayer]{--accent:#99c6e1}
