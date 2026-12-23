@@ -1672,13 +1672,13 @@ globalThis.trapperCards = [
     "image": "dual_pistols.png",
     "strings": {
       "ja": {
-        "normal": "[gold]射撃[/gold]を行い、7ダメージを2回与える。",
-        "upgraded": "[gold]射撃[/gold]を行い、[green]9[/green]ダメージを2回与える。",
+        "normal": "[gold]射撃[/gold]を行い、8ダメージを2回与える。",
+        "upgraded": "[gold]射撃[/gold]を行い、[green]10[/green]ダメージを2回与える。",
         "title": "二丁拳銃"
       },
       "en": {
-        "normal": "[gold]Fire[/gold] for 7 damage twice.",
-        "upgraded": "[gold]Fire[/gold] for [green]9[/green] damage twice.",
+        "normal": "[gold]Fire[/gold] for 8 damage twice.",
+        "upgraded": "[gold]Fire[/gold] for [green]10[/green] damage twice.",
         "title": "Dual Pistols"
       }
     },
@@ -1696,12 +1696,12 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "normal": "[gold]射撃[/gold]を行い、敵全体に6ダメージを与え、弱体1を付与する。",
-        "upgraded": "[gold]射撃[/gold]を行い、敵全体に[green]8[/green]ダメージを与え、弱体1を付与する。",
+        "upgraded": "[gold]射撃[/gold]を行い、敵全体に[green]8[/green]ダメージを与え、弱体[green]2[/green]を付与する。",
         "title": "ショットガン"
       },
       "en": {
         "normal": "[gold]Fire[/gold] for 6 damage to ALL enemies and apply 1 Vulnerable.",
-        "upgraded": "[gold]Fire[/gold] for [green]8[/green] damage to ALL enemies and apply 1 Vulnerable.",
+        "upgraded": "[gold]Fire[/gold] for [green]8[/green] damage to ALL enemies and apply [green]2[/green] Vulnerable.",
         "title": "Shotgun"
       }
     },
@@ -1864,13 +1864,13 @@ globalThis.trapperCards = [
     "image": "mouryou.png",
     "strings": {
       "ja": {
-        "normal": "[gold]射撃[/gold]を行い、4ダメージを1回与える。\nこの戦闘中、このカードの攻撃回数が3増加する。",
-        "upgraded": "[gold]射撃[/gold]を行い、[green]5[/green]ダメージを1回与える。\nこの戦闘中、このカードの攻撃回数が3増加する。",
+        "normal": "[gold]射撃[/gold]を行い、5ダメージを1回与える。\nこの戦闘中、このカードの攻撃回数が3増加する。",
+        "upgraded": "[gold]射撃[/gold]を行い、[green]6[/green]ダメージを1回与える。\nこの戦闘中、このカードの攻撃回数が3増加する。",
         "title": "継型機関連銃モウリョウ"
       },
       "en": {
-        "normal": "[gold]Fire[/gold] for 4 damage 1 time(s).\nThis card hits 3 additional times for the rest of this combat.",
-        "upgraded": "[gold]Fire[/gold] for [green]5[/green] damage 1 time(s).\nThis card hits 3 additional times for the rest of this combat.",
+        "normal": "[gold]Fire[/gold] for 5 damage 1 time(s).\nThis card hits 3 additional times for the rest of this combat.",
+        "upgraded": "[gold]Fire[/gold] for [green]6[/green] damage 1 time(s).\nThis card hits 3 additional times for the rest of this combat.",
         "title": "Mouryou"
       }
     },
