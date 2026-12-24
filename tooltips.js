@@ -238,6 +238,7 @@ globalThis.trapperTooltips = {
       "SHOOTING"
     ],
     "RELOAD": [
+      "LOADED",
       "SHOOTING"
     ],
     "RESUPPLY": [
@@ -273,6 +274,36 @@ globalThis.trapperTooltips = {
     ],
     "INTEGRATED_FIRE_CONTROL": [
       "DRONE"
+    ],
+    "SUBMACHINE_GUN": [
+      "SHOOTING"
+    ],
+    "BARRETT_M95": [
+      "SHOOTING"
+    ],
+    "ARMOR_PIERCING_ROUNDS": [
+      "LOADED",
+      "SHOOTING"
+    ],
+    "POISON_BULLET": [
+      "SHOOTING",
+      "POISON"
+    ],
+    "TACTICAL_RELOAD": [
+      "SHOOTING"
+    ],
+    "AUTO_LOADER": [
+      "TRAP",
+      "DRONE",
+      "LOADED",
+      "SHOOTING"
+    ],
+    "LICENSE_TO_KILL": [
+      "SHOOTING",
+      "STRENGTH"
+    ],
+    "RELOAD_CYCLE": [
+      "SHOOTING"
     ]
   },
   "details": {
@@ -320,6 +351,18 @@ globalThis.trapperTooltips = {
       "SHOOTING": {
         "title": "射撃",
         "description": "射撃は存在している自分の罠・ドローン1つにつき、射撃の1ヒットあたりのダメージが1減る。"
+      },
+      "LOADED": {
+        "title": "装填",
+        "description": "次に成立した攻撃[gold]射撃[/gold]の全ヒットに装填値を加える。装填は加算できる。[gold]威嚇射撃[/gold]や不発では消費しない。"
+      },
+      "POISON": {
+        "title": "毒",
+        "description": "ターン開始時、毒の数だけHPを失い、毒が1減少する。"
+      },
+      "STRENGTH": {
+        "title": "筋力",
+        "description": "筋力1につきアタックのダメージが1ヒットあたり1増加する。"
       }
     },
     "en": {
@@ -366,6 +409,18 @@ globalThis.trapperTooltips = {
       "SHOOTING": {
         "title": "Fire",
         "description": "Each of your traps and Drones in play reduces firing damage by 1 per hit."
+      },
+      "LOADED": {
+        "title": "Loaded",
+        "description": "Adds its value to every hit of your next damaging [gold]shot[/gold]. Stacks. [gold]Warning Shot[/gold] and shots that fail to fire do not consume it."
+      },
+      "POISON": {
+        "title": "Poison",
+        "description": "At the start of its turn, the target loses HP equal to its Poison, then Poison decreases by 1."
+      },
+      "STRENGTH": {
+        "title": "Strength",
+        "description": "Each point of Strength increases attack damage by 1 per hit."
       }
     }
   }

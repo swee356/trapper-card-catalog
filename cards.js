@@ -1768,14 +1768,14 @@ globalThis.trapperCards = [
     "image": "reload.png",
     "strings": {
       "ja": {
-        "normal": "手札を1枚捨てる。\nこの戦闘中、次の[gold]射撃[/gold]を行うカードの攻撃ダメージが3増加する。",
-        "upgraded": "手札を1枚捨てる。\nこの戦闘中、次の[gold]射撃[/gold]を行うカードの攻撃ダメージが[green]4[/green]増加する。",
-        "title": "装填"
+        "title": "装填",
+        "normal": "手札を1枚捨てる。\n[gold]装填[/gold]3を得る。",
+        "upgraded": "手札を1枚捨てる。\n[gold]装填[/gold][green]4[/green]を得る。"
       },
       "en": {
-        "normal": "Discard 1 card.\nThis combat, your next card that deals damage by [gold]firing[/gold] gains 3 damage per hit.",
-        "upgraded": "Discard 1 card.\nThis combat, your next card that deals damage by [gold]firing[/gold] gains [green]4[/green] damage per hit.",
-        "title": "Reload"
+        "title": "Reload",
+        "normal": "Discard 1 card.\nGain 3 [gold]Loaded[/gold].",
+        "upgraded": "Discard 1 card.\nGain [green]4[/green] [gold]Loaded[/gold]."
       }
     },
     "canUpgrade": true,
@@ -1864,14 +1864,14 @@ globalThis.trapperCards = [
     "image": "mouryou.png",
     "strings": {
       "ja": {
-        "normal": "[gold]射撃[/gold]を行い、5ダメージを1回与える。\nこの戦闘中、このカードの攻撃回数が3増加する。",
-        "upgraded": "[gold]射撃[/gold]を行い、[green]6[/green]ダメージを1回与える。\nこの戦闘中、このカードの攻撃回数が3増加する。",
-        "title": "継型機関連銃モウリョウ"
+        "title": "継型機関連銃モウリョウ",
+        "normal": "[gold]射撃[/gold]を行い、3ダメージを1回与える。\nこの戦闘中、このカードの攻撃回数が4増加する。",
+        "upgraded": "[gold]射撃[/gold]を行い、[green]4[/green]ダメージを1回与える。\nこの戦闘中、このカードの攻撃回数が4増加する。"
       },
       "en": {
-        "normal": "[gold]Fire[/gold] for 5 damage 1 time(s).\nThis card hits 3 additional times for the rest of this combat.",
-        "upgraded": "[gold]Fire[/gold] for [green]6[/green] damage 1 time(s).\nThis card hits 3 additional times for the rest of this combat.",
-        "title": "Mouryou"
+        "title": "Mouryou",
+        "normal": "[gold]Fire[/gold] for 3 damage 1 time(s).\nThis card hits 4 additional times for the rest of this combat.",
+        "upgraded": "[gold]Fire[/gold] for [green]4[/green] damage 1 time(s).\nThis card hits 4 additional times for the rest of this combat."
       }
     },
     "canUpgrade": true,
@@ -2029,6 +2029,190 @@ globalThis.trapperCards = [
     "upgradedKeywords": []
   },
   {
+    "id": "SUBMACHINE_GUN",
+    "rarity": "Common",
+    "type": "Attack",
+    "image": "submachine_gun.png",
+    "strings": {
+      "ja": {
+        "title": "サブマシンガン",
+        "normal": "[gold]射撃[/gold]を行い、ランダムな敵に2ダメージを4回与える。",
+        "upgraded": "[gold]射撃[/gold]を行い、ランダムな敵に2ダメージを[green]5[/green]回与える。"
+      },
+      "en": {
+        "title": "Submachine Gun",
+        "normal": "[gold]Fire[/gold] for 2 damage 4 times, choosing a random enemy for each hit.",
+        "upgraded": "[gold]Fire[/gold] for 2 damage [green]5[/green] times, choosing a random enemy for each hit."
+      }
+    },
+    "canUpgrade": true,
+    "cost": 1,
+    "upgradedCost": 1,
+    "keywords": [],
+    "upgradedKeywords": []
+  },
+  {
+    "id": "BARRETT_M95",
+    "rarity": "Uncommon",
+    "type": "Attack",
+    "image": "barrett_m95.png",
+    "strings": {
+      "ja": {
+        "title": "バレットM95",
+        "normal": "[gold]射撃[/gold]を行い、24ダメージを与える。",
+        "upgraded": "[gold]射撃[/gold]を行い、[green]28[/green]ダメージを与える。"
+      },
+      "en": {
+        "title": "Barrett M95",
+        "normal": "[gold]Fire[/gold] for 24 damage.",
+        "upgraded": "[gold]Fire[/gold] for [green]28[/green] damage."
+      }
+    },
+    "canUpgrade": true,
+    "cost": 2,
+    "upgradedCost": 2,
+    "keywords": [],
+    "upgradedKeywords": []
+  },
+  {
+    "id": "ARMOR_PIERCING_ROUNDS",
+    "rarity": "Uncommon",
+    "type": "Skill",
+    "image": "armor_piercing_rounds.png",
+    "strings": {
+      "ja": {
+        "title": "徹甲弾",
+        "normal": "[gold]装填[/gold]6を得る。",
+        "upgraded": "[gold]装填[/gold][green]8[/green]を得る。"
+      },
+      "en": {
+        "title": "Armor-Piercing Rounds",
+        "normal": "Gain 6 [gold]Loaded[/gold].",
+        "upgraded": "Gain [green]8[/green] [gold]Loaded[/gold]."
+      }
+    },
+    "canUpgrade": true,
+    "cost": 1,
+    "upgradedCost": 1,
+    "keywords": [],
+    "upgradedKeywords": []
+  },
+  {
+    "id": "POISON_BULLET",
+    "rarity": "Uncommon",
+    "type": "Skill",
+    "image": "poison_bullet.png",
+    "strings": {
+      "ja": {
+        "title": "ポイズンバレット",
+        "normal": "次に行う[gold]射撃[/gold]が命中した敵に、1ヒットあたり[gold]毒[/gold]2を追加する。",
+        "upgraded": "次に行う[gold]射撃[/gold]が命中した敵に、1ヒットあたり[gold]毒[/gold][green]3[/green]を追加する。"
+      },
+      "en": {
+        "title": "Poison Bullet",
+        "normal": "Your next [gold]shot[/gold] applies 2 [gold]Poison[/gold] to each enemy hit, per hit.",
+        "upgraded": "Your next [gold]shot[/gold] applies [green]3[/green] [gold]Poison[/gold] to each enemy hit, per hit."
+      }
+    },
+    "canUpgrade": true,
+    "cost": 1,
+    "upgradedCost": 1,
+    "keywords": [],
+    "upgradedKeywords": []
+  },
+  {
+    "id": "TACTICAL_RELOAD",
+    "rarity": "Uncommon",
+    "type": "Power",
+    "image": "tactical_reload.png",
+    "strings": {
+      "ja": {
+        "title": "リロード",
+        "normal": "各ターン、最初に[gold]射撃[/gold]で1回以上攻撃したとき、カードを1枚引く。",
+        "upgraded": "各ターン、最初に[gold]射撃[/gold]で1回以上攻撃したとき、カードを1枚引く。"
+      },
+      "en": {
+        "title": "Tactical Reload",
+        "normal": "The first time you attack with a [gold]shot[/gold] each turn, draw 1 card.",
+        "upgraded": "The first time you attack with a [gold]shot[/gold] each turn, draw 1 card."
+      }
+    },
+    "canUpgrade": true,
+    "cost": 1,
+    "upgradedCost": 0,
+    "keywords": [],
+    "upgradedKeywords": []
+  },
+  {
+    "id": "AUTO_LOADER",
+    "rarity": "Uncommon",
+    "type": "Power",
+    "image": "auto_loader.png",
+    "strings": {
+      "ja": {
+        "title": "自動装填装置",
+        "normal": "ターン開始時、存在している[gold]罠[/gold]と[gold]ドローン[/gold]が1個以下の場合、[gold]装填[/gold]2を得る。",
+        "upgraded": "ターン開始時、存在している[gold]罠[/gold]と[gold]ドローン[/gold]が1個以下の場合、[gold]装填[/gold][green]3[/green]を得る。"
+      },
+      "en": {
+        "title": "Auto Loader",
+        "normal": "At the start of your turn, if you have 1 or fewer [gold]Traps[/gold] and [gold]Drones[/gold] in total, gain 2 [gold]Loaded[/gold].",
+        "upgraded": "At the start of your turn, if you have 1 or fewer [gold]Traps[/gold] and [gold]Drones[/gold] in total, gain [green]3[/green] [gold]Loaded[/gold]."
+      }
+    },
+    "canUpgrade": true,
+    "cost": 1,
+    "upgradedCost": 1,
+    "keywords": [],
+    "upgradedKeywords": []
+  },
+  {
+    "id": "LICENSE_TO_KILL",
+    "rarity": "Rare",
+    "type": "Power",
+    "image": "license_to_kill.png",
+    "strings": {
+      "ja": {
+        "title": "殺しのライセンス",
+        "normal": "[gold]射撃[/gold]を行うカードを使用するたび、[gold]筋力[/gold]を1得る。",
+        "upgraded": "[gold]射撃[/gold]を行うカードを使用するたび、[gold]筋力[/gold]を[green]2[/green]得る。"
+      },
+      "en": {
+        "title": "License to Kill",
+        "normal": "Whenever you play a [gold]shooting[/gold] card, gain 1 [gold]Strength[/gold] after it resolves.",
+        "upgraded": "Whenever you play a [gold]shooting[/gold] card, gain [green]2[/green] [gold]Strength[/gold] after it resolves."
+      }
+    },
+    "canUpgrade": true,
+    "cost": 2,
+    "upgradedCost": 2,
+    "keywords": [],
+    "upgradedKeywords": []
+  },
+  {
+    "id": "RELOAD_CYCLE",
+    "rarity": "Rare",
+    "type": "Power",
+    "image": "reload_cycle.png",
+    "strings": {
+      "ja": {
+        "title": "リロードサイクル",
+        "normal": "[gold]射撃[/gold]を行うカードを4枚使用するたび、エナジー1を得る。",
+        "upgraded": "[gold]射撃[/gold]を行うカードを[green]3[/green]枚使用するたび、エナジー1を得る。"
+      },
+      "en": {
+        "title": "Reload Cycle",
+        "normal": "Every 4 [gold]shooting[/gold] cards you play, gain 1 Energy.",
+        "upgraded": "Every [green]3[/green] [gold]shooting[/gold] cards you play, gain 1 Energy."
+      }
+    },
+    "canUpgrade": true,
+    "cost": 2,
+    "upgradedCost": 2,
+    "keywords": [],
+    "upgradedKeywords": []
+  },
+  {
     "id": "DEFENSE_SUPPORT",
     "rarity": "Uncommon",
     "type": "Skill",
@@ -2086,13 +2270,13 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "照準共有",
-        "normal": "[gold]マーク[/gold]1を付与する。\nこのターン、他のプレイヤーがその敵へ与えるアタックダメージが1ヒットにつき3増える。",
-        "upgraded": "[gold]マーク[/gold]1を付与する。\nこのターン、他のプレイヤーがその敵へ与えるアタックダメージが1ヒットにつき[green]4[/green]増える。"
+        "normal": "[gold]マーク[/gold]1を付与する。\nこのターン、他のプレイヤーがその敵へ与えるアタックダメージが1ヒットにつき2増える。",
+        "upgraded": "[gold]マーク[/gold]1を付与する。\nこのターン、他のプレイヤーがその敵へ与えるアタックダメージが1ヒットにつき[green]3[/green]増える。"
       },
       "en": {
         "title": "Shared Targeting",
-        "normal": "Apply 1 [gold]Mark[/gold].\nThis turn, other players' Attacks deal 3 additional damage per hit to that enemy.",
-        "upgraded": "Apply 1 [gold]Mark[/gold].\nThis turn, other players' Attacks deal [green]4[/green] additional damage per hit to that enemy."
+        "normal": "Apply 1 [gold]Mark[/gold].\nThis turn, other players' Attacks deal 2 additional damage per hit to that enemy.",
+        "upgraded": "Apply 1 [gold]Mark[/gold].\nThis turn, other players' Attacks deal [green]3[/green] additional damage per hit to that enemy."
       }
     },
     "canUpgrade": true,
@@ -2120,8 +2304,8 @@ globalThis.trapperCards = [
       }
     },
     "canUpgrade": true,
-    "cost": 3,
-    "upgradedCost": 2,
+    "cost": 2,
+    "upgradedCost": 1,
     "keywords": [],
     "upgradedKeywords": [],
     "multiplayerOnly": true
