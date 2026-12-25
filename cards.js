@@ -887,13 +887,13 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "C4の設置",
-        "normal": "敵に[gold]C4[/gold] 10を付与する。\nまだ作成していない場合、手札に「[gold]C4の起爆[/gold]」を作成する。",
-        "upgraded": "敵に[gold]C4[/gold] [green]15[/green]を付与する。\nまだ作成していない場合、手札に「[gold]C4の起爆[/gold]」を作成する。"
+        "normal": "敵に[gold]C4[/gold] 10を付与する。\n敵に既に[gold]C4[/gold]が付与されている場合、さらに[gold]C4[/gold] 5を付与する。\nまだ作成していない場合、手札に「[gold]C4の起爆[/gold]」を作成する。",
+        "upgraded": "敵に[gold]C4[/gold] [green]15[/green]を付与する。\n敵に既に[gold]C4[/gold]が付与されている場合、さらに[gold]C4[/gold] [green]8[/green]を付与する。\nまだ作成していない場合、手札に「[gold]C4の起爆[/gold]」を作成する。"
       },
       "en": {
         "title": "Place C4",
-        "normal": "Apply 10 [gold]C4[/gold] to an enemy. If you have not created a [gold]Detonate C4[/gold] this combat, add one to your hand.",
-        "upgraded": "Apply [green]15[/green] [gold]C4[/gold] to an enemy. If you have not created a [gold]Detonate C4[/gold] this combat, add one to your hand."
+        "normal": "Apply 10 [gold]C4[/gold] to an enemy.\nIf the enemy already has [gold]C4[/gold], apply an additional 5 [gold]C4[/gold].\nIf you have not created a [gold]Detonate C4[/gold] this combat, add one to your hand.",
+        "upgraded": "Apply [green]15[/green] [gold]C4[/gold] to an enemy.\nIf the enemy already has [gold]C4[/gold], apply an additional [green]8[/green] [gold]C4[/gold].\nIf you have not created a [gold]Detonate C4[/gold] this combat, add one to your hand."
       }
     },
     "canUpgrade": true,
@@ -1469,13 +1469,13 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "研究: 巨大戦闘ロボット",
-        "normal": "このカードのコストは[gold]罠[/gold]か[gold]ドローン[/gold]を設置するカードを発動するたび、消費したエナジー分減少する。\nこのカードを削除し、「巨大戦闘ロボット」と研究カード3枚を作成する。\nこれらの効果はすべて永続する。\nこのカードは何度でもアップグレードできる。",
-        "upgraded": "このカードのコストは[gold]罠[/gold]か[gold]ドローン[/gold]を設置するカードを発動するたび、消費したエナジー分減少する。\nこのカードを削除し、「巨大戦闘ロボット」と研究カード3枚を作成する。\nこれらの効果はすべて永続する。\nこのカードは何度でもアップグレードできる。"
+        "normal": "このカードのコストは[gold]罠[/gold]か[gold]ドローン[/gold]を設置するカードを発動するたび、消費したエナジー分減少する。\nこのカードを削除し、「巨大戦闘ロボット」と研究カード3枚を作成する。\nこれらの効果はすべて永続する。\nこのカードは何度でもアップグレードできる。\n強化するたびにコストが3下がる。カード効果による軽減と合算し、最低0になる。",
+        "upgraded": "このカードのコストは[gold]罠[/gold]か[gold]ドローン[/gold]を設置するカードを発動するたび、消費したエナジー分減少する。\nこのカードを削除し、「巨大戦闘ロボット」と研究カード3枚を作成する。\nこれらの効果はすべて永続する。\nこのカードは何度でもアップグレードできる。\n強化するたびにコストが3下がる。カード効果による軽減と合算し、最低0になる。"
       },
       "en": {
         "title": "Research: Giant Death Robot",
-        "normal": "Whenever you play a [gold]trap[/gold] or [gold]drone[/gold] deployment card, permanently reduce this card's cost by the Energy spent. Remove this card and create [gold]Giant Death Robot[/gold] and three research cards. Can be upgraded repeatedly, reducing the cost by 3 each time.",
-        "upgraded": "Whenever you play a [gold]trap[/gold] or [gold]drone[/gold] deployment card, permanently reduce this card's cost by the Energy spent. Remove this card and create [gold]Giant Death Robot[/gold] and three research cards. Can be upgraded repeatedly, reducing the cost by 3 each time."
+        "normal": "Whenever you play a [gold]trap[/gold] or [gold]drone[/gold] deployment card, permanently reduce this card's cost by the Energy spent. Remove this card and create [gold]Giant Death Robot[/gold] and three research cards. Can be upgraded repeatedly.\nEach upgrade reduces the cost by 3. This stacks with the permanent discount, down to 0.",
+        "upgraded": "Whenever you play a [gold]trap[/gold] or [gold]drone[/gold] deployment card, permanently reduce this card's cost by the Energy spent. Remove this card and create [gold]Giant Death Robot[/gold] and three research cards. Can be upgraded repeatedly.\nEach upgrade reduces the cost by 3. This stacks with the permanent discount, down to 0."
       }
     },
     "canUpgrade": true,
@@ -1520,16 +1520,16 @@ globalThis.trapperCards = [
       "ja": {
         "title": "C4の起爆",
         "normal": "[gold]C4[/gold]を起爆する。",
-        "upgraded": "[gold]C4[/gold]を起爆する。"
+        "upgraded": "[gold]C4[/gold]を起爆する。\nさらにカードを1枚引く。"
       },
       "en": {
         "title": "Detonate C4",
         "normal": "Detonate all [gold]C4[/gold] you placed.",
-        "upgraded": "Detonate all [gold]C4[/gold] you placed."
+        "upgraded": "Detonate all [gold]C4[/gold] you placed.\nDraw 1 card."
       }
     },
     "canUpgrade": true,
-    "cost": 1,
+    "cost": 0,
     "upgradedCost": 0,
     "keywords": [
       "Retain"
@@ -1547,15 +1547,15 @@ globalThis.trapperCards = [
       "ja": {
         "title": "巨大戦闘ロボット",
         "normal": "HP200の[gold]巨大戦闘ロボット[/gold]を設置する。",
-        "upgraded": "HP200の[gold]巨大戦闘ロボット[/gold]を設置する。"
+        "upgraded": "HP[green]300[/green]の[gold]巨大戦闘ロボット[/gold]を設置する。"
       },
       "en": {
         "title": "Giant Death Robot",
         "normal": "Deploy a [gold]Giant Death Robot[/gold] with 200 HP.",
-        "upgraded": "Deploy a [gold]Giant Death Robot[/gold] with 200 HP."
+        "upgraded": "Deploy a [gold]Giant Death Robot[/gold] with [green]300[/green] HP."
       }
     },
-    "canUpgrade": false,
+    "canUpgrade": true,
     "cost": 3,
     "upgradedCost": 3,
     "keywords": [],
@@ -1569,18 +1569,18 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "研究: 粒子ビーム攻囲砲",
-        "normal": "このカードのコストはアタックを発動するたび、消費したエナジー分減少する。\nこのカードを削除し、[gold]巨大戦闘ロボット[/gold]に「粒子ビーム攻囲砲」をインストールする。\nこれらの効果はすべて永続する。",
-        "upgraded": "このカードのコストはアタックを発動するたび、消費したエナジー分減少する。\nこのカードを削除し、[gold]巨大戦闘ロボット[/gold]に「粒子ビーム攻囲砲」をインストールする。\nこれらの効果はすべて永続する。"
+        "normal": "このカードのコストはアタックを発動するたび、消費したエナジー分減少する。\nこのカードを削除し、[gold]巨大戦闘ロボット[/gold]に「粒子ビーム攻囲砲」をインストールする。\nこれらの効果はすべて永続する。\nこのカードは何度でもアップグレードできる。\n強化するたびにコストが3下がる。カード効果による軽減と合算し、最低0になる。",
+        "upgraded": "このカードのコストはアタックを発動するたび、消費したエナジー分減少する。\nこのカードを削除し、[gold]巨大戦闘ロボット[/gold]に「粒子ビーム攻囲砲」をインストールする。\nこれらの効果はすべて永続する。\nこのカードは何度でもアップグレードできる。\n強化するたびにコストが3下がる。カード効果による軽減と合算し、最低0になる。"
       },
       "en": {
         "title": "Research: Advanced Power Cells",
-        "normal": "Whenever you play an Attack, permanently reduce this card's cost by the Energy spent. Remove this card and permanently install Particle Beam Siege Cannon on your [gold]Giant Death Robot[/gold].",
-        "upgraded": "Whenever you play an Attack, permanently reduce this card's cost by the Energy spent. Remove this card and permanently install Particle Beam Siege Cannon on your [gold]Giant Death Robot[/gold]."
+        "normal": "Whenever you play an Attack, permanently reduce this card's cost by the Energy spent. Remove this card and permanently install Particle Beam Siege Cannon on your [gold]Giant Death Robot[/gold]. Can be upgraded repeatedly.\nEach upgrade reduces the cost by 3. This stacks with the permanent discount, down to 0.",
+        "upgraded": "Whenever you play an Attack, permanently reduce this card's cost by the Energy spent. Remove this card and permanently install Particle Beam Siege Cannon on your [gold]Giant Death Robot[/gold]. Can be upgraded repeatedly.\nEach upgrade reduces the cost by 3. This stacks with the permanent discount, down to 0."
       }
     },
-    "canUpgrade": false,
+    "canUpgrade": true,
     "cost": 10,
-    "upgradedCost": 10,
+    "upgradedCost": 7,
     "keywords": [
       "Retain"
     ],
@@ -1596,18 +1596,18 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "研究: サイバネティックス",
-        "normal": "このカードのコストは[gold]ドローン[/gold]を設置するカードを発動するたび、消費したエナジー分減少する。\nこのカードを削除し、[gold]巨大戦闘ロボット[/gold]に「機動力強化」をインストールする。\nこれらの効果はすべて永続する。",
-        "upgraded": "このカードのコストは[gold]ドローン[/gold]を設置するカードを発動するたび、消費したエナジー分減少する。\nこのカードを削除し、[gold]巨大戦闘ロボット[/gold]に「機動力強化」をインストールする。\nこれらの効果はすべて永続する。"
+        "normal": "このカードのコストは[gold]ドローン[/gold]を設置するカードを発動するたび、消費したエナジー分減少する。\nこのカードを削除し、[gold]巨大戦闘ロボット[/gold]に「機動力強化」をインストールする。\nこれらの効果はすべて永続する。\nこのカードは何度でもアップグレードできる。\n強化するたびにコストが3下がる。カード効果による軽減と合算し、最低0になる。",
+        "upgraded": "このカードのコストは[gold]ドローン[/gold]を設置するカードを発動するたび、消費したエナジー分減少する。\nこのカードを削除し、[gold]巨大戦闘ロボット[/gold]に「機動力強化」をインストールする。\nこれらの効果はすべて永続する。\nこのカードは何度でもアップグレードできる。\n強化するたびにコストが3下がる。カード効果による軽減と合算し、最低0になる。"
       },
       "en": {
         "title": "Research: Cybernetics",
-        "normal": "Whenever you play a [gold]drone[/gold] deployment card, permanently reduce this card's cost by the Energy spent. Remove this card and permanently install Enhanced Mobility on your [gold]Giant Death Robot[/gold].",
-        "upgraded": "Whenever you play a [gold]drone[/gold] deployment card, permanently reduce this card's cost by the Energy spent. Remove this card and permanently install Enhanced Mobility on your [gold]Giant Death Robot[/gold]."
+        "normal": "Whenever you play a [gold]drone[/gold] deployment card, permanently reduce this card's cost by the Energy spent. Remove this card and permanently install Enhanced Mobility on your [gold]Giant Death Robot[/gold]. Can be upgraded repeatedly.\nEach upgrade reduces the cost by 3. This stacks with the permanent discount, down to 0.",
+        "upgraded": "Whenever you play a [gold]drone[/gold] deployment card, permanently reduce this card's cost by the Energy spent. Remove this card and permanently install Enhanced Mobility on your [gold]Giant Death Robot[/gold]. Can be upgraded repeatedly.\nEach upgrade reduces the cost by 3. This stacks with the permanent discount, down to 0."
       }
     },
-    "canUpgrade": false,
+    "canUpgrade": true,
     "cost": 10,
-    "upgradedCost": 10,
+    "upgradedCost": 7,
     "keywords": [
       "Retain"
     ],
@@ -1623,18 +1623,18 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "研究: スマート素材",
-        "normal": "このカードのコストは[gold]罠[/gold]を設置するカードを発動するたび、消費したエナジー分減少する。\nこのカードを削除し、[gold]巨大戦闘ロボット[/gold]に「強化アーマープレート」をインストールする。\nこれらの効果はすべて永続する。",
-        "upgraded": "このカードのコストは[gold]罠[/gold]を設置するカードを発動するたび、消費したエナジー分減少する。\nこのカードを削除し、[gold]巨大戦闘ロボット[/gold]に「強化アーマープレート」をインストールする。\nこれらの効果はすべて永続する。"
+        "normal": "このカードのコストは[gold]罠[/gold]を設置するカードを発動するたび、消費したエナジー分減少する。\nこのカードを削除し、[gold]巨大戦闘ロボット[/gold]に「強化アーマープレート」をインストールする。\nこれらの効果はすべて永続する。\nこのカードは何度でもアップグレードできる。\n強化するたびにコストが3下がる。カード効果による軽減と合算し、最低0になる。",
+        "upgraded": "このカードのコストは[gold]罠[/gold]を設置するカードを発動するたび、消費したエナジー分減少する。\nこのカードを削除し、[gold]巨大戦闘ロボット[/gold]に「強化アーマープレート」をインストールする。\nこれらの効果はすべて永続する。\nこのカードは何度でもアップグレードできる。\n強化するたびにコストが3下がる。カード効果による軽減と合算し、最低0になる。"
       },
       "en": {
         "title": "Research: Smart Materials",
-        "normal": "Whenever you play a [gold]trap[/gold] deployment card, permanently reduce this card's cost by the Energy spent. Remove this card and permanently install Reinforced Armor Plating on your [gold]Giant Death Robot[/gold].",
-        "upgraded": "Whenever you play a [gold]trap[/gold] deployment card, permanently reduce this card's cost by the Energy spent. Remove this card and permanently install Reinforced Armor Plating on your [gold]Giant Death Robot[/gold]."
+        "normal": "Whenever you play a [gold]trap[/gold] deployment card, permanently reduce this card's cost by the Energy spent. Remove this card and permanently install Reinforced Armor Plating on your [gold]Giant Death Robot[/gold]. Can be upgraded repeatedly.\nEach upgrade reduces the cost by 3. This stacks with the permanent discount, down to 0.",
+        "upgraded": "Whenever you play a [gold]trap[/gold] deployment card, permanently reduce this card's cost by the Energy spent. Remove this card and permanently install Reinforced Armor Plating on your [gold]Giant Death Robot[/gold]. Can be upgraded repeatedly.\nEach upgrade reduces the cost by 3. This stacks with the permanent discount, down to 0."
       }
     },
-    "canUpgrade": false,
+    "canUpgrade": true,
     "cost": 10,
-    "upgradedCost": 10,
+    "upgradedCost": 7,
     "keywords": [
       "Retain"
     ],

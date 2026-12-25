@@ -314,7 +314,7 @@ globalThis.trapperTooltips = {
       },
       "C4": {
         "title": "C4",
-        "description": "起爆すると、[gold]C4[/gold]を付与された敵にその数値と同じダメージ、他の敵にその半分、設置者にその[gold]4分の1[/gold]のダメージを与える。端数は切り捨てる。"
+        "description": "起爆すると、[gold]C4[/gold]を付与された敵にその数値と同じダメージ、他の敵にその半分、設置者にその[gold]8分の1[/gold]のダメージを与える。端数は切り捨てる。"
       },
       "DRONE": {
         "title": "ドローン",
@@ -372,7 +372,7 @@ globalThis.trapperTooltips = {
       },
       "C4": {
         "title": "C4",
-        "description": "On detonation, the charged enemy takes damage equal to the [gold]C4[/gold] amount, other enemies take [gold]half[/gold], and the player who applied it takes [gold]one quarter[/gold]. Round down."
+        "description": "On detonation, the charged enemy takes damage equal to the [gold]C4[/gold] amount, other enemies take [gold]half[/gold], and the player who applied it takes [gold]one eighth[/gold]. Round down."
       },
       "DRONE": {
         "title": "Drone",
