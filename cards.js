@@ -191,13 +191,13 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "ドローンストライク",
-        "normal": "6ダメージを2回与える。\n与えたダメージの合計に等しい最大HPの[gold]ドローン[/gold]を設置する。",
-        "upgraded": "[green]8[/green]ダメージを2回与える。\n与えたダメージの合計に等しい最大HPの[gold]ドローン[/gold]を設置する。"
+        "normal": "5ダメージを2回与える。\n与えたダメージの合計に等しい最大HPの[gold]ドローン[/gold]を設置する。",
+        "upgraded": "[green]7[/green]ダメージを2回与える。\n与えたダメージの合計に等しい最大HPの[gold]ドローン[/gold]を設置する。"
       },
       "en": {
         "title": "Drone Strike",
-        "normal": "Deal 6 damage twice.\nDeploy a [gold]Drone[/gold] with Max HP equal to the total damage dealt.",
-        "upgraded": "Deal [green]8[/green] damage twice.\nDeploy a [gold]Drone[/gold] with Max HP equal to the total damage dealt."
+        "normal": "Deal 5 damage twice.\nDeploy a [gold]Drone[/gold] with Max HP equal to the total damage dealt.",
+        "upgraded": "Deal [green]7[/green] damage twice.\nDeploy a [gold]Drone[/gold] with Max HP equal to the total damage dealt."
       }
     },
     "canUpgrade": true,
@@ -398,13 +398,13 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "トラップストライク",
-        "normal": "5ダメージを与える。\nHP9の[gold]罠[/gold]を設置する。",
-        "upgraded": "[green]7[/green]ダメージを与える。\nHP[green]14[/green]の[gold]罠[/gold]を設置する。"
+        "normal": "8ダメージを与える。\nHP11の[gold]罠[/gold]を設置する。",
+        "upgraded": "[green]11[/green]ダメージを与える。\nHP[green]15[/green]の[gold]罠[/gold]を設置する。"
       },
       "en": {
         "title": "Trap Strike",
-        "normal": "Deal 5 damage.\nSet a [gold]trap[/gold] with 9 HP.",
-        "upgraded": "Deal [green]7[/green] damage.\nSet a [gold]trap[/gold] with [green]14[/green] HP."
+        "normal": "Deal 8 damage.\nSet a [gold]trap[/gold] with 11 HP.",
+        "upgraded": "Deal [green]11[/green] damage.\nSet a [gold]trap[/gold] with [green]15[/green] HP."
       }
     },
     "canUpgrade": true,

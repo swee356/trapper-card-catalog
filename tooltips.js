@@ -181,7 +181,8 @@ globalThis.trapperTooltips = {
       {
         "card": "THE_DRONE",
         "followUpgrade": true
-      }
+      },
+      "VERTICAL_INTEGRATION"
     ],
     "RESEARCH_GIANT_DEATH_ROBOT": [
       {
@@ -363,6 +364,10 @@ globalThis.trapperTooltips = {
       "STRENGTH": {
         "title": "筋力",
         "description": "筋力1につきアタックのダメージが1ヒットあたり1増加する。"
+      },
+      "VERTICAL_INTEGRATION": {
+        "title": "垂直統合",
+        "description": "「ドローンストライク」はHPが決まっていないため、基本値の10(強化後14)をザ・ドローンのHPに加算する。"
       }
     },
     "en": {
@@ -421,6 +426,10 @@ globalThis.trapperTooltips = {
       "STRENGTH": {
         "title": "Strength",
         "description": "Each point of Strength increases attack damage by 1 per hit."
+      },
+      "VERTICAL_INTEGRATION": {
+        "title": "Vertical Integration",
+        "description": "Drone Strike has no fixed HP value, so add its base value of 10 (14 if upgraded) to The Drone's HP."
       }
     }
   }
