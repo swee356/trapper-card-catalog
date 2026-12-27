@@ -48,3 +48,8 @@ html { scroll-padding-top: calc(var(--catalog-controls-height, 6rem) + .75rem); 
 }
 
 .category[data-rarity=Multiplayer]{--accent:#99c6e1}
+
+@media(max-width: 480px) {
+  .masthead-inner { flex-wrap: wrap; justify-content: center; gap: .5rem; padding-block: .6rem; }
+  .segmented button { padding-inline: .5rem; }
+}

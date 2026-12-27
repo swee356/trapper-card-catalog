@@ -2,21 +2,26 @@ const cards = globalThis.trapperCards;
 const cardsById = new Map(cards.map(card=>[card.id, card]));
 const tooltips = globalThis.trapperTooltips;
 const keywordDescriptions = {
+  zh:{Sly:'从手牌中被弃掉时，自动免费打出这张牌。', Exhaust:'打出后，在本场战斗中移除这张牌。', Retain:'回合结束时，这张牌不会被弃掉。', Innate:'每场战斗开始时，这张牌都会出现在你的起始手牌中。', Ethereal:'回合结束时，如果这张牌仍在手牌中，将其消耗。'},
   ja:{Sly:'手札から捨てられたとき、自動的に使用される。', Exhaust:'使用すると、その戦闘中はデッキから取り除かれる。', Retain:'ターン終了時に手札から捨てられない。', Innate:'戦闘開始時の手札に入る。', Ethereal:'ターン終了時に手札にあると廃棄される。'},
   en:{Sly:'When discarded from your hand, play this card automatically.', Exhaust:'When played, remove this card for the rest of combat.', Retain:'This card stays in your hand at the end of your turn.', Innate:'This card starts combat in your opening hand.', Ethereal:'If this card is in your hand at the end of your turn, Exhaust it.'}
 };
 const order = ['Basic','Common','Uncommon','Rare','Multiplayer','Ancient','Token'];
 const locales = {
-  ja:{title:'カード図鑑', page:'トラッパー カード図鑑', subtitle:'トラッパーの全カードをレアリティ別に探す。', upgrade:'強化後を表示', back:'ページ上部へ', lang:'表示言語', nav:'レアリティ', energy:'コスト', count:n=>n+'枚',
+  zh:{title:'卡牌图鉴', page:'陷阱师卡牌图鉴', subtitle:'按稀有度浏览陷阱师的所有卡牌。', upgrade:'显示升级后的卡牌', back:'返回顶部', lang:'显示语言', nav:'稀有度', energy:'费用', Basic:'初始', Common:'普通', Uncommon:'罕见', Rare:'稀有', Multiplayer:'多人模式专属', Ancient:'先古', Token:'衍生牌', Sly:'奇巧', Attack:'攻击', Skill:'技能', Power:'能力', Exhaust:'消耗', Retain:'保留', Innate:'固有', Ethereal:'虚无', details:'效果详情', count:n=>n+'张'},
+  ja:{details:'効果の詳細', title:'カード図鑑', page:'トラッパー カード図鑑', subtitle:'トラッパーの全カードをレアリティ別に探す。', upgrade:'強化後を表示', back:'ページ上部へ', lang:'表示言語', nav:'レアリティ', energy:'コスト', count:n=>n+'枚',
     Basic:'スターター', Common:'コモン', Uncommon:'アンコモン', Rare:'レア', Multiplayer:'マルチ専用', Ancient:'エンシェント', Token:'生成カード',
     Sly:'スライ', Attack:'アタック', Skill:'スキル', Power:'パワー', Exhaust:'廃棄', Retain:'保留', Innate:'天賦', Ethereal:'エセリアル'},
-  en:{title:'Card Catalog', page:'Trapper Card Catalog', subtitle:'Browse every Trapper card by rarity.', upgrade:'Show upgraded cards', back:'Back to top', lang:'Language', nav:'Rarity', energy:'Cost', count:n=>n+(n===1?' card':' cards'),
+  en:{details:'Effect details', title:'Card Catalog', page:'Trapper Card Catalog', subtitle:'Browse every Trapper card by rarity.', upgrade:'Show upgraded cards', back:'Back to top', lang:'Language', nav:'Rarity', energy:'Cost', count:n=>n+(n===1?' card':' cards'),
     Basic:'Starter', Common:'Common', Uncommon:'Uncommon', Rare:'Rare', Multiplayer:'Multiplayer only', Ancient:'Ancient', Token:'Generated cards',
     Sly:'Sly', Attack:'Attack', Skill:'Skill', Power:'Power', Exhaust:'Exhaust', Retain:'Retain', Innate:'Innate', Ethereal:'Ethereal'}
 };
 const byId = id=>document.getElementById(id);
 let language = 'ja';
-try { if (localStorage.getItem('trapper-language') === 'en') language = 'en'; } catch {}
+try {
+  const saved = localStorage.getItem('trapper-language');
+  if (Object.hasOwn(locales,saved)) language=saved;
+} catch {}
 const escape = text=>text.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
 const format = text=>escape(text).replace(/\[(gold|green|b)\]([\s\S]*?)\[\/\1\]/g,(_,tag,content)=>tag==='b' ? '<strong>'+content+'</strong>' : '<span class="'+tag+'">'+content+'</span>');
 const catalog = byId('catalog');
@@ -39,7 +44,7 @@ function renderTips(card, showUpgrade, keywords, ui) {
     if (description) entries.push({title:ui[keyword], description});
   }
   if (!entries.length) return '';
-  const label=language==='ja'?'効果の詳細':'Effect details';
+  const label=ui.details;
   return `<button type="button" class="tip-toggle" aria-controls="tips-${card.id}" aria-expanded="false">${label}</button>
     <aside class="card-tips" id="tips-${card.id}" aria-label="${label}" tabindex="0" hidden>
     ${entries.map(({title,description,image})=>`<div class="tip-entry">
@@ -123,7 +128,7 @@ function render() {
   closeTips();
   const ui=locales[language], upgraded=byId('upgrade').checked;
   const label=(id,value)=>byId(id).textContent=value;
-  document.documentElement.lang=language;
+  document.documentElement.lang=language==='zh'?'zh-Hans':language;
   document.title=ui.page;
   label('title',ui.title); label('subtitle',ui.subtitle); label('upgrade-label',ui.upgrade); label('back',ui.back);
   byId('categories').setAttribute('aria-label',ui.nav);
@@ -155,7 +160,7 @@ function render() {
 }
 byId('languages').addEventListener('click',event=>{
   const selected=event.target.closest('[data-lang]')?.dataset.lang;
-  if (!locales[selected] || selected===language) return;
+  if (!Object.hasOwn(locales,selected) || selected===language) return;
   language=selected;
   try { localStorage.setItem('trapper-language', language); } catch {}
   render();

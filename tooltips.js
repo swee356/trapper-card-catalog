@@ -442,6 +442,72 @@ globalThis.trapperTooltips = {
         "title": "Garbage Disposal Drone",
         "description": "At the end of your turn, after discarding your hand, Exhaust [gold]1[/gold] random Status or Curse from your discard pile. It does not attack."
       }
+    },
+    "zh": {
+      "BEAR_TRAP": {
+        "title": "捕兽夹",
+        "description": "你的下个回合开始时，使攻击过此[gold]陷阱[/gold]的敌人获得[gold]1[/gold]层[gold]虚弱[/gold]（升级后[gold]2[/gold]层）。被摧毁时无效果。与普通[gold]陷阱[/gold]一样，友方回合结束时给予设置者[gold]2[/gold]点格挡。"
+      },
+      "C4": {
+        "title": "C4",
+        "description": "引爆时，对带有[gold]C4[/gold]的敌人造成等同于C4层数的伤害，对其他敌人造成该伤害的一半，对设置者造成该伤害的[gold]八分之一[/gold]。向下取整。"
+      },
+      "DRONE": {
+        "title": "无人机",
+        "description": "敌人的攻击会同时命中设置者与[gold]无人机[/gold]。友方回合结束时，每架存活的[gold]无人机[/gold]分别对[gold]1[/gold]名随机敌人造成[gold]5[/gold]点伤害。被摧毁时无效果。"
+      },
+      "DRONE_MARK": {
+        "title": "标记",
+        "description": "若存在受到[gold]标记[/gold]的敌人，[gold]无人机[/gold]只会攻击这些敌人，并造成[gold]2[/gold]倍伤害。敌方回合结束时，[gold]标记[/gold]减少[gold]1[/gold]层。"
+      },
+      "ELITE_DRONE": {
+        "title": "精英无人机",
+        "description": "友方回合结束时，对[gold]1[/gold]名随机敌人造成[gold]10[/gold]点伤害。其余效果与普通[gold]无人机[/gold]相同。"
+      },
+      "GIANT_DEATH_ROBOT": {
+        "title": "末日机甲",
+        "description": "每个回合结束时，对随机敌人造成[gold]30[/gold]点伤害。被摧毁时发生爆炸，将设置者的生命值降至[gold]1[/gold]点。"
+      },
+      "HEALING_DRONE": {
+        "title": "治疗无人机",
+        "description": "友方回合结束时，为设置者回复[gold]3[/gold]点生命值。不会攻击。"
+      },
+      "POISON_TRAP": {
+        "title": "毒陷阱",
+        "description": "[gold]毒陷阱[/gold]被摧毁时，不造成伤害，而是给予等量的[gold]中毒[/gold]。其余效果与普通[gold]陷阱[/gold]相同。"
+      },
+      "RECON_DRONE": {
+        "title": "侦察无人机",
+        "description": "侦察无人机不会攻击。\n侦察无人机存活期间，你的回合开始时额外抽[gold]2[/gold]张牌，然后将手牌中的[gold]1[/gold]张牌放在抽牌堆顶部。\n即使在首次生效前被摧毁，也会在你的下个回合开始时生效1次。"
+      },
+      "TRAP": {
+        "title": "陷阱",
+        "description": "敌人的攻击会同时命中设置者与[gold]陷阱[/gold]。友方回合结束时，每有[gold]1[/gold]个存活的[gold]陷阱[/gold]，设置者获得[gold]2[/gold]点格挡。[gold]陷阱[/gold]被摧毁时，对所有敌人造成等同于[gold]陷阱[/gold]最大生命值的伤害，并对设置者造成该伤害的[gold]四分之一[/gold]（向下取整）。"
+      },
+      "SHOOTING": {
+        "title": "射击",
+        "description": "场上每有1个自己的陷阱或无人机，每次射击命中的伤害便减少1点。"
+      },
+      "LOADED": {
+        "title": "装填",
+        "description": "装填可以提高你下一次造成伤害的射击中，每次命中的伤害。"
+      },
+      "POISON": {
+        "title": "中毒",
+        "description": "回合开始时，失去等同于中毒层数的生命值，然后中毒层数减少1。"
+      },
+      "STRENGTH": {
+        "title": "力量",
+        "description": "每有1点力量，攻击牌每次命中的伤害增加1点。"
+      },
+      "VERTICAL_INTEGRATION": {
+        "title": "垂直整合",
+        "description": "由于“无人机打击”的生命值并不固定，将其基础值10（升级后14）加到终极无人机的生命值上。"
+      },
+      "GARBAGE_DISPOSAL_DRONE": {
+        "title": "垃圾处理无人机",
+        "description": "你的回合结束时，丢弃手牌后，从弃牌堆中随机消耗[gold]1[/gold]张状态牌或诅咒牌。不会攻击。"
+      }
     }
   }
 };
