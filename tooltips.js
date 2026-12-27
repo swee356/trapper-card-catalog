@@ -305,6 +305,9 @@ globalThis.trapperTooltips = {
     ],
     "RELOAD_CYCLE": [
       "SHOOTING"
+    ],
+    "GARBAGE_DISPOSAL_DRONE": [
+      "GARBAGE_DISPOSAL_DRONE"
     ]
   },
   "details": {
@@ -368,6 +371,10 @@ globalThis.trapperTooltips = {
       "VERTICAL_INTEGRATION": {
         "title": "垂直統合",
         "description": "「ドローンストライク」はHPが決まっていないため、基本値の10(強化後14)をザ・ドローンのHPに加算する。"
+      },
+      "GARBAGE_DISPOSAL_DRONE": {
+        "title": "ごみ捨てドローン",
+        "description": "自分のターン終了時、手札を捨てた後に捨て札の状態異常と呪いからランダムに[gold]1[/gold]枚廃棄する。攻撃はしない。"
       }
     },
     "en": {
@@ -430,6 +437,10 @@ globalThis.trapperTooltips = {
       "VERTICAL_INTEGRATION": {
         "title": "Vertical Integration",
         "description": "Drone Strike has no fixed HP value, so add its base value of 10 (14 if upgraded) to The Drone's HP."
+      },
+      "GARBAGE_DISPOSAL_DRONE": {
+        "title": "Garbage Disposal Drone",
+        "description": "At the end of your turn, after discarding your hand, Exhaust [gold]1[/gold] random Status or Curse from your discard pile. It does not attack."
       }
     }
   }

@@ -726,17 +726,40 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "フォーメーション:射撃",
-        "normal": "[gold]ドローン[/gold]の攻撃ダメージが2増加する。\n[gold]ドローン[/gold]が受けるダメージが1増加する。",
-        "upgraded": "[gold]ドローン[/gold]の攻撃ダメージが2増加する。\n[gold]ドローン[/gold]が受けるダメージが1増加する。"
+        "normal": "[gold]ドローン[/gold]の攻撃ダメージが2増加する。\n攻撃する[gold]ドローン[/gold]が受けるダメージが1増加する。",
+        "upgraded": "[gold]ドローン[/gold]の攻撃ダメージが2増加する。\n攻撃する[gold]ドローン[/gold]が受けるダメージが1増加する。"
       },
       "en": {
         "title": "Formation: Offense",
-        "normal": "Your [gold]Drones[/gold] deal 2 more damage and take 1 more damage. Only one [gold]Formation[/gold] can be active at a time.",
-        "upgraded": "Your [gold]Drones[/gold] deal 2 more damage and take 1 more damage. Only one [gold]Formation[/gold] can be active at a time."
+        "normal": "Your [gold]Drones[/gold] deal 2 more damage. Drones that attack take 1 more damage. Only one [gold]Formation[/gold] can be active at a time.",
+        "upgraded": "Your [gold]Drones[/gold] deal 2 more damage. Drones that attack take 1 more damage. Only one [gold]Formation[/gold] can be active at a time."
       }
     },
     "canUpgrade": true,
     "cost": 1,
+    "upgradedCost": 0,
+    "keywords": [],
+    "upgradedKeywords": []
+  },
+  {
+    "id": "GARBAGE_DISPOSAL_DRONE",
+    "rarity": "Uncommon",
+    "type": "Skill",
+    "image": "garbage_disposal_drone.png",
+    "strings": {
+      "ja": {
+        "title": "ごみ捨てドローン",
+        "normal": "HP7の[gold]ごみ捨てドローン[/gold]を設置する。",
+        "upgraded": "HP[green]10[/green]の[gold]ごみ捨てドローン[/gold]を設置する。"
+      },
+      "en": {
+        "title": "Garbage Disposal Drone",
+        "normal": "Deploy a [gold]Garbage Disposal Drone[/gold] with 7 HP.",
+        "upgraded": "Deploy a [gold]Garbage Disposal Drone[/gold] with [green]10[/green] HP."
+      }
+    },
+    "canUpgrade": true,
+    "cost": 0,
     "upgradedCost": 0,
     "keywords": [],
     "upgradedKeywords": []
