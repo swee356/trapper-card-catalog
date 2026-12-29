@@ -1519,18 +1519,18 @@ globalThis.trapperCards = [
     "strings": {
       "ja": {
         "title": "オーバーヒート",
-        "normal": "設置した[gold]罠[/gold]と[gold]ドローン[/gold]がターン開始時に5ダメージを受ける。\n[gold]罠[/gold]の破壊時の効果を3増加し、[gold]ドローン[/gold]の攻撃ダメージが2倍になる。",
-        "upgraded": "設置した[gold]罠[/gold]と[gold]ドローン[/gold]がターン開始時に5ダメージを受ける。\n[gold]罠[/gold]の破壊時の効果を[green]5[/green]増加し、[gold]ドローン[/gold]の攻撃ダメージが2倍になる。"
+        "normal": "設置した[gold]罠[/gold]と[gold]ドローン[/gold]が自分のターン開始時に5ダメージを受ける。\n[gold]罠[/gold]の破壊時の効果と[gold]ドローン[/gold]の攻撃ダメージを3増加する。\n罠の反動ダメージには影響しない。",
+        "upgraded": "設置した[gold]罠[/gold]と[gold]ドローン[/gold]が自分のターン開始時に5ダメージを受ける。\n[gold]罠[/gold]の破壊時の効果と[gold]ドローン[/gold]の攻撃ダメージを[green]5[/green]増加する。\n罠の反動ダメージには影響しない。"
       },
       "en": {
         "title": "Overheat",
-        "normal": "At the start of your turn, your [gold]traps[/gold] and [gold]Drones[/gold] take 5 damage. Increase your [gold]traps[/gold]' destruction effects by 3 and double your [gold]Drones[/gold]' attack damage.",
-        "upgraded": "At the start of your turn, your [gold]traps[/gold] and [gold]Drones[/gold] take 5 damage. Increase your [gold]traps[/gold]' destruction effects by [green]5[/green] and double your [gold]Drones[/gold]' attack damage."
+        "normal": "At the start of your turn, your [gold]traps[/gold] and [gold]Drones[/gold] take 5 damage. Increase your [gold]traps[/gold]' destruction effects and your [gold]Drones[/gold]' attack damage by 3. Trap recoil damage is unaffected.",
+        "upgraded": "At the start of your turn, your [gold]traps[/gold] and [gold]Drones[/gold] take 5 damage. Increase your [gold]traps[/gold]' destruction effects and your [gold]Drones[/gold]' attack damage by [green]5[/green]. Trap recoil damage is unaffected."
       },
       "zh": {
         "title": "过热",
-        "normal": "在你的回合开始时，你的[gold]陷阱[/gold]和[gold]无人机[/gold]受到5点伤害。\n[gold]陷阱[/gold]的摧毁效果增加3，[gold]无人机[/gold]的攻击伤害翻倍。",
-        "upgraded": "在你的回合开始时，你的[gold]陷阱[/gold]和[gold]无人机[/gold]受到5点伤害。\n[gold]陷阱[/gold]的摧毁效果增加[green]5[/green]，[gold]无人机[/gold]的攻击伤害翻倍。"
+        "normal": "在你的回合开始时，你的[gold]陷阱[/gold]和[gold]无人机[/gold]受到5点伤害。\n[gold]陷阱[/gold]被摧毁时的效果和[gold]无人机[/gold]的攻击伤害增加3点。\n不会影响陷阱的反冲伤害。",
+        "upgraded": "在你的回合开始时，你的[gold]陷阱[/gold]和[gold]无人机[/gold]受到5点伤害。\n[gold]陷阱[/gold]被摧毁时的效果和[gold]无人机[/gold]的攻击伤害增加[green]5[/green]点。\n不会影响陷阱的反冲伤害。"
       }
     },
     "canUpgrade": true,
@@ -2310,19 +2310,19 @@ globalThis.trapperCards = [
     "image": "clear_line_of_fire.png",
     "strings": {
       "ja": {
-        "normal": "自分の設置物を1つ選択し、破壊せずに回収する。\nさらにカードを1枚引く。",
-        "upgraded": "自分の設置物を1つ選択し、破壊せずに回収する。\n(この効果で回収を行った際、筋力1を得る。)\nさらにカードを1枚引く。",
+        "normal": "自分の設置物を1つ選択し、破壊せずに回収する。\n自分自身を選択した場合、回収しない。\nさらにカードを1枚引く。",
+        "upgraded": "自分の設置物を1つ選択し、破壊せずに回収する。\n自分自身を選択した場合、回収しない。\nこの効果で回収を行った際、筋力1を得る。\nさらにカードを1枚引く。",
         "title": "射線確保"
       },
       "en": {
-        "normal": "Choose one of your constructs and recover it without destroying it.\nThen draw 1 card.",
-        "upgraded": "Choose one of your constructs and recover it without destroying it.\n(If you recover a construct this way, gain 1 Strength.)\nThen draw 1 card.",
+        "normal": "Choose one of your constructs and recover it without destroying it. Choose yourself to skip recovery.\nThen draw 1 card.",
+        "upgraded": "Choose one of your constructs and recover it without destroying it. Choose yourself to skip recovery.\nIf you recover a construct this way, gain 1 Strength.\nThen draw 1 card.",
         "title": "Clear Line of Fire"
       },
       "zh": {
         "title": "清理射界",
-        "normal": "选择一个自己的装置，将其回收而不摧毁。\n然后抽1张牌。",
-        "upgraded": "选择一个自己的装置，将其回收而不摧毁。\n（以此方式成功回收时，获得1点力量。）\n然后抽1张牌。"
+        "normal": "选择一个自己的装置，将其回收而不摧毁。选择自己则不进行回收。\n然后抽1张牌。",
+        "upgraded": "选择一个自己的装置，将其回收而不摧毁。选择自己则不进行回收。\n以此方式成功回收时，获得1点力量。\n然后抽1张牌。"
       }
     },
     "canUpgrade": true,
